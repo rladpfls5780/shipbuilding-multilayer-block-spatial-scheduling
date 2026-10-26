@@ -1,0 +1,382 @@
+{
+ "instances": 40,
+ "blocks": 7500,
+ "multi": 6505,
+ "deep": 866,
+ "pairs": 7817,
+ "overhang_pairs": 3347,
+ "multi_share": 86.7,
+ "deep_share": 11.5,
+ "overhang_pair_share": 42.8,
+ "threshold_m2": 0.01,
+ "orientations_per_block": {
+  "2": 94,
+  "4": 286,
+  "6": 366,
+  "8": 6754
+ },
+ "same_in_every_listed_orientation": true,
+ "orientation_mismatches": [],
+ "per_instance": [
+  {
+   "instance": "prob_1",
+   "sha256": "cfc8ef491797c29c7e93e676f7bdb302770808e5bb90024551d4513ab1b1626b",
+   "blocks": 100,
+   "multi": 85,
+   "deep": 0,
+   "pairs": 85,
+   "overhang_pairs": 37
+  },
+  {
+   "instance": "prob_2",
+   "sha256": "940f837283b34e14d30972be28d8b453482e24706687d1791dc11e11ffbeab1c",
+   "blocks": 100,
+   "multi": 83,
+   "deep": 0,
+   "pairs": 83,
+   "overhang_pairs": 34
+  },
+  {
+   "instance": "prob_3",
+   "sha256": "876b92509ef6f46ff7e262aadf73188ee728aab7cd6457f4bc4332e501fbe2f8",
+   "blocks": 100,
+   "multi": 86,
+   "deep": 0,
+   "pairs": 86,
+   "overhang_pairs": 42
+  },
+  {
+   "instance": "prob_4",
+   "sha256": "083c542f989fe84f0e3fb0833bd761c9048ee91b834c48db36574a6290d119c9",
+   "blocks": 100,
+   "multi": 85,
+   "deep": 0,
+   "pairs": 85,
+   "overhang_pairs": 32
+  },
+  {
+   "instance": "prob_5",
+   "sha256": "09df36a4d17c213d6cf07a5584317a160533c0f6757375c1ab8bf917f8e6ec71",
+   "blocks": 150,
+   "multi": 123,
+   "deep": 0,
+   "pairs": 123,
+   "overhang_pairs": 50
+  },
+  {
+   "instance": "prob_6",
+   "sha256": "89f5f1394d401292249a3f649d281560f75e0b18ef0c4494a878ba7ae42727dd",
+   "blocks": 150,
+   "multi": 122,
+   "deep": 0,
+   "pairs": 122,
+   "overhang_pairs": 54
+  },
+  {
+   "instance": "prob_7",
+   "sha256": "f628dd71f102eb879463c14a8d3e1bf21bbc67177f52b1fa7e93ebc9c8e06179",
+   "blocks": 150,
+   "multi": 132,
+   "deep": 0,
+   "pairs": 132,
+   "overhang_pairs": 54
+  },
+  {
+   "instance": "prob_8",
+   "sha256": "2ded41a5b5559e3659cd35c545ef47ec83cdf4d4a474c6c81d4f6a62f799bfd8",
+   "blocks": 150,
+   "multi": 138,
+   "deep": 0,
+   "pairs": 138,
+   "overhang_pairs": 54
+  },
+  {
+   "instance": "prob_9",
+   "sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+   "blocks": 200,
+   "multi": 195,
+   "deep": 142,
+   "pairs": 403,
+   "overhang_pairs": 213
+  },
+  {
+   "instance": "prob_10",
+   "sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+   "blocks": 200,
+   "multi": 194,
+   "deep": 118,
+   "pairs": 379,
+   "overhang_pairs": 162
+  },
+  {
+   "instance": "prob_11",
+   "sha256": "e3d23c29f487fec465b8d214766ed33d1a8837c3bfbaa865e0d23fe2b86a0595",
+   "blocks": 200,
+   "multi": 171,
+   "deep": 0,
+   "pairs": 171,
+   "overhang_pairs": 63
+  },
+  {
+   "instance": "prob_12",
+   "sha256": "25a48e10df48262b2b03c8a70c906114fdd496ce6820d4b5ffd2d96e2c539f35",
+   "blocks": 200,
+   "multi": 171,
+   "deep": 0,
+   "pairs": 171,
+   "overhang_pairs": 78
+  },
+  {
+   "instance": "prob_13",
+   "sha256": "c9f80bc0a084fe8398d138216af24c4af38059371364945d2435aeb9866a66a6",
+   "blocks": 250,
+   "multi": 206,
+   "deep": 0,
+   "pairs": 206,
+   "overhang_pairs": 77
+  },
+  {
+   "instance": "prob_14",
+   "sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+   "blocks": 250,
+   "multi": 239,
+   "deep": 154,
+   "pairs": 469,
+   "overhang_pairs": 244
+  },
+  {
+   "instance": "prob_15",
+   "sha256": "35bf75bd4623da91b29c85c70c5267d20195a7eda1593416954c533ccd84db5d",
+   "blocks": 250,
+   "multi": 208,
+   "deep": 0,
+   "pairs": 208,
+   "overhang_pairs": 70
+  },
+  {
+   "instance": "prob_16",
+   "sha256": "f2da1f9aa5b9444096169e1dfe1b5f3d52baab4bcb57aaa098e39bec46b8414d",
+   "blocks": 250,
+   "multi": 210,
+   "deep": 0,
+   "pairs": 210,
+   "overhang_pairs": 76
+  },
+  {
+   "instance": "prob_17",
+   "sha256": "ad039b418fe1264896e25ac109fb1f526ebfa495567250059267c31cf6570b7a",
+   "blocks": 300,
+   "multi": 254,
+   "deep": 0,
+   "pairs": 254,
+   "overhang_pairs": 100
+  },
+  {
+   "instance": "prob_18",
+   "sha256": "fa90bc58bc76294c7bb35f10aba9563e0adbdc62543cb7d6394ea82f0667fbe5",
+   "blocks": 300,
+   "multi": 250,
+   "deep": 0,
+   "pairs": 250,
+   "overhang_pairs": 97
+  },
+  {
+   "instance": "prob_19",
+   "sha256": "5e85387a0de3fb1c46d07b536795f00f6be4e50c26d548a204da9cfe0246cc72",
+   "blocks": 300,
+   "multi": 248,
+   "deep": 0,
+   "pairs": 248,
+   "overhang_pairs": 109
+  },
+  {
+   "instance": "prob_20",
+   "sha256": "bb3eb8c6fbef8d1dee0134c6cef6504dd495ae53a258676d92f6ac53356c75d4",
+   "blocks": 300,
+   "multi": 254,
+   "deep": 0,
+   "pairs": 254,
+   "overhang_pairs": 110
+  },
+  {
+   "instance": "prob_21",
+   "sha256": "7026d83d43d479118c6edc918dcddc877c89c3e669163d7228d761912ce8f98b",
+   "blocks": 100,
+   "multi": 85,
+   "deep": 0,
+   "pairs": 85,
+   "overhang_pairs": 31
+  },
+  {
+   "instance": "prob_22",
+   "sha256": "798f79582b85ca8b312b70b5b6dcbedf4ab1610807c027b9fadf68af6b2d3d12",
+   "blocks": 100,
+   "multi": 83,
+   "deep": 0,
+   "pairs": 83,
+   "overhang_pairs": 34
+  },
+  {
+   "instance": "prob_23",
+   "sha256": "1b0e48c383157c3140d4197f1bb3326f9e67e0ded0d8345bcc35d57186b94738",
+   "blocks": 100,
+   "multi": 82,
+   "deep": 0,
+   "pairs": 82,
+   "overhang_pairs": 35
+  },
+  {
+   "instance": "prob_24",
+   "sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+   "blocks": 100,
+   "multi": 99,
+   "deep": 71,
+   "pairs": 212,
+   "overhang_pairs": 80
+  },
+  {
+   "instance": "prob_25",
+   "sha256": "bc05276709763260f8412c37742106d34f44991e0d6ecf163c5e183727057fb5",
+   "blocks": 100,
+   "multi": 81,
+   "deep": 0,
+   "pairs": 81,
+   "overhang_pairs": 29
+  },
+  {
+   "instance": "prob_26",
+   "sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+   "blocks": 150,
+   "multi": 150,
+   "deep": 98,
+   "pairs": 302,
+   "overhang_pairs": 179
+  },
+  {
+   "instance": "prob_27",
+   "sha256": "4cc738ab2969376a7c771c26cb5a9dabc690b91c7b211b05c996e2d2abaf1e99",
+   "blocks": 150,
+   "multi": 129,
+   "deep": 0,
+   "pairs": 129,
+   "overhang_pairs": 52
+  },
+  {
+   "instance": "prob_28",
+   "sha256": "8f77e8c499896e62e03850d6047b2d90ae659a4f303318a2dee3f1ef87b5f93c",
+   "blocks": 150,
+   "multi": 120,
+   "deep": 0,
+   "pairs": 120,
+   "overhang_pairs": 41
+  },
+  {
+   "instance": "prob_29",
+   "sha256": "f83da7555c1b75e5ab58615e6f02211302c4e137da7a9ce5d23a12aabab45a6c",
+   "blocks": 150,
+   "multi": 128,
+   "deep": 0,
+   "pairs": 128,
+   "overhang_pairs": 50
+  },
+  {
+   "instance": "prob_30",
+   "sha256": "480254878cd42f7494c3b0260fbb69c0c992bebcf7297ee608ec006addd4a9d4",
+   "blocks": 150,
+   "multi": 122,
+   "deep": 0,
+   "pairs": 122,
+   "overhang_pairs": 44
+  },
+  {
+   "instance": "prob_31",
+   "sha256": "f6aa85fc72c10f7d33a7f3b235c57d55ccbd612a2de9e2bd149dde3e3bdd599a",
+   "blocks": 200,
+   "multi": 169,
+   "deep": 0,
+   "pairs": 169,
+   "overhang_pairs": 78
+  },
+  {
+   "instance": "prob_32",
+   "sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+   "blocks": 200,
+   "multi": 195,
+   "deep": 120,
+   "pairs": 375,
+   "overhang_pairs": 184
+  },
+  {
+   "instance": "prob_33",
+   "sha256": "01a59c5da7b9cd36437f4dbb12783a07f11727cc2a39e740c30462fd11ed04fd",
+   "blocks": 200,
+   "multi": 170,
+   "deep": 0,
+   "pairs": 170,
+   "overhang_pairs": 59
+  },
+  {
+   "instance": "prob_34",
+   "sha256": "1e63f9aa31461c1e62c24e9c1d17b594dcb612ffd32d3af0fcc9bd8471822866",
+   "blocks": 200,
+   "multi": 168,
+   "deep": 0,
+   "pairs": 168,
+   "overhang_pairs": 67
+  },
+  {
+   "instance": "prob_35",
+   "sha256": "b8bf652d489132360f543c0ab029c2c866f0683c0ed040f825dd03363df3e7af",
+   "blocks": 200,
+   "multi": 165,
+   "deep": 0,
+   "pairs": 165,
+   "overhang_pairs": 60
+  },
+  {
+   "instance": "prob_36",
+   "sha256": "66e25156f4e3f55c51c21f371c643dd6a53d50a66d858adeedcc8dfb924bc3f4",
+   "blocks": 250,
+   "multi": 208,
+   "deep": 0,
+   "pairs": 208,
+   "overhang_pairs": 69
+  },
+  {
+   "instance": "prob_37",
+   "sha256": "247fd27de8cf15d82aae23ec364dec79f6ef30bf39ce5aed2e3d66d1d295cc53",
+   "blocks": 250,
+   "multi": 223,
+   "deep": 0,
+   "pairs": 223,
+   "overhang_pairs": 78
+  },
+  {
+   "instance": "prob_38",
+   "sha256": "e7f9accc8a0f20da377455d0ff38d599ce922c18416c95ccccb0c020aa7e8722",
+   "blocks": 250,
+   "multi": 222,
+   "deep": 0,
+   "pairs": 222,
+   "overhang_pairs": 86
+  },
+  {
+   "instance": "prob_39",
+   "sha256": "baac66c946de74ae63de5672a9c53ca2150a1724602f552f8588bdabb6153965",
+   "blocks": 250,
+   "multi": 207,
+   "deep": 0,
+   "pairs": 207,
+   "overhang_pairs": 74
+  },
+  {
+   "instance": "prob_40",
+   "sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+   "blocks": 250,
+   "multi": 245,
+   "deep": 163,
+   "pairs": 489,
+   "overhang_pairs": 261
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+  "pass": true,
+  "suite": "eb_smoke180",
+  "criterion": "every smoke run (including the largest instance) checker-accepted with its schedule kept",
+  "tool_sha256": {
+    "eb_manifest.json": "233bba26661b960505a3ef22ac6889e42f0c9a44bb64c0a77aeca75f332a8f70",
+    "eb_common.py": "b1ff0bda9321d8acac7a224c6ce3f6f282b5709d65284d519131893c9eb0ffbf",
+    "run_eb.py": "a1148008b1438ac9e7aac8d6a614810355e0934c3a4f4486878df9eccacd2b61",
+    "analyze_eb.py": "b76bc659ab0a1617fbd7207af6b0b7b10601734f779ad26a1a5989bb34f66b8c"
+  },
+  "source_completion_sha256": "62c46e4368d10b143943bf375dc552559beec1b57e3264c4df2de4fba497ede4",
+  "runs": [
+    {
+      "label": "E_dagli_oH_s1",
+      "arm": "K2_packed",
+      "ok": true,
+      "total_s": 169.71,
+      "peak_rss_mb": 233.3,
+      "time_to_first_incumbent_s": 5.39,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "E_dagli_oH_s1",
+      "arm": "Full_packed",
+      "ok": true,
+      "total_s": 169.88,
+      "peak_rss_mb": 264.0,
+      "time_to_first_incumbent_s": 6.38,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "E_dagli_oH_s1",
+      "arm": "FS_packed",
+      "ok": true,
+      "total_s": 169.46,
+      "peak_rss_mb": 264.3,
+      "time_to_first_incumbent_s": 7.62,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "E_dagli_oH_s1",
+      "arm": "F2D_packed",
+      "ok": true,
+      "total_s": 169.56,
+      "peak_rss_mb": 204.9,
+      "time_to_first_incumbent_s": 3.32,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "prob_40",
+      "arm": "FS_packed",
+      "ok": true,
+      "total_s": 170.2,
+      "peak_rss_mb": 308.9,
+      "time_to_first_incumbent_s": 9.7,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "prob_40",
+      "arm": "K2_packed",
+      "ok": true,
+      "total_s": 170.56,
+      "peak_rss_mb": 263.6,
+      "time_to_first_incumbent_s": 5.97,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "prob_40",
+      "arm": "F2D_packed",
+      "ok": true,
+      "total_s": 170.59,
+      "peak_rss_mb": 232.8,
+      "time_to_first_incumbent_s": 4.36,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "prob_40",
+      "arm": "Full_packed",
+      "ok": true,
+      "total_s": 170.08,
+      "peak_rss_mb": 291.5,
+      "time_to_first_incumbent_s": 7.67,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "S_n500_s1",
+      "arm": "K2_packed",
+      "ok": true,
+      "total_s": 171.04,
+      "peak_rss_mb": 359.1,
+      "time_to_first_incumbent_s": 11.74,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "S_n500_s1",
+      "arm": "Full_packed",
+      "ok": true,
+      "total_s": 170.78,
+      "peak_rss_mb": 405.9,
+      "time_to_first_incumbent_s": 12.89,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "S_n500_s1",
+      "arm": "FS_packed",
+      "ok": true,
+      "total_s": 170.32,
+      "peak_rss_mb": 418.3,
+      "time_to_first_incumbent_s": 17.85,
+      "stage": null,
+      "err": null
+    },
+    {
+      "label": "S_n500_s1",
+      "arm": "F2D_packed",
+      "ok": true,
+      "total_s": 170.76,
+      "peak_rss_mb": 314.0,
+      "time_to_first_incumbent_s": 8.0,
+      "stage": null,
+      "err": null
+    }
+  ],
+  "created": "2026-10-07 17:02:14"
+}

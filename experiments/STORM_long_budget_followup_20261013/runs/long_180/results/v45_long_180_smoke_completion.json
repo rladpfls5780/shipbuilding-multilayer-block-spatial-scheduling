@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "suite": "v45_long_180_smoke",
+  "runs": 4,
+  "blocks": 2,
+  "failures": 0,
+  "output_sha256": "14e0baaafdd3a736e5c56377f138cb5d4c90c7538e387eb15481e37485a2f3bb",
+  "block_sha256": {
+    "X_d4_oH_r35_s1__seed01.json": "1bbaf3c7293feafb3f71c63a5151ce22bc977a0e0a08466204c34958b99816a6",
+    "X_d6_oM_r50_s3__seed01.json": "08d42c5b0de882aa760a8e0e3428c695f13e70ccf0e7f9c57457dc148bcfaa62"
+  },
+  "run_meta_sha256": "7441b17347979f84cdc35537f98d94b0a6a0dbf8abc509f948a32774faa2f742",
+  "finished": "2026-10-13 18:22:03"
+}

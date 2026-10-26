@@ -1,0 +1,91 @@
+{
+ "instance": "M_n10_d25_s3",
+ "placements": [
+  [
+   0,
+   2,
+   0,
+   0,
+   10
+  ],
+  [
+   1,
+   0,
+   0,
+   0,
+   23
+  ],
+  [
+   2,
+   2,
+   16,
+   8,
+   10
+  ],
+  [
+   3,
+   2,
+   12,
+   0,
+   12
+  ],
+  [
+   4,
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   5,
+   2,
+   4,
+   12,
+   14
+  ],
+  [
+   6,
+   0,
+   24,
+   0,
+   22
+  ],
+  [
+   7,
+   0,
+   28,
+   0,
+   1
+  ],
+  [
+   8,
+   0,
+   28,
+   0,
+   9
+  ],
+  [
+   9,
+   0,
+   20,
+   0,
+   4
+  ]
+ ],
+ "objective": 1413351.0,
+ "source": "gurobi_2L_feasibility_search (MIPFocus=1, 600 s, Threads=12, Seed=1)",
+ "gen_s": 602.2,
+ "checker_feasible": true,
+ "checker_objective": 1413351.0,
+ "checker_stage": 5,
+ "grid": {
+  "POS_STRIDE": 4,
+  "ORIENTS": [
+   0,
+   2
+  ],
+  "E_WINDOW": 16,
+  "E_STRIDE": 2
+ },
+ "sha256": "97ce4caf3c563a10e6cfd0c6ced79f5b31c5872d23b32ceae8bdccc7edce2594"
+}

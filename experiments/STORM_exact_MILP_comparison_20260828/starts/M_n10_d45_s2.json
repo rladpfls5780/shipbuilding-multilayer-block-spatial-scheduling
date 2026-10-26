@@ -1,0 +1,7 @@
+{
+ "instance": "M_n10_d45_s2",
+ "placements": null,
+ "source": "gurobi_2L_feasibility_search (MIPFocus=1, 600 s, Threads=12, Seed=1)",
+ "search_status": "INFEASIBLE",
+ "error": "2L model INFEASIBLE on candidate grid - no 2L-feasible start exists"
+}

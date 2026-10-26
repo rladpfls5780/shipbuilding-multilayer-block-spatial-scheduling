@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "suite": "ea_smoke180",
+  "criterion": "every smoke run checker-accepted with its schedule kept, and the analysis self-check passes (see protocol_EA.md)",
+  "self_check": {
+    "pass": true,
+    "problems": [],
+    "blocks": [
+      {
+        "label": "X_d4_oH_r35_s1",
+        "seed": 1,
+        "full_only_placements": 15,
+        "blocks_involved": 32,
+        "conflict_pairs": 17,
+        "attributable_pct": 13.887266699726114,
+        "analysis_s": 1.71
+      },
+      {
+        "label": "X_d6_oH_r35_s1",
+        "seed": 1,
+        "full_only_placements": 9,
+        "blocks_involved": 18,
+        "conflict_pairs": 9,
+        "attributable_pct": 10.897256593853028,
+        "analysis_s": 1.1
+      }
+    ]
+  },
+  "tool_sha256": {
+    "ea_manifest.json": "59f63d2e141eb0444ccbfdf5e625d038b457b4cf9b3d483a040dec6a735fe4c4",
+    "ea_common.py": "62b7882e4107fb672d3a773e4c8651833a7342c9a91b19b4dcc63d6f8ebe6efd",
+    "run_ea.py": "d822bdd543409e59c3bea2d21d22dface5bf422f62cf2e0584a6eb94869ca39c",
+    "analyze_ea.py": "0f971131f3fffbcca44108d34bc4ceee77838cd16e87de0de03fba04015e44bf"
+  },
+  "source_completion_sha256": "95c790c508738d7bf05e9d996e873b823381445b9b9d7c41693853e4895ce6a2",
+  "failures": [],
+  "created": "2026-10-07 13:25:20"
+}

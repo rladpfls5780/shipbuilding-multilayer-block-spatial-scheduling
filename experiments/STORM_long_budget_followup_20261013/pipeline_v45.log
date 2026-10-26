@@ -1,0 +1,179 @@
+2026-10-13T18:26:20.8122066+09:00 START full-180
+EB full: instances=24 seeds=5 arms=2 runs=240 workers=6 budget=180
+instances: 24 checked, 0 copied
+sleep prevention: on
+existing_blocks=0 pending_blocks=120
+[10-13 18:32] [2/240] X_d4_oH_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 18:32] [4/240] X_d4_oH_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 18:32] [6/240] X_d4_oH_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 18:32] [8/240] X_d4_oH_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 18:32] [10/240] X_d4_oH_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 18:32] [12/240] X_d4_oH_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 18:37] [14/240] X_d4_oM_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 18:37] [16/240] X_d4_oM_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 18:37] [18/240] X_d4_oM_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 18:37] [20/240] X_d4_oM_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 18:37] [22/240] X_d4_oM_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 18:37] [24/240] X_d4_oM_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 18:43] [26/240] X_d6_oH_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 18:43] [28/240] X_d6_oH_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 18:43] [30/240] X_d6_oH_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 18:43] [32/240] X_d6_oH_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 18:43] [34/240] X_d6_oH_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 18:43] [36/240] X_d6_oH_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 18:48] [38/240] X_d6_oM_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 18:48] [40/240] X_d6_oM_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 18:49] [42/240] X_d6_oM_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 18:49] [44/240] X_d6_oM_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 18:49] [46/240] X_d6_oM_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 18:49] [48/240] X_d6_oM_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 18:54] [50/240] X_d4_oH_r35_s1 seed=2 Full:ok, K2:ok
+[10-13 18:54] [52/240] X_d4_oH_r35_s2 seed=2 K2:ok, Full:ok
+[10-13 18:54] [54/240] X_d4_oH_r35_s3 seed=2 Full:ok, K2:ok
+[10-13 18:54] [56/240] X_d4_oH_r50_s1 seed=2 K2:ok, Full:ok
+[10-13 18:54] [58/240] X_d4_oH_r50_s2 seed=2 Full:ok, K2:ok
+[10-13 18:54] [60/240] X_d4_oH_r50_s3 seed=2 K2:ok, Full:ok
+[10-13 19:00] [62/240] X_d4_oM_r35_s3 seed=2 Full:ok, K2:ok
+[10-13 19:00] [64/240] X_d4_oM_r35_s2 seed=2 K2:ok, Full:ok
+[10-13 19:00] [66/240] X_d4_oM_r35_s1 seed=2 Full:ok, K2:ok
+[10-13 19:00] [68/240] X_d4_oM_r50_s1 seed=2 K2:ok, Full:ok
+[10-13 19:00] [70/240] X_d4_oM_r50_s2 seed=2 Full:ok, K2:ok
+[10-13 19:00] [72/240] X_d4_oM_r50_s3 seed=2 K2:ok, Full:ok
+[10-13 19:05] [74/240] X_d6_oH_r50_s1 seed=2 K2:ok, Full:ok
+[10-13 19:05] [76/240] X_d6_oH_r35_s1 seed=2 Full:ok, K2:ok
+[10-13 19:05] [78/240] X_d6_oH_r35_s3 seed=2 Full:ok, K2:ok
+[10-13 19:05] [80/240] X_d6_oH_r35_s2 seed=2 K2:ok, Full:ok
+[10-13 19:06] [82/240] X_d6_oH_r50_s2 seed=2 Full:ok, K2:ok
+[10-13 19:06] [84/240] X_d6_oH_r50_s3 seed=2 K2:ok, Full:ok
+[10-13 19:11] [86/240] X_d6_oM_r35_s1 seed=2 Full:ok, K2:ok
+[10-13 19:11] [88/240] X_d6_oM_r35_s2 seed=2 K2:ok, Full:ok
+[10-13 19:11] [90/240] X_d6_oM_r35_s3 seed=2 Full:ok, K2:ok
+[10-13 19:11] [92/240] X_d6_oM_r50_s1 seed=2 K2:ok, Full:ok
+[10-13 19:11] [94/240] X_d6_oM_r50_s2 seed=2 Full:ok, K2:ok
+[10-13 19:11] [96/240] X_d6_oM_r50_s3 seed=2 K2:ok, Full:ok
+[10-13 19:17] [98/240] X_d4_oH_r35_s1 seed=3 K2:ok, Full:ok
+[10-13 19:17] [100/240] X_d4_oH_r35_s2 seed=3 Full:ok, K2:ok
+[10-13 19:17] [102/240] X_d4_oH_r35_s3 seed=3 K2:ok, Full:ok
+[10-13 19:17] [104/240] X_d4_oH_r50_s2 seed=3 K2:ok, Full:ok
+[10-13 19:17] [106/240] X_d4_oH_r50_s1 seed=3 Full:ok, K2:ok
+[10-13 19:17] [108/240] X_d4_oH_r50_s3 seed=3 Full:ok, K2:ok
+[10-13 19:22] [110/240] X_d4_oM_r35_s2 seed=3 Full:ok, K2:ok
+[10-13 19:22] [112/240] X_d4_oM_r35_s1 seed=3 K2:ok, Full:ok
+[10-13 19:22] [114/240] X_d4_oM_r50_s1 seed=3 Full:ok, K2:ok
+[10-13 19:22] [116/240] X_d4_oM_r50_s3 seed=3 Full:ok, K2:ok
+[10-13 19:22] [118/240] X_d4_oM_r50_s2 seed=3 K2:ok, Full:ok
+[10-13 19:22] [120/240] X_d4_oM_r35_s3 seed=3 K2:ok, Full:ok
+[10-13 19:28] [122/240] X_d6_oH_r35_s1 seed=3 K2:ok, Full:ok
+[10-13 19:28] [124/240] X_d6_oH_r35_s2 seed=3 Full:ok, K2:ok
+[10-13 19:28] [126/240] X_d6_oH_r35_s3 seed=3 K2:ok, Full:ok
+[10-13 19:28] [128/240] X_d6_oH_r50_s1 seed=3 Full:ok, K2:ok
+[10-13 19:28] [130/240] X_d6_oH_r50_s3 seed=3 Full:ok, K2:ok
+[10-13 19:28] [132/240] X_d6_oH_r50_s2 seed=3 K2:ok, Full:ok
+[10-13 19:34] [134/240] X_d6_oM_r35_s1 seed=3 K2:ok, Full:ok
+[10-13 19:34] [136/240] X_d6_oM_r35_s3 seed=3 K2:ok, Full:ok
+[10-13 19:34] [138/240] X_d6_oM_r35_s2 seed=3 Full:ok, K2:ok
+[10-13 19:34] [140/240] X_d6_oM_r50_s1 seed=3 Full:ok, K2:ok
+[10-13 19:34] [142/240] X_d6_oM_r50_s2 seed=3 K2:ok, Full:ok
+[10-13 19:34] [144/240] X_d6_oM_r50_s3 seed=3 Full:ok, K2:ok
+[10-13 19:39] [146/240] X_d4_oH_r35_s1 seed=4 Full:ok, K2:ok
+[10-13 19:39] [148/240] X_d4_oH_r35_s3 seed=4 Full:ok, K2:ok
+[10-13 19:39] [150/240] X_d4_oH_r35_s2 seed=4 K2:ok, Full:ok
+[10-13 19:39] [152/240] X_d4_oH_r50_s1 seed=4 K2:ok, Full:ok
+[10-13 19:39] [154/240] X_d4_oH_r50_s2 seed=4 Full:ok, K2:ok
+[10-13 19:39] [156/240] X_d4_oH_r50_s3 seed=4 K2:ok, Full:ok
+[10-13 19:45] [158/240] X_d4_oM_r35_s1 seed=4 Full:ok, K2:ok
+[10-13 19:45] [160/240] X_d4_oM_r35_s2 seed=4 K2:ok, Full:ok
+[10-13 19:45] [162/240] X_d4_oM_r35_s3 seed=4 Full:ok, K2:ok
+[10-13 19:45] [164/240] X_d4_oM_r50_s1 seed=4 K2:ok, Full:ok
+[10-13 19:45] [166/240] X_d4_oM_r50_s2 seed=4 Full:ok, K2:ok
+[10-13 19:45] [168/240] X_d4_oM_r50_s3 seed=4 K2:ok, Full:ok
+[10-13 19:51] [170/240] X_d6_oH_r35_s1 seed=4 Full:ok, K2:ok
+[10-13 19:51] [172/240] X_d6_oH_r35_s2 seed=4 K2:ok, Full:ok
+[10-13 19:51] [174/240] X_d6_oH_r35_s3 seed=4 Full:ok, K2:ok
+[10-13 19:51] [176/240] X_d6_oH_r50_s1 seed=4 K2:ok, Full:ok
+[10-13 19:51] [178/240] X_d6_oH_r50_s2 seed=4 Full:ok, K2:ok
+[10-13 19:51] [180/240] X_d6_oH_r50_s3 seed=4 K2:ok, Full:ok
+[10-13 19:56] [182/240] X_d6_oM_r35_s1 seed=4 Full:ok, K2:ok
+[10-13 19:56] [184/240] X_d6_oM_r35_s2 seed=4 K2:ok, Full:ok
+[10-13 19:56] [186/240] X_d6_oM_r35_s3 seed=4 Full:ok, K2:ok
+[10-13 19:56] [188/240] X_d6_oM_r50_s1 seed=4 K2:ok, Full:ok
+[10-13 19:56] [190/240] X_d6_oM_r50_s2 seed=4 Full:ok, K2:ok
+[10-13 19:56] [192/240] X_d6_oM_r50_s3 seed=4 K2:ok, Full:ok
+[10-13 20:02] [194/240] X_d4_oH_r35_s1 seed=5 K2:ok, Full:ok
+[10-13 20:02] [196/240] X_d4_oH_r35_s2 seed=5 Full:ok, K2:ok
+[10-13 20:02] [198/240] X_d4_oH_r50_s1 seed=5 Full:ok, K2:ok
+[10-13 20:02] [200/240] X_d4_oH_r35_s3 seed=5 K2:ok, Full:ok
+[10-13 20:02] [202/240] X_d4_oH_r50_s2 seed=5 K2:ok, Full:ok
+[10-13 20:02] [204/240] X_d4_oH_r50_s3 seed=5 Full:ok, K2:ok
+[10-13 20:08] [206/240] X_d4_oM_r35_s1 seed=5 K2:ok, Full:ok
+[10-13 20:08] [208/240] X_d4_oM_r35_s2 seed=5 Full:ok, K2:ok
+[10-13 20:08] [210/240] X_d4_oM_r35_s3 seed=5 K2:ok, Full:ok
+[10-13 20:08] [212/240] X_d4_oM_r50_s1 seed=5 Full:ok, K2:ok
+[10-13 20:08] [214/240] X_d4_oM_r50_s2 seed=5 K2:ok, Full:ok
+[10-13 20:08] [216/240] X_d4_oM_r50_s3 seed=5 Full:ok, K2:ok
+[10-13 20:13] [218/240] X_d6_oH_r35_s1 seed=5 K2:ok, Full:ok
+[10-13 20:13] [220/240] X_d6_oH_r35_s3 seed=5 K2:ok, Full:ok
+[10-13 20:13] [222/240] X_d6_oH_r50_s1 seed=5 Full:ok, K2:ok
+[10-13 20:13] [224/240] X_d6_oH_r35_s2 seed=5 Full:ok, K2:ok
+[10-13 20:13] [226/240] X_d6_oH_r50_s2 seed=5 K2:ok, Full:ok
+[10-13 20:13] [228/240] X_d6_oH_r50_s3 seed=5 Full:ok, K2:ok
+[10-13 20:19] [230/240] X_d6_oM_r35_s1 seed=5 K2:ok, Full:ok
+[10-13 20:19] [232/240] X_d6_oM_r35_s2 seed=5 Full:ok, K2:ok
+[10-13 20:19] [234/240] X_d6_oM_r35_s3 seed=5 K2:ok, Full:ok
+[10-13 20:19] [236/240] X_d6_oM_r50_s1 seed=5 Full:ok, K2:ok
+[10-13 20:19] [238/240] X_d6_oM_r50_s2 seed=5 K2:ok, Full:ok
+[10-13 20:19] [240/240] X_d6_oM_r50_s3 seed=5 Full:ok, K2:ok
+complete: runs=240 failures=0
+2026-10-13T20:19:38.8696414+09:00 PASS full-180
+2026-10-13T20:19:38.8708257+09:00 START smoke-600
+EB smoke: instances=2 seeds=1 arms=2 runs=4 workers=6 budget=600
+instances: 24 checked, 0 copied
+sleep prevention: on
+existing_blocks=0 pending_blocks=2
+[10-13 20:39] [2/4] X_d6_oM_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 20:39] [4/4] X_d4_oH_r35_s1 seed=1 K2:ok, Full:ok
+complete: runs=4 failures=0
+smoke gate PASS -> C:\Users\USER\Desktop\OGC 2026\논문준비\_work\rev45_20261013\experiments\runs\long_600\results\v45_long_600_smoke_gate.json
+2026-10-13T20:39:19.3372123+09:00 PASS smoke-600
+2026-10-13T20:39:19.3397137+09:00 START full-600
+EB full: instances=24 seeds=5 arms=2 runs=240 workers=6 budget=600
+instances: 24 checked, 0 copied
+sleep prevention: on
+existing_blocks=0 pending_blocks=120
+[10-13 20:58] [2/240] X_d4_oH_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 20:58] [4/240] X_d4_oH_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 20:58] [6/240] X_d4_oH_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 20:58] [8/240] X_d4_oH_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 20:58] [10/240] X_d4_oH_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 20:59] [12/240] X_d4_oH_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 21:18] [14/240] X_d4_oM_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 21:18] [16/240] X_d4_oM_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 21:18] [18/240] X_d4_oM_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 21:18] [20/240] X_d4_oM_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 21:18] [22/240] X_d4_oM_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 21:18] [24/240] X_d4_oM_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 21:38] [26/240] X_d6_oH_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 21:38] [28/240] X_d6_oH_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 21:38] [30/240] X_d6_oH_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 21:38] [32/240] X_d6_oH_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 21:38] [34/240] X_d6_oH_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 21:38] [36/240] X_d6_oH_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 21:57] [38/240] X_d6_oM_r35_s2 seed=1 Full:ok, K2:ok
+[10-13 21:57] [40/240] X_d6_oM_r35_s1 seed=1 K2:ok, Full:ok
+[10-13 21:57] [42/240] X_d6_oM_r35_s3 seed=1 K2:ok, Full:ok
+[10-13 21:57] [44/240] X_d6_oM_r50_s2 seed=1 K2:ok, Full:ok
+[10-13 21:57] [46/240] X_d6_oM_r50_s1 seed=1 Full:ok, K2:ok
+[10-13 21:58] [48/240] X_d6_oM_r50_s3 seed=1 Full:ok, K2:ok
+[10-13 22:17] [50/240] X_d4_oH_r35_s1 seed=2 Full:ok, K2:ok
+[10-13 22:17] [52/240] X_d4_oH_r50_s1 seed=2 K2:ok, Full:ok
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\OGC 2026\논문준비\_work\rev45_20261013\experiments\prepare_validation.py", line 285, in <module>
+    main()
+  File "C:\Users\USER\Desktop\OGC 2026\논문준비\_work\rev45_20261013\experiments\prepare_validation.py", line 281, in main
+    runner.main()
+  File "C:\Users\USER\Desktop\OGC 2026\논문준비\STORM_EB_broad_complete_config_20261007\run_eb.py", line 355, in main
+    materialize_jsonl(existing, output, labels, seeds)
+  File "C:\Users\USER\Desktop\OGC 2026\논문준비\STORM_EB_broad_complete_config_20261007\run_eb.py", line 188, in materialize_jsonl
+    os.replace(tmp, output)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\USER\\Desktop\\OGC 2026\\논문준비\\_work\\rev45_20261013\\experiments\\runs\\long_600\\results\\v45_long_600.jsonl.tmp' -> 'C:\\Users\\USER\\Desktop\\OGC 2026\\논문준비\\_work\\rev45_20261013\\experiments\\runs\\long_600\\results\\v45_long_600.jsonl'
+2026-10-14T03:12:33.1225294+09:00 PIPELINE FAILED: full-600 failed with exit code 1

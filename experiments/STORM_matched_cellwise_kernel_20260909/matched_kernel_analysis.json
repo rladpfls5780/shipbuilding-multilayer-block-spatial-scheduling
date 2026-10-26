@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "scope": "prepared-kernel comparison; occupancy conversion and output allocation excluded",
+  "matching_controls": [
+    "all kernels compiled",
+    "same candidate order",
+    "same early-stop limit",
+    "same prepared occupancy window",
+    "sparse baseline visits occupied mask cells only"
+  ],
+  "states": 480,
+  "timed_scan_eligible_states": 288,
+  "empty_lattice_states": 192,
+  "instances": 20,
+  "candidate_order_exact": true,
+  "median_dense_cell_over_packed": 5.705413596548963,
+  "dense_stratified_bootstrap_95_ci": [
+    5.492507372316827,
+    5.867018837567143
+  ],
+  "median_sparse_cell_over_packed": 2.622042351972997,
+  "sparse_stratified_bootstrap_95_ci": [
+    2.153950953678474,
+    3.131875043592486
+  ],
+  "per_instance": [
+    {
+      "instance": "X_d6_oH_r35_s1",
+      "median_dense_cell_ratio": 4.075343553925817,
+      "median_sparse_cell_ratio": 1.3765534716977386
+    },
+    {
+      "instance": "X_d6_oH_r35_s2",
+      "median_dense_cell_ratio": 5.538216318785579,
+      "median_sparse_cell_ratio": 2.0228203318037417
+    },
+    {
+      "instance": "X_d6_oH_r35_s3",
+      "median_dense_cell_ratio": 5.693857331571995,
+      "median_sparse_cell_ratio": 2.9050528401585205
+    },
+    {
+      "instance": "X_d6_oH_r35_s4",
+      "median_dense_cell_ratio": 5.596296745755066,
+      "median_sparse_cell_ratio": 3.8460912558940623
+    },
+    {
+      "instance": "X_d6_oH_r35_s5",
+      "median_dense_cell_ratio": 5.71696986152593,
+      "median_sparse_cell_ratio": 2.2597299444003176
+    },
+    {
+      "instance": "X_d6_oH_r50_s1",
+      "median_dense_cell_ratio": 4.848824188129899,
+      "median_sparse_cell_ratio": 1.7565077171158718
+    },
+    {
+      "instance": "X_d6_oH_r50_s2",
+      "median_dense_cell_ratio": 6.436237893146131,
+      "median_sparse_cell_ratio": 1.9218403021149717
+    },
+    {
+      "instance": "X_d6_oH_r50_s3",
+      "median_dense_cell_ratio": 6.662469746358824,
+      "median_sparse_cell_ratio": 1.9880271078016751
+    },
+    {
+      "instance": "X_d6_oH_r50_s4",
+      "median_dense_cell_ratio": 7.03466867705834,
+      "median_sparse_cell_ratio": 2.594473570094172
+    },
+    {
+      "instance": "X_d6_oH_r50_s5",
+      "median_dense_cell_ratio": 7.742599906848325,
+      "median_sparse_cell_ratio": 4.147144974715327
+    },
+    {
+      "instance": "X_d6_oM_r35_s1",
+      "median_dense_cell_ratio": 4.68814055636896,
+      "median_sparse_cell_ratio": 2.0655133749799774
+    },
+    {
+      "instance": "X_d6_oM_r35_s2",
+      "median_dense_cell_ratio": 5.004571422954946,
+      "median_sparse_cell_ratio": 3.1900836592267297
+    },
+    {
+      "instance": "X_d6_oM_r35_s3",
+      "median_dense_cell_ratio": 5.446798425848075,
+      "median_sparse_cell_ratio": 2.3680436105248135
+    },
+    {
+      "instance": "X_d6_oM_r35_s4",
+      "median_dense_cell_ratio": 5.544106505033012,
+      "median_sparse_cell_ratio": 2.153950953678474
+    },
+    {
+      "instance": "X_d6_oM_r35_s5",
+      "median_dense_cell_ratio": 5.833574704320541,
+      "median_sparse_cell_ratio": 3.5970573051109964
+    },
+    {
+      "instance": "X_d6_oM_r50_s1",
+      "median_dense_cell_ratio": 4.015354612224135,
+      "median_sparse_cell_ratio": 3.0736664279582424
+    },
+    {
+      "instance": "X_d6_oM_r50_s2",
+      "median_dense_cell_ratio": 6.325030170956224,
+      "median_sparse_cell_ratio": 2.86202317823495
+    },
+    {
+      "instance": "X_d6_oM_r50_s3",
+      "median_dense_cell_ratio": 5.861766726498928,
+      "median_sparse_cell_ratio": 3.4980637959939997
+    },
+    {
+      "instance": "X_d6_oM_r50_s4",
+      "median_dense_cell_ratio": 7.442088895631068,
+      "median_sparse_cell_ratio": 2.6496111338518213
+    },
+    {
+      "instance": "X_d6_oM_r50_s5",
+      "median_dense_cell_ratio": 6.13774092937922,
+      "median_sparse_cell_ratio": 3.779977901631944
+    }
+  ],
+  "runner_sha256": "08aa0da86e057be074b0ee56b7dbcd0acb7e9f7dddb7801582e7297f8e1b6273",
+  "source_build": {
+    "engine_sha": "1b5552a437e410e6630e5edd25ab00b1412fcc3b31c16dce1da83004e07a58c6",
+    "checker_sha": "564ff61d6d7a652606fad8bec2aebfcfd35cc51b64d0c6abb747c2af9dc4e69f",
+    "solver_md5": "f1f9ff791df9ddbbd2c8f4934d6b431e",
+    "checker_md5": "d38be094b28a1014ed5e6999d6a7f01a"
+  },
+  "started": "2026-09-09 17:14:53",
+  "finished": "2026-09-09 17:18:06",
+  "environment": {
+    "python_executable": "C:\\Users\\USER\\miniconda3\\python.exe",
+    "python": "3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:20:11) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 28,
+    "numpy": "2.3.1",
+    "numba": "0.67.0",
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMBA_NUM_THREADS": null
+    }
+  }
+}

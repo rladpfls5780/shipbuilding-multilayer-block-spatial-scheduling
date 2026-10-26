@@ -1,0 +1,8 @@
+{
+  "gate": "PASS",
+  "primary_inference_valid": true,
+  "rows": 3,
+  "failures": [],
+  "failure_stage_counts": {},
+  "source_sha256": "c5e437ffd9e50829c299ff9ef0617a2f8048b97aa2024268b1f0c46c7f6e323d"
+}

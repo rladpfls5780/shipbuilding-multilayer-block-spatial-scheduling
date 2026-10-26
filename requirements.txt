@@ -1,0 +1,11 @@
+# Recomputing the analyses (reproduce/verify_analyses.py)
+numpy>=1.24
+shapely>=2.0
+# The EA check (conflict re-scan with the frozen solver) also needs numba.
+
+# Re-running the searches used exactly these versions (Python 3.12.3):
+#   numpy==2.3.1
+#   numba==0.67.0
+#   shapely==2.1.2
+# The exact MILP comparison (experiments/STORM_exact_MILP_comparison_20260828/scripts/milp_exact.py)
+# additionally needs scipy and gurobipy (Gurobi 13.0.2 was used) and a Gurobi license.

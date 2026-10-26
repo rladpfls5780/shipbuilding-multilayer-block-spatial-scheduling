@@ -1,0 +1,1625 @@
+{
+  "protocol_version": "EB-1.0",
+  "title": "Broad complete-configuration comparison: K2, Full, F2D, and FS on the 104 benchmark instances",
+  "frozen_before_outcomes": "2026-10-07",
+  "status": "prespecified broad complete-configuration follow-up; designed after earlier results on the same instances (Table 2) and after E9",
+  "e9_reference": {
+    "folder": "STORM_E9_unified_depth_checking_20261001",
+    "files_sha256": {
+      "e9_manifest.json": "e1d087011c5a33bcb40e5f1677fca2818a3c79b4de177de2aec71085ae42c91d",
+      "fair_search_one.py": "f6b34b2697db8db25727d723c957f4f035ae2cddf8b89195c515e0a65bf4f513",
+      "fair_check_one.py": "93a95f10e0c27adae29f9f3702bbb37306fa4b283cae18cbfa7d8a5f9a112ca6",
+      "transforms.py": "67a85935c40a80d45ed393e09a3cf124e738f5080d3de7aabe2c13b2e11d5e89"
+    }
+  },
+  "harness_origin": {
+    "run_arm": "copied from fairness_local.run_arm (runtime fairness_local.py, sha256 6e4a7469b3e5c381a78bee9bf3ee3823c25d6a7716ef368765fb2e50b2dd12f6), strict-deadline branch only; the one addition keeps the final schedule from the sidecar before the temporary files are removed"
+  },
+  "runs": {
+    "suite": "eb_broad_complete_strict180",
+    "smoke_suite": "eb_smoke180",
+    "smoke_labels": [
+      "S_n500_s1",
+      "prob_40",
+      "E_dagli_oH_s1"
+    ],
+    "seeds": 10,
+    "arms": {
+      "K2_packed": {
+        "transform": "k2",
+        "scan_backend": "packed"
+      },
+      "Full_packed": {
+        "transform": "none",
+        "scan_backend": "packed"
+      },
+      "F2D_packed": {
+        "transform": "k1",
+        "scan_backend": "packed"
+      },
+      "FS_packed": {
+        "transform": "fullstack",
+        "scan_backend": "packed"
+      }
+    },
+    "williams4": [
+      [
+        "K2_packed",
+        "Full_packed",
+        "FS_packed",
+        "F2D_packed"
+      ],
+      [
+        "Full_packed",
+        "F2D_packed",
+        "K2_packed",
+        "FS_packed"
+      ],
+      [
+        "F2D_packed",
+        "FS_packed",
+        "Full_packed",
+        "K2_packed"
+      ],
+      [
+        "FS_packed",
+        "K2_packed",
+        "F2D_packed",
+        "Full_packed"
+      ]
+    ],
+    "budget_s": 180.0,
+    "workers": 6
+  },
+  "analysis": {
+    "min_valid_seeds_per_instance": 5,
+    "bootstrap_reps": 100000,
+    "bootstrap_seed": 20261008,
+    "gap": "100 (Z[reference] - Z[Full]) / Z[reference] per (instance, seed) cell; 0 when both objectives are 0; undefined (left out and counted) when only the reference objective is 0",
+    "primary": {
+      "name": "P1_full_vs_k2_changed",
+      "reference": "K2_packed",
+      "population": "changed"
+    },
+    "secondary": [
+      {
+        "name": "S1_full_vs_f2d_all",
+        "reference": "F2D_packed",
+        "population": "all"
+      },
+      {
+        "name": "S2_full_vs_fs_all",
+        "reference": "FS_packed",
+        "population": "all"
+      }
+    ],
+    "negative_control": {
+      "name": "N1_full_vs_k2_identical",
+      "reference": "K2_packed",
+      "population": "identical"
+    },
+    "strata": "instance set (OGC, calib, scale, esicup) within the population"
+  },
+  "instances": [
+    {
+      "label": "prob_1",
+      "set": "OGC",
+      "file": "instances/OGC/prob_1.json",
+      "sha256": "cfc8ef491797c29c7e93e676f7bdb302770808e5bb90024551d4513ab1b1626b",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_1.json"
+      }
+    },
+    {
+      "label": "prob_2",
+      "set": "OGC",
+      "file": "instances/OGC/prob_2.json",
+      "sha256": "940f837283b34e14d30972be28d8b453482e24706687d1791dc11e11ffbeab1c",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_2.json"
+      }
+    },
+    {
+      "label": "prob_3",
+      "set": "OGC",
+      "file": "instances/OGC/prob_3.json",
+      "sha256": "876b92509ef6f46ff7e262aadf73188ee728aab7cd6457f4bc4332e501fbe2f8",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_3.json"
+      }
+    },
+    {
+      "label": "prob_4",
+      "set": "OGC",
+      "file": "instances/OGC/prob_4.json",
+      "sha256": "083c542f989fe84f0e3fb0833bd761c9048ee91b834c48db36574a6290d119c9",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_4.json"
+      }
+    },
+    {
+      "label": "prob_5",
+      "set": "OGC",
+      "file": "instances/OGC/prob_5.json",
+      "sha256": "09df36a4d17c213d6cf07a5584317a160533c0f6757375c1ab8bf917f8e6ec71",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_5.json"
+      }
+    },
+    {
+      "label": "prob_6",
+      "set": "OGC",
+      "file": "instances/OGC/prob_6.json",
+      "sha256": "89f5f1394d401292249a3f649d281560f75e0b18ef0c4494a878ba7ae42727dd",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_6.json"
+      }
+    },
+    {
+      "label": "prob_7",
+      "set": "OGC",
+      "file": "instances/OGC/prob_7.json",
+      "sha256": "f628dd71f102eb879463c14a8d3e1bf21bbc67177f52b1fa7e93ebc9c8e06179",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_7.json"
+      }
+    },
+    {
+      "label": "prob_8",
+      "set": "OGC",
+      "file": "instances/OGC/prob_8.json",
+      "sha256": "2ded41a5b5559e3659cd35c545ef47ec83cdf4d4a474c6c81d4f6a62f799bfd8",
+      "n_blocks": 150,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_8.json"
+      }
+    },
+    {
+      "label": "prob_9",
+      "set": "OGC",
+      "file": "instances/OGC/prob_9.json",
+      "sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_9.json"
+      }
+    },
+    {
+      "label": "prob_10",
+      "set": "OGC",
+      "file": "instances/OGC/prob_10.json",
+      "sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_10.json"
+      }
+    },
+    {
+      "label": "prob_11",
+      "set": "OGC",
+      "file": "instances/OGC/prob_11.json",
+      "sha256": "e3d23c29f487fec465b8d214766ed33d1a8837c3bfbaa865e0d23fe2b86a0595",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_11.json"
+      }
+    },
+    {
+      "label": "prob_12",
+      "set": "OGC",
+      "file": "instances/OGC/prob_12.json",
+      "sha256": "25a48e10df48262b2b03c8a70c906114fdd496ce6820d4b5ffd2d96e2c539f35",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_12.json"
+      }
+    },
+    {
+      "label": "prob_13",
+      "set": "OGC",
+      "file": "instances/OGC/prob_13.json",
+      "sha256": "c9f80bc0a084fe8398d138216af24c4af38059371364945d2435aeb9866a66a6",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_13.json"
+      }
+    },
+    {
+      "label": "prob_14",
+      "set": "OGC",
+      "file": "instances/OGC/prob_14.json",
+      "sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_14.json"
+      }
+    },
+    {
+      "label": "prob_15",
+      "set": "OGC",
+      "file": "instances/OGC/prob_15.json",
+      "sha256": "35bf75bd4623da91b29c85c70c5267d20195a7eda1593416954c533ccd84db5d",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_15.json"
+      }
+    },
+    {
+      "label": "prob_16",
+      "set": "OGC",
+      "file": "instances/OGC/prob_16.json",
+      "sha256": "f2da1f9aa5b9444096169e1dfe1b5f3d52baab4bcb57aaa098e39bec46b8414d",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_16.json"
+      }
+    },
+    {
+      "label": "prob_17",
+      "set": "OGC",
+      "file": "instances/OGC/prob_17.json",
+      "sha256": "ad039b418fe1264896e25ac109fb1f526ebfa495567250059267c31cf6570b7a",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_17.json"
+      }
+    },
+    {
+      "label": "prob_18",
+      "set": "OGC",
+      "file": "instances/OGC/prob_18.json",
+      "sha256": "fa90bc58bc76294c7bb35f10aba9563e0adbdc62543cb7d6394ea82f0667fbe5",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_18.json"
+      }
+    },
+    {
+      "label": "prob_19",
+      "set": "OGC",
+      "file": "instances/OGC/prob_19.json",
+      "sha256": "5e85387a0de3fb1c46d07b536795f00f6be4e50c26d548a204da9cfe0246cc72",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_19.json"
+      }
+    },
+    {
+      "label": "prob_20",
+      "set": "OGC",
+      "file": "instances/OGC/prob_20.json",
+      "sha256": "bb3eb8c6fbef8d1dee0134c6cef6504dd495ae53a258676d92f6ac53356c75d4",
+      "n_blocks": 300,
+      "n_bays": 5,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_20.json"
+      }
+    },
+    {
+      "label": "prob_21",
+      "set": "OGC",
+      "file": "instances/OGC/prob_21.json",
+      "sha256": "7026d83d43d479118c6edc918dcddc877c89c3e669163d7228d761912ce8f98b",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_21.json"
+      }
+    },
+    {
+      "label": "prob_22",
+      "set": "OGC",
+      "file": "instances/OGC/prob_22.json",
+      "sha256": "798f79582b85ca8b312b70b5b6dcbedf4ab1610807c027b9fadf68af6b2d3d12",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_22.json"
+      }
+    },
+    {
+      "label": "prob_23",
+      "set": "OGC",
+      "file": "instances/OGC/prob_23.json",
+      "sha256": "1b0e48c383157c3140d4197f1bb3326f9e67e0ded0d8345bcc35d57186b94738",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_23.json"
+      }
+    },
+    {
+      "label": "prob_24",
+      "set": "OGC",
+      "file": "instances/OGC/prob_24.json",
+      "sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_24.json"
+      }
+    },
+    {
+      "label": "prob_25",
+      "set": "OGC",
+      "file": "instances/OGC/prob_25.json",
+      "sha256": "bc05276709763260f8412c37742106d34f44991e0d6ecf163c5e183727057fb5",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_25.json"
+      }
+    },
+    {
+      "label": "prob_26",
+      "set": "OGC",
+      "file": "instances/OGC/prob_26.json",
+      "sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_26.json"
+      }
+    },
+    {
+      "label": "prob_27",
+      "set": "OGC",
+      "file": "instances/OGC/prob_27.json",
+      "sha256": "4cc738ab2969376a7c771c26cb5a9dabc690b91c7b211b05c996e2d2abaf1e99",
+      "n_blocks": 150,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_27.json"
+      }
+    },
+    {
+      "label": "prob_28",
+      "set": "OGC",
+      "file": "instances/OGC/prob_28.json",
+      "sha256": "8f77e8c499896e62e03850d6047b2d90ae659a4f303318a2dee3f1ef87b5f93c",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_28.json"
+      }
+    },
+    {
+      "label": "prob_29",
+      "set": "OGC",
+      "file": "instances/OGC/prob_29.json",
+      "sha256": "f83da7555c1b75e5ab58615e6f02211302c4e137da7a9ce5d23a12aabab45a6c",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_29.json"
+      }
+    },
+    {
+      "label": "prob_30",
+      "set": "OGC",
+      "file": "instances/OGC/prob_30.json",
+      "sha256": "480254878cd42f7494c3b0260fbb69c0c992bebcf7297ee608ec006addd4a9d4",
+      "n_blocks": 150,
+      "n_bays": 2,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_30.json"
+      }
+    },
+    {
+      "label": "prob_31",
+      "set": "OGC",
+      "file": "instances/OGC/prob_31.json",
+      "sha256": "f6aa85fc72c10f7d33a7f3b235c57d55ccbd612a2de9e2bd149dde3e3bdd599a",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_31.json"
+      }
+    },
+    {
+      "label": "prob_32",
+      "set": "OGC",
+      "file": "instances/OGC/prob_32.json",
+      "sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_32.json"
+      }
+    },
+    {
+      "label": "prob_33",
+      "set": "OGC",
+      "file": "instances/OGC/prob_33.json",
+      "sha256": "01a59c5da7b9cd36437f4dbb12783a07f11727cc2a39e740c30462fd11ed04fd",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_33.json"
+      }
+    },
+    {
+      "label": "prob_34",
+      "set": "OGC",
+      "file": "instances/OGC/prob_34.json",
+      "sha256": "1e63f9aa31461c1e62c24e9c1d17b594dcb612ffd32d3af0fcc9bd8471822866",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_34.json"
+      }
+    },
+    {
+      "label": "prob_35",
+      "set": "OGC",
+      "file": "instances/OGC/prob_35.json",
+      "sha256": "b8bf652d489132360f543c0ab029c2c866f0683c0ed040f825dd03363df3e7af",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_35.json"
+      }
+    },
+    {
+      "label": "prob_36",
+      "set": "OGC",
+      "file": "instances/OGC/prob_36.json",
+      "sha256": "66e25156f4e3f55c51c21f371c643dd6a53d50a66d858adeedcc8dfb924bc3f4",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_36.json"
+      }
+    },
+    {
+      "label": "prob_37",
+      "set": "OGC",
+      "file": "instances/OGC/prob_37.json",
+      "sha256": "247fd27de8cf15d82aae23ec364dec79f6ef30bf39ce5aed2e3d66d1d295cc53",
+      "n_blocks": 250,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_37.json"
+      }
+    },
+    {
+      "label": "prob_38",
+      "set": "OGC",
+      "file": "instances/OGC/prob_38.json",
+      "sha256": "e7f9accc8a0f20da377455d0ff38d599ce922c18416c95ccccb0c020aa7e8722",
+      "n_blocks": 250,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_38.json"
+      }
+    },
+    {
+      "label": "prob_39",
+      "set": "OGC",
+      "file": "instances/OGC/prob_39.json",
+      "sha256": "baac66c946de74ae63de5672a9c53ca2150a1724602f552f8588bdabb6153965",
+      "n_blocks": 250,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_39.json"
+      }
+    },
+    {
+      "label": "prob_40",
+      "set": "OGC",
+      "file": "instances/OGC/prob_40.json",
+      "sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "runtime_train",
+        "path": "prob_40.json"
+      }
+    },
+    {
+      "label": "C_L_n100_s1",
+      "set": "calib",
+      "file": "instances/calib/C_L_n100_s1.json",
+      "sha256": "7d2e825c5de71d014e439adf009b44e5407faa9b06da50822b253d82b11a78b7",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n100_s1.json"
+      }
+    },
+    {
+      "label": "C_L_n100_s2",
+      "set": "calib",
+      "file": "instances/calib/C_L_n100_s2.json",
+      "sha256": "f097ddd390d34e548430a3c125a1a42fdfcc70c50a094de5ea0ad83ead27318a",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n100_s2.json"
+      }
+    },
+    {
+      "label": "C_L_n150_s1",
+      "set": "calib",
+      "file": "instances/calib/C_L_n150_s1.json",
+      "sha256": "7b7b2a941ee55272a7a3de244e2d1c2dc2003b959dcc585dd93f87fea9dc9c4d",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n150_s1.json"
+      }
+    },
+    {
+      "label": "C_L_n150_s2",
+      "set": "calib",
+      "file": "instances/calib/C_L_n150_s2.json",
+      "sha256": "d3dee3d63b4f4991d01fde2c01f2ccd004061edace50135f7c801e588c3edbc2",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n150_s2.json"
+      }
+    },
+    {
+      "label": "C_L_n200_s1",
+      "set": "calib",
+      "file": "instances/calib/C_L_n200_s1.json",
+      "sha256": "c3e53f80c62420d7d349255923b27068d63a4994ac6489827e6d36f8a496ff6c",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n200_s1.json"
+      }
+    },
+    {
+      "label": "C_L_n200_s2",
+      "set": "calib",
+      "file": "instances/calib/C_L_n200_s2.json",
+      "sha256": "95b0a7512f873fe7cc3da69f80bdbdea0f48bc24442d00590067e679e7c84472",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n200_s2.json"
+      }
+    },
+    {
+      "label": "C_L_n250_s1",
+      "set": "calib",
+      "file": "instances/calib/C_L_n250_s1.json",
+      "sha256": "da78ed1731c66374b8d99a9f47d44f93cb4bc0bc803409e2c3bca632c14fb3c4",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n250_s1.json"
+      }
+    },
+    {
+      "label": "C_L_n250_s2",
+      "set": "calib",
+      "file": "instances/calib/C_L_n250_s2.json",
+      "sha256": "db47ca9f26bfdc32c679996ee933f4584553ed2048e0dd88a1d5574e2131c251",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n250_s2.json"
+      }
+    },
+    {
+      "label": "C_L_n300_s1",
+      "set": "calib",
+      "file": "instances/calib/C_L_n300_s1.json",
+      "sha256": "c4f6fe234896a53fad251262d8b6e5de118c83af4a3aa697bac8e2c08a762ec2",
+      "n_blocks": 300,
+      "n_bays": 5,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n300_s1.json"
+      }
+    },
+    {
+      "label": "C_L_n300_s2",
+      "set": "calib",
+      "file": "instances/calib/C_L_n300_s2.json",
+      "sha256": "f157d5f82f18cd6354fa85de84820e6455eb3d2da40c7f6c8070a4d166aa42ce",
+      "n_blocks": 300,
+      "n_bays": 5,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_L_n300_s2.json"
+      }
+    },
+    {
+      "label": "C_S_n100_s1",
+      "set": "calib",
+      "file": "instances/calib/C_S_n100_s1.json",
+      "sha256": "6dd6d060fe6bf92f158915adaf4c54fd3fe99cb90a3f39fc47b36dbf072ea818",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n100_s1.json"
+      }
+    },
+    {
+      "label": "C_S_n100_s2",
+      "set": "calib",
+      "file": "instances/calib/C_S_n100_s2.json",
+      "sha256": "c7e06bf003c411751da2d1db7bb95cbd0fec668e5b52f1099056ad063eebe332",
+      "n_blocks": 100,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n100_s2.json"
+      }
+    },
+    {
+      "label": "C_S_n150_s1",
+      "set": "calib",
+      "file": "instances/calib/C_S_n150_s1.json",
+      "sha256": "6a5327b73d6cedf301d3c969d4cb6abbf8184be2ad44c048035a4bf767ccb30a",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n150_s1.json"
+      }
+    },
+    {
+      "label": "C_S_n150_s2",
+      "set": "calib",
+      "file": "instances/calib/C_S_n150_s2.json",
+      "sha256": "6f231c13e288d3db2b41ae9d1fbd383ceb2c2f6243b9d21267a4feefef67085e",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n150_s2.json"
+      }
+    },
+    {
+      "label": "C_S_n200_s1",
+      "set": "calib",
+      "file": "instances/calib/C_S_n200_s1.json",
+      "sha256": "671fc8e6e1a9989cdd78e1bf8d79359adf85d0a20b83a705be6a3f67a8255757",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n200_s1.json"
+      }
+    },
+    {
+      "label": "C_S_n200_s2",
+      "set": "calib",
+      "file": "instances/calib/C_S_n200_s2.json",
+      "sha256": "04a20d464445898f378445e358797be195badfd1672d19bce32a5bfe105cca70",
+      "n_blocks": 200,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n200_s2.json"
+      }
+    },
+    {
+      "label": "C_S_n250_s1",
+      "set": "calib",
+      "file": "instances/calib/C_S_n250_s1.json",
+      "sha256": "e6c1e6f3ccae74adc340f32922a28539ab4efc0f69d8852275fbb3e4c92755c0",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n250_s1.json"
+      }
+    },
+    {
+      "label": "C_S_n250_s2",
+      "set": "calib",
+      "file": "instances/calib/C_S_n250_s2.json",
+      "sha256": "a3cd11e3551c4f9b66a200d77315baa25b3f3d6f7102552dc7617f9fe962084b",
+      "n_blocks": 250,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n250_s2.json"
+      }
+    },
+    {
+      "label": "C_S_n300_s1",
+      "set": "calib",
+      "file": "instances/calib/C_S_n300_s1.json",
+      "sha256": "918c8b55124ea816385de9fa4de599965aa759199d85370bc0b97ce949505685",
+      "n_blocks": 300,
+      "n_bays": 5,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n300_s1.json"
+      }
+    },
+    {
+      "label": "C_S_n300_s2",
+      "set": "calib",
+      "file": "instances/calib/C_S_n300_s2.json",
+      "sha256": "3349ccd3baead018f1ccf30a694b59e7ade146eda9df9d82417c3e79805d32d4",
+      "n_blocks": 300,
+      "n_bays": 5,
+      "l_max": 2,
+      "geometry": "identical",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_calib.zip",
+        "member": "calib/C_S_n300_s2.json"
+      }
+    },
+    {
+      "label": "S_n100_s1",
+      "set": "scale",
+      "file": "instances/scale/S_n100_s1.json",
+      "sha256": "6a063c8257344a3a0d46dccfe4872ea995e9f02095b6f06f99b620075338ec8d",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n100_s1.json"
+      }
+    },
+    {
+      "label": "S_n100_s2",
+      "set": "scale",
+      "file": "instances/scale/S_n100_s2.json",
+      "sha256": "ce831ea38c73968effba6723c0658c8be4b2bfdb2bedd05d3b6f32709f11fb37",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n100_s2.json"
+      }
+    },
+    {
+      "label": "S_n100_s3",
+      "set": "scale",
+      "file": "instances/scale/S_n100_s3.json",
+      "sha256": "14d413f4fe227eb04a576859d07ea16d3c18eb8e19feee9c31d78129ef84cf0c",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n100_s3.json"
+      }
+    },
+    {
+      "label": "S_n100_s4",
+      "set": "scale",
+      "file": "instances/scale/S_n100_s4.json",
+      "sha256": "c5634d8dccb6d50238b014133eee3b6bc2f5380d4484d0b3b23e3c570a243bc9",
+      "n_blocks": 100,
+      "n_bays": 2,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n100_s4.json"
+      }
+    },
+    {
+      "label": "S_n200_s1",
+      "set": "scale",
+      "file": "instances/scale/S_n200_s1.json",
+      "sha256": "6012ad1e3eb9e5c7910d8b83a9df84e9eea877fbf883d79a09349ef4b03d3a39",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n200_s1.json"
+      }
+    },
+    {
+      "label": "S_n200_s2",
+      "set": "scale",
+      "file": "instances/scale/S_n200_s2.json",
+      "sha256": "405821bd6a49e2cb7180efaac5f4b1b64ed3ded1916a2f633678156736c0f456",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n200_s2.json"
+      }
+    },
+    {
+      "label": "S_n200_s3",
+      "set": "scale",
+      "file": "instances/scale/S_n200_s3.json",
+      "sha256": "eb4941c8ed59bf60cf57c10ef4cab8e0b2257e695f5a94ad78abffa11172728c",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n200_s3.json"
+      }
+    },
+    {
+      "label": "S_n200_s4",
+      "set": "scale",
+      "file": "instances/scale/S_n200_s4.json",
+      "sha256": "c5f1a0b2b923d80e8d2daba1a187d7ecc5eb8bc8b38c4490c1631854d481a60b",
+      "n_blocks": 200,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n200_s4.json"
+      }
+    },
+    {
+      "label": "S_n300_s1",
+      "set": "scale",
+      "file": "instances/scale/S_n300_s1.json",
+      "sha256": "79b0bfe9c963703aca747738800af8db21358da01d835a00e18eab16ef2d5ca3",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n300_s1.json"
+      }
+    },
+    {
+      "label": "S_n300_s2",
+      "set": "scale",
+      "file": "instances/scale/S_n300_s2.json",
+      "sha256": "2826e4e789df9f0ab5815f6ca05913bd3d20fc8d2ee1a2bb97422d95b5b29578",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n300_s2.json"
+      }
+    },
+    {
+      "label": "S_n300_s3",
+      "set": "scale",
+      "file": "instances/scale/S_n300_s3.json",
+      "sha256": "4100ae3f29c09c2b5b7a74d6a0dad4e903c349a083a1d957128db63b912c5b18",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n300_s3.json"
+      }
+    },
+    {
+      "label": "S_n300_s4",
+      "set": "scale",
+      "file": "instances/scale/S_n300_s4.json",
+      "sha256": "729048e9c17bb83d54c72217ddaa821934c7c7dc6828390c13490a4968f3bab3",
+      "n_blocks": 300,
+      "n_bays": 4,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n300_s4.json"
+      }
+    },
+    {
+      "label": "S_n400_s1",
+      "set": "scale",
+      "file": "instances/scale/S_n400_s1.json",
+      "sha256": "99b62bff0b155289040f4b05048a5f6fe3b838c7b11833646290ad5ca051978e",
+      "n_blocks": 400,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n400_s1.json"
+      }
+    },
+    {
+      "label": "S_n400_s2",
+      "set": "scale",
+      "file": "instances/scale/S_n400_s2.json",
+      "sha256": "940bc920193c9ba68e59630c12dab7aa92ee2a9b3a62bdb0c34bc1435e251c84",
+      "n_blocks": 400,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n400_s2.json"
+      }
+    },
+    {
+      "label": "S_n400_s3",
+      "set": "scale",
+      "file": "instances/scale/S_n400_s3.json",
+      "sha256": "5265beb9b921ccb64c968d93f3d92360030eb1464ff8c0cae3b3856227bbe7a1",
+      "n_blocks": 400,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n400_s3.json"
+      }
+    },
+    {
+      "label": "S_n400_s4",
+      "set": "scale",
+      "file": "instances/scale/S_n400_s4.json",
+      "sha256": "9315edec01ba6c3c8b98947c133a1a88117b1fe92486c8d0201a92a57f28a782",
+      "n_blocks": 400,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n400_s4.json"
+      }
+    },
+    {
+      "label": "S_n500_s1",
+      "set": "scale",
+      "file": "instances/scale/S_n500_s1.json",
+      "sha256": "88ac77f78d232e84967e5e4693d89944a82c3923f7f9aab07e668eee08a11259",
+      "n_blocks": 500,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n500_s1.json"
+      }
+    },
+    {
+      "label": "S_n500_s2",
+      "set": "scale",
+      "file": "instances/scale/S_n500_s2.json",
+      "sha256": "ad9e808c5b3a81193db96035de39afab50ca7c978978e2719c3b1d798a8ab83f",
+      "n_blocks": 500,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n500_s2.json"
+      }
+    },
+    {
+      "label": "S_n500_s3",
+      "set": "scale",
+      "file": "instances/scale/S_n500_s3.json",
+      "sha256": "2aa592f992b6db7877249e14729c239b657ba127b780c2208fea594fee238405",
+      "n_blocks": 500,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n500_s3.json"
+      }
+    },
+    {
+      "label": "S_n500_s4",
+      "set": "scale",
+      "file": "instances/scale/S_n500_s4.json",
+      "sha256": "0ea2e68905de7a35e45094d39073fdd8961b3fc065a31fa67beb3d4137555250",
+      "n_blocks": 500,
+      "n_bays": 5,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_scale.zip",
+        "member": "scale/S_n500_s4.json"
+      }
+    },
+    {
+      "label": "E_albano_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_albano_oH_s1.json",
+      "sha256": "a78535fb1d687f075b7afcaf6794c3f0a608ad07d2764ae9ebd8a4f8515e4257",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_albano_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_albano_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_albano_oH_s2.json",
+      "sha256": "d17be74cdd0e3d489947f09816da79330997fe1fbfca0a934ce543ef3ecf1638",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_albano_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_albano_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_albano_oM_s1.json",
+      "sha256": "d5d1f7b42d793b21f9a2a84d4e04944ae0503f8a3dd83f704691a0f4ebaa5023",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_albano_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_albano_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_albano_oM_s2.json",
+      "sha256": "e4e920050494ead922d08a56c7506689222dec6c4a2386c8210fdc2f3f6f98d3",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_albano_oM_s2.json"
+      }
+    },
+    {
+      "label": "E_dagli_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_dagli_oH_s1.json",
+      "sha256": "366655b41200240e6c7cec2a3d2bfc3c76f6a1821bfdde26affcf67c8d99e6e8",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_dagli_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_dagli_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_dagli_oH_s2.json",
+      "sha256": "2e0e4373aa5e6e4955d18c3a99a541678264eaeb78b83f48785a23f7c68fada2",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_dagli_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_dagli_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_dagli_oM_s1.json",
+      "sha256": "e548ec9335d6928e8405ec2b24ec783a4532eed905491969a12d82be1a322e53",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_dagli_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_dagli_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_dagli_oM_s2.json",
+      "sha256": "aadabe16eaf6769e97c40441b7d5c2e78ffc372ccb9ed0a156b9167a53b891e4",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_dagli_oM_s2.json"
+      }
+    },
+    {
+      "label": "E_marques_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_marques_oH_s1.json",
+      "sha256": "c23df3f41fecf0f2fab858d272d6fcd892e033590989abfd4e4f394350cda10d",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_marques_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_marques_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_marques_oH_s2.json",
+      "sha256": "0fb744f309f655a5d5f7418a57ac272b5fa9d7c881ed7a7ef1e501819e98708a",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_marques_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_marques_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_marques_oM_s1.json",
+      "sha256": "ab1c20bc30754571ccaf7b9b5cac6e74a3c8438ff089171f946ba0bd864826b3",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_marques_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_marques_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_marques_oM_s2.json",
+      "sha256": "643d0b1e377dae64e72c23209618047d7eb03edee09c9ada1fa31e1995d6d056",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_marques_oM_s2.json"
+      }
+    },
+    {
+      "label": "E_shirts_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_shirts_oH_s1.json",
+      "sha256": "35ca3148c0ad63be3670221b2b5c3a981f595e7ef0c885a3d75ad12b26b4ba3b",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_shirts_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_shirts_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_shirts_oH_s2.json",
+      "sha256": "d6e22a7f96596805994a6373a1796d542b8b0c3e53b2744d4fa903c34fc3b0a9",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_shirts_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_shirts_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_shirts_oM_s1.json",
+      "sha256": "8721148a495a5299a7a5d48fc9099d81eac6b3d74cadd5dbbb00f75987d59c5d",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_shirts_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_shirts_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_shirts_oM_s2.json",
+      "sha256": "1917301d148aef7b3fee5d4e1a0ba118bca18e5603945c1eeff8c2fd97f89f65",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_shirts_oM_s2.json"
+      }
+    },
+    {
+      "label": "E_swim_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_swim_oH_s1.json",
+      "sha256": "eda7650de66fc56320616addda061cdc4e897b6f59bd8e1d2ea181fdd9d6729a",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_swim_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_swim_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_swim_oH_s2.json",
+      "sha256": "df3aa528e044f3fee91337cc82a32f5b9e82148f6a65e486f21d1bb85b08770d",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_swim_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_swim_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_swim_oM_s1.json",
+      "sha256": "7b4edba1a7ce278a00d5fb826c1be3638b02e8795db5d392fcef273b7d035e3a",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_swim_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_swim_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_swim_oM_s2.json",
+      "sha256": "5391429508ee608c3ee3956d53d43cda4c286ea30617421a13490d1eee6910f8",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_swim_oM_s2.json"
+      }
+    },
+    {
+      "label": "E_trousers_oH_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_trousers_oH_s1.json",
+      "sha256": "82d3870dad9cb2e64018240143f034e59a5edaf0c2cc47b8204b473f404d23f3",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_trousers_oH_s1.json"
+      }
+    },
+    {
+      "label": "E_trousers_oH_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_trousers_oH_s2.json",
+      "sha256": "3f42659f6d003dd54e3af8f795b4e7908ed9b6383cfd570963c187cc33e8027e",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_trousers_oH_s2.json"
+      }
+    },
+    {
+      "label": "E_trousers_oM_s1",
+      "set": "esicup",
+      "file": "instances/esicup/E_trousers_oM_s1.json",
+      "sha256": "6402d5b0b2c45fe3beac2369056b48888c1bce18acac96e9a78a244e601e7d79",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_trousers_oM_s1.json"
+      }
+    },
+    {
+      "label": "E_trousers_oM_s2",
+      "set": "esicup",
+      "file": "instances/esicup/E_trousers_oM_s2.json",
+      "sha256": "a79633888d062be91a6166fb3b3c539695f0790174a9ecd0cf97253a9875ba0e",
+      "n_blocks": 150,
+      "n_bays": 3,
+      "l_max": 4,
+      "geometry": "changed",
+      "source": {
+        "kind": "zip",
+        "zip": "instance_generator/benchmark_esicup.zip",
+        "member": "esicup/E_trousers_oM_s2.json"
+      }
+    }
+  ]
+}

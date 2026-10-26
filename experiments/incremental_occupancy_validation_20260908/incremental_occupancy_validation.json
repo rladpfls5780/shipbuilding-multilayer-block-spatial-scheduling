@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "solver_path": "C:\\Users\\USER\\Desktop\\OGC 2026\\scratch\\fairness_D_v43_smoke_runtime\\YR_16\\solver.py",
+  "solver_md5": "f1f9ff791df9ddbbd2c8f4934d6b431e",
+  "global_seed": 20260908,
+  "instances": 20,
+  "cycles_per_instance": 25,
+  "mutations_checked": 1000,
+  "candidate_queries_compared": 500,
+  "self_exclusion_checks": 500,
+  "boundary_coordinates_checked": 2950,
+  "cache_windows_compared": 1000,
+  "median_incremental_mutation_us": 38.65,
+  "median_full_rebuild_ms": 6.60005,
+  "median_rebuild_to_incremental_ratio": 175.07764802671971,
+  "scope": "Deterministic implementation audit on the 20 six-layer extension instances. Timing is descriptive and is not an inferential solver-performance result.",
+  "per_instance": [
+    {
+      "instance": "X_d6_oH_r35_s1",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r35_s2",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r35_s3",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r35_s4",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r35_s5",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r50_s1",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r50_s2",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r50_s3",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r50_s4",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oH_r50_s5",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r35_s1",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r35_s2",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r35_s3",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r35_s4",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r35_s5",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r50_s1",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r50_s2",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r50_s3",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r50_s4",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    },
+    {
+      "instance": "X_d6_oM_r50_s5",
+      "blocks": 150,
+      "cycles": 25,
+      "mutations": 50,
+      "candidate_queries": 25,
+      "status": "PASS"
+    }
+  ]
+}

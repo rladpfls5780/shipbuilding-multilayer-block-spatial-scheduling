@@ -1,0 +1,7 @@
+{
+ "instance": "M_n15_d25_s3",
+ "placements": null,
+ "source": "gurobi_2L_feasibility_search (MIPFocus=1, 600 s, Threads=12, Seed=1)",
+ "search_status": "TIME_LIMIT",
+ "error": "no 2L-feasible start found (TIME_LIMIT)"
+}

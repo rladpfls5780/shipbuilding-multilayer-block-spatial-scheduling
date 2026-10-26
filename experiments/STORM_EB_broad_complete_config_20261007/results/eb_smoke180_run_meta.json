@@ -1,0 +1,91 @@
+{
+  "suite": "eb_smoke180",
+  "mode": "smoke",
+  "labels": [
+    "S_n500_s1",
+    "prob_40",
+    "E_dagli_oH_s1"
+  ],
+  "seeds": [
+    1
+  ],
+  "workers": 6,
+  "budget_s": 180.0,
+  "arms": {
+    "K2_packed": {
+      "transform": "k2",
+      "scan_backend": "packed"
+    },
+    "Full_packed": {
+      "transform": "none",
+      "scan_backend": "packed"
+    },
+    "F2D_packed": {
+      "transform": "k1",
+      "scan_backend": "packed"
+    },
+    "FS_packed": {
+      "transform": "fullstack",
+      "scan_backend": "packed"
+    }
+  },
+  "orders": [
+    [
+      "K2_packed",
+      "Full_packed",
+      "FS_packed",
+      "F2D_packed"
+    ],
+    [
+      "Full_packed",
+      "F2D_packed",
+      "K2_packed",
+      "FS_packed"
+    ],
+    [
+      "F2D_packed",
+      "FS_packed",
+      "Full_packed",
+      "K2_packed"
+    ],
+    [
+      "FS_packed",
+      "K2_packed",
+      "F2D_packed",
+      "Full_packed"
+    ]
+  ],
+  "eb_tool_sha256": {
+    "eb_manifest.json": "233bba26661b960505a3ef22ac6889e42f0c9a44bb64c0a77aeca75f332a8f70",
+    "eb_common.py": "b1ff0bda9321d8acac7a224c6ce3f6f282b5709d65284d519131893c9eb0ffbf",
+    "run_eb.py": "a1148008b1438ac9e7aac8d6a614810355e0934c3a4f4486878df9eccacd2b61",
+    "analyze_eb.py": "b76bc659ab0a1617fbd7207af6b0b7b10601734f779ad26a1a5989bb34f66b8c"
+  },
+  "e9_reference_sha256": {
+    "e9_manifest.json": "e1d087011c5a33bcb40e5f1677fca2818a3c79b4de177de2aec71085ae42c91d",
+    "fair_search_one.py": "f6b34b2697db8db25727d723c957f4f035ae2cddf8b89195c515e0a65bf4f513",
+    "fair_check_one.py": "93a95f10e0c27adae29f9f3702bbb37306fa4b283cae18cbfa7d8a5f9a112ca6",
+    "transforms.py": "67a85935c40a80d45ed393e09a3cf124e738f5080d3de7aabe2c13b2e11d5e89"
+  },
+  "runtime_dir": "C:\\Users\\USER\\Desktop\\OGC 2026\\scratch\\fairness_D_v43_smoke_runtime\\instance_generator\\bitpack_ablation_20260904",
+  "environment": {
+    "python_executable": "C:\\Users\\USER\\miniconda3\\python.exe",
+    "python": "3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:20:11) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpu_count": 28,
+    "numpy": "2.3.1",
+    "numba": "0.67.0",
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMBA_NUM_THREADS": null
+    }
+  },
+  "accuracy_gate_sha256": "84214d709cd9524eda18af929ebd065f75ad9b979619217cc042e51ef8e8747f",
+  "started": "2026-10-07 16:50:51",
+  "resumed": [
+    "2026-10-08 08:48:36"
+  ]
+}

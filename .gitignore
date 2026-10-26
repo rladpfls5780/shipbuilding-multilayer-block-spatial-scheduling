@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# Files distributed by the OGC 2026 organizers (add them locally; do not commit)
+runtime/YR_16/utils.py
+runtime/BEST/utils.py
+runtime/train/
+experiments/STORM_EB_broad_complete_config_20261007/instances/OGC/
+prob_[0-9].json
+prob_[0-9][0-9].json

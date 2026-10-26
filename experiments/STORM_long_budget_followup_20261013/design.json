@@ -1,0 +1,25 @@
+{
+  "status": "DRAFT_NOT_FROZEN_NOT_RUN",
+  "version": "STORM-v45-budget-sensitivity-180-600",
+  "production_python": "C:/Users/USER/miniconda3/python.exe",
+  "expected_environment": {"python_version": "3.12.3", "numpy": "2.3.1", "numba": "0.67.0", "shapely": "2.1.2"},
+  "workers": 6,
+  "long_budget": {
+    "extension_replicates": [1, 2, 3],
+    "solver_seeds": 5,
+    "budgets_s": [180, 600],
+    "arms": ["K2_packed", "Full_packed"],
+    "primary_population": "24 stratified extension instances",
+    "primary_budget_s": 600,
+    "reference_budget_s": 180,
+    "budget_runs": "independent starts at each budget; no continuation",
+    "minimum_valid_seed_pairs": 3,
+    "bootstrap_seed": 2026101303
+  },
+  "smoke": {"labels": "first and last selected extension labels in manifest order", "solver_seeds": [1]},
+  "bootstrap_replicates": 100000,
+  "percent_effect": "100*(Z_reference-Z_target)/Z_reference; both zero gives 0; zero reference only is undefined and counted",
+  "analysis_unit": "instance; median of paired seed effects within each instance",
+  "external_preregistration": false,
+  "note": "Reduced follow-up on 24 previously studied extension instances. No v45 optimization runs have been generated. This remains unfrozen until an explicit freeze records the 180/600-second plan before v45 outcomes, not before prior E9/EB outcomes."
+}

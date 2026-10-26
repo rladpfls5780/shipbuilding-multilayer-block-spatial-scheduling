@@ -1,0 +1,77 @@
+{
+ "instance": "M_n8_d25_s2",
+ "placements": [
+  [
+   5,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   8,
+   0,
+   4
+  ],
+  [
+   6,
+   0,
+   28,
+   0,
+   4
+  ],
+  [
+   3,
+   2,
+   24,
+   0,
+   10
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   13
+  ],
+  [
+   7,
+   2,
+   36,
+   8,
+   5
+  ],
+  [
+   2,
+   0,
+   16,
+   0,
+   20
+  ],
+  [
+   4,
+   2,
+   0,
+   0,
+   8
+  ]
+ ],
+ "objective": 770380.0,
+ "source": "greedy_2L (milp_rq4 rule semantics, 2L model)",
+ "gen_s": 0.0,
+ "checker_feasible": true,
+ "checker_objective": 770380.0,
+ "checker_stage": 5,
+ "grid": {
+  "POS_STRIDE": 4,
+  "ORIENTS": [
+   0,
+   2
+  ],
+  "E_WINDOW": 16,
+  "E_STRIDE": 2
+ },
+ "sha256": "20fbad89b6b9f5a601c4ad322dac73c618eaab6fb1174afe71267805998f224b"
+}

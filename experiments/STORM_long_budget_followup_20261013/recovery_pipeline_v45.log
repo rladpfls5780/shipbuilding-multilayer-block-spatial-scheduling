@@ -1,0 +1,109 @@
+2026-10-14T10:52:34.8411129+09:00 START resume-full-600
+RECOVERY_STATE existing_blocks=27 pending_blocks=93
+EB full: instances=24 seeds=5 arms=2 runs=240 workers=6 budget=600
+instances: 24 checked, 0 copied
+sleep prevention: on
+existing_blocks=27 pending_blocks=93
+[10-14 11:12] [56/240] X_d4_oH_r50_s3 seed=2 K2:ok, Full:ok
+[10-14 11:12] [58/240] X_d4_oM_r35_s1 seed=2 Full:ok, K2:ok
+[10-14 11:12] [60/240] X_d4_oH_r50_s2 seed=2 Full:ok, K2:ok
+[10-14 11:12] [62/240] X_d4_oM_r35_s3 seed=2 Full:ok, K2:ok
+[10-14 11:12] [64/240] X_d4_oH_r35_s3 seed=2 Full:ok, K2:ok
+[10-14 11:12] [66/240] X_d4_oM_r35_s2 seed=2 K2:ok, Full:ok
+[10-14 11:31] [68/240] X_d4_oM_r50_s2 seed=2 Full:ok, K2:ok
+[10-14 11:31] [70/240] X_d4_oM_r50_s1 seed=2 K2:ok, Full:ok
+[10-14 11:31] [72/240] X_d4_oM_r50_s3 seed=2 K2:ok, Full:ok
+[10-14 11:31] [74/240] X_d6_oH_r35_s3 seed=2 Full:ok, K2:ok
+[10-14 11:31] [76/240] X_d6_oH_r35_s2 seed=2 K2:ok, Full:ok
+[10-14 11:31] [78/240] X_d6_oH_r35_s1 seed=2 Full:ok, K2:ok
+[10-14 11:51] [80/240] X_d6_oH_r50_s1 seed=2 K2:ok, Full:ok
+[10-14 11:51] [82/240] X_d6_oH_r50_s2 seed=2 Full:ok, K2:ok
+[10-14 11:51] [84/240] X_d6_oH_r50_s3 seed=2 K2:ok, Full:ok
+[10-14 11:51] [86/240] X_d6_oM_r35_s1 seed=2 Full:ok, K2:ok
+[10-14 11:51] [88/240] X_d6_oM_r35_s2 seed=2 K2:ok, Full:ok
+[10-14 11:51] [90/240] X_d6_oM_r35_s3 seed=2 Full:ok, K2:ok
+[10-14 12:11] [92/240] X_d6_oM_r50_s2 seed=2 Full:ok, K2:ok
+[10-14 12:11] [94/240] X_d6_oM_r50_s3 seed=2 K2:ok, Full:ok
+[10-14 12:11] [96/240] X_d4_oH_r35_s2 seed=3 Full:ok, K2:ok
+[10-14 12:11] [98/240] X_d4_oH_r35_s1 seed=3 K2:ok, Full:ok
+[10-14 12:11] [100/240] X_d4_oH_r35_s3 seed=3 K2:ok, Full:ok
+[10-14 12:11] [102/240] X_d6_oM_r50_s1 seed=2 K2:ok, Full:ok
+[10-14 12:30] [104/240] X_d4_oH_r50_s3 seed=3 Full:ok, K2:ok
+[10-14 12:30] [106/240] X_d4_oH_r50_s2 seed=3 K2:ok, Full:ok
+[10-14 12:30] [108/240] X_d4_oM_r35_s1 seed=3 K2:ok, Full:ok
+[10-14 12:30] [110/240] X_d4_oH_r50_s1 seed=3 Full:ok, K2:ok
+[10-14 12:30] [112/240] X_d4_oM_r35_s3 seed=3 K2:ok, Full:ok
+[10-14 12:30] [114/240] X_d4_oM_r35_s2 seed=3 Full:ok, K2:ok
+[10-14 12:50] [116/240] X_d4_oM_r50_s2 seed=3 K2:ok, Full:ok
+[10-14 12:50] [118/240] X_d4_oM_r50_s1 seed=3 Full:ok, K2:ok
+[10-14 12:50] [120/240] X_d4_oM_r50_s3 seed=3 Full:ok, K2:ok
+[10-14 12:50] [122/240] X_d6_oH_r35_s3 seed=3 K2:ok, Full:ok
+[10-14 12:50] [124/240] X_d6_oH_r35_s2 seed=3 Full:ok, K2:ok
+[10-14 12:50] [126/240] X_d6_oH_r35_s1 seed=3 K2:ok, Full:ok
+[10-14 13:10] [128/240] X_d6_oH_r50_s2 seed=3 K2:ok, Full:ok
+[10-14 13:10] [130/240] X_d6_oH_r50_s1 seed=3 Full:ok, K2:ok
+[10-14 13:10] [132/240] X_d6_oM_r35_s1 seed=3 K2:ok, Full:ok
+[10-14 13:10] [134/240] X_d6_oM_r35_s2 seed=3 Full:ok, K2:ok
+[10-14 13:10] [136/240] X_d6_oH_r50_s3 seed=3 Full:ok, K2:ok
+[10-14 13:10] [138/240] X_d6_oM_r35_s3 seed=3 K2:ok, Full:ok
+[10-14 13:29] [140/240] X_d6_oM_r50_s1 seed=3 Full:ok, K2:ok
+[10-14 13:29] [142/240] X_d6_oM_r50_s2 seed=3 K2:ok, Full:ok
+[10-14 13:29] [144/240] X_d4_oH_r35_s1 seed=4 Full:ok, K2:ok
+[10-14 13:29] [146/240] X_d4_oH_r35_s3 seed=4 Full:ok, K2:ok
+[10-14 13:29] [148/240] X_d4_oH_r35_s2 seed=4 K2:ok, Full:ok
+[10-14 13:29] [150/240] X_d6_oM_r50_s3 seed=3 Full:ok, K2:ok
+[10-14 13:49] [152/240] X_d4_oH_r50_s1 seed=4 K2:ok, Full:ok
+[10-14 13:49] [154/240] X_d4_oH_r50_s2 seed=4 Full:ok, K2:ok
+[10-14 13:49] [156/240] X_d4_oH_r50_s3 seed=4 K2:ok, Full:ok
+[10-14 13:49] [158/240] X_d4_oM_r35_s1 seed=4 Full:ok, K2:ok
+[10-14 13:49] [160/240] X_d4_oM_r35_s2 seed=4 K2:ok, Full:ok
+[10-14 13:49] [162/240] X_d4_oM_r35_s3 seed=4 Full:ok, K2:ok
+[10-14 14:09] [164/240] X_d4_oM_r50_s2 seed=4 Full:ok, K2:ok
+[10-14 14:09] [166/240] X_d4_oM_r50_s1 seed=4 K2:ok, Full:ok
+[10-14 14:09] [168/240] X_d4_oM_r50_s3 seed=4 K2:ok, Full:ok
+[10-14 14:09] [170/240] X_d6_oH_r35_s2 seed=4 K2:ok, Full:ok
+[10-14 14:09] [172/240] X_d6_oH_r35_s1 seed=4 Full:ok, K2:ok
+[10-14 14:09] [174/240] X_d6_oH_r35_s3 seed=4 Full:ok, K2:ok
+[10-14 14:28] [176/240] X_d6_oH_r50_s1 seed=4 K2:ok, Full:ok
+[10-14 14:28] [178/240] X_d6_oH_r50_s2 seed=4 Full:ok, K2:ok
+[10-14 14:28] [180/240] X_d6_oH_r50_s3 seed=4 K2:ok, Full:ok
+[10-14 14:28] [182/240] X_d6_oM_r35_s1 seed=4 Full:ok, K2:ok
+[10-14 14:28] [184/240] X_d6_oM_r35_s2 seed=4 K2:ok, Full:ok
+[10-14 14:28] [186/240] X_d6_oM_r35_s3 seed=4 Full:ok, K2:ok
+[10-14 14:48] [188/240] X_d6_oM_r50_s1 seed=4 K2:ok, Full:ok
+[10-14 14:48] [190/240] X_d6_oM_r50_s2 seed=4 Full:ok, K2:ok
+[10-14 14:48] [192/240] X_d6_oM_r50_s3 seed=4 K2:ok, Full:ok
+[10-14 14:48] [194/240] X_d4_oH_r35_s1 seed=5 K2:ok, Full:ok
+[10-14 14:48] [196/240] X_d4_oH_r35_s2 seed=5 Full:ok, K2:ok
+[10-14 14:48] [198/240] X_d4_oH_r35_s3 seed=5 K2:ok, Full:ok
+[10-14 15:08] [200/240] X_d4_oH_r50_s1 seed=5 Full:ok, K2:ok
+[10-14 15:08] [202/240] X_d4_oH_r50_s2 seed=5 K2:ok, Full:ok
+[10-14 15:08] [204/240] X_d4_oH_r50_s3 seed=5 Full:ok, K2:ok
+[10-14 15:08] [206/240] X_d4_oM_r35_s1 seed=5 K2:ok, Full:ok
+[10-14 15:08] [208/240] X_d4_oM_r35_s2 seed=5 Full:ok, K2:ok
+[10-14 15:08] [210/240] X_d4_oM_r35_s3 seed=5 K2:ok, Full:ok
+[10-14 15:27] [212/240] X_d4_oM_r50_s1 seed=5 Full:ok, K2:ok
+[10-14 15:27] [214/240] X_d4_oM_r50_s2 seed=5 K2:ok, Full:ok
+[10-14 15:27] [216/240] X_d4_oM_r50_s3 seed=5 Full:ok, K2:ok
+[10-14 15:27] [218/240] X_d6_oH_r35_s1 seed=5 K2:ok, Full:ok
+[10-14 15:27] [220/240] X_d6_oH_r35_s2 seed=5 Full:ok, K2:ok
+[10-14 15:27] [222/240] X_d6_oH_r35_s3 seed=5 K2:ok, Full:ok
+[10-14 15:47] [224/240] X_d6_oH_r50_s1 seed=5 Full:ok, K2:ok
+[10-14 15:47] [226/240] X_d6_oH_r50_s2 seed=5 K2:ok, Full:ok
+[10-14 15:47] [228/240] X_d6_oH_r50_s3 seed=5 Full:ok, K2:ok
+[10-14 15:47] [230/240] X_d6_oM_r35_s1 seed=5 K2:ok, Full:ok
+[10-14 15:47] [232/240] X_d6_oM_r35_s2 seed=5 Full:ok, K2:ok
+[10-14 15:47] [234/240] X_d6_oM_r35_s3 seed=5 K2:ok, Full:ok
+[10-14 16:07] [236/240] X_d6_oM_r50_s1 seed=5 Full:ok, K2:ok
+[10-14 16:07] [238/240] X_d6_oM_r50_s2 seed=5 K2:ok, Full:ok
+[10-14 16:07] [240/240] X_d6_oM_r50_s3 seed=5 Full:ok, K2:ok
+complete: runs=240 failures=0
+{"status": "RECOVERY_RESUME_COMPLETE", "blocks": 120, "runs": 240, "failures": 0}
+2026-10-14T16:08:19.7761416+09:00 PASS resume-full-600
+2026-10-14T16:08:19.7801305+09:00 START prespecified-analysis
+{"output": "C:\\Users\\USER\\Desktop\\OGC 2026\\논문준비\\_work\\rev45_20261013\\experiments\\analysis\\long_analysis.json", "optimization_runs": 0}
+2026-10-14T16:08:20.6351980+09:00 PASS prespecified-analysis
+2026-10-14T16:08:20.6377439+09:00 START verify-recovery-and-analysis
+{"status": "RECOVERY_AND_ANALYSIS_VERIFIED", "verified_at": "2026-10-14 16:09:33 +0900", "scientific_design_change": false, "suite": {"blocks": 120, "runs": 240, "failures": 0, "ledger_sha256": "248519e8f9e843b83562af3f50bf7bd11692631d24999c64547d92020bb91799", "completion_sha256": "147934ae5a46fe8fb4e8b2fa80d82a7d0272fef2d93da9f301a51845ff5aec4b", "run_meta_sha256": "647c60fcbc38136238f99b0633d20074f2c2a44231f1a4337743c91fc580df4f", "block_sha256": {"X_d4_oH_r35_s1__seed01.json": "93b8c0ba3ff333fe54a85787bcf654ac1b9201249d3135745e975085f56e3755", "X_d4_oH_r35_s1__seed02.json": "ccfc91f25b5d430772536240b17b5c1233bc6115165ce5b6a9383e1cacbdcd72", "X_d4_oH_r35_s1__seed03.json": "a1fa9644d5aa380b66f12141f43be6c863a922f234c83474cc9096157d680610", "X_d4_oH_r35_s1__seed04.json": "a2ef98d7a8f1f83455ddb096ee9579b8c7fda41b5c2500088a3ffc660c92464a", "X_d4_oH_r35_s1__seed05.json": "1686454d3fe56d5fc1ff589a7dba80f85353f1ff73bf24eba355e5489bc56983", "X_d4_oH_r35_s2__seed01.json": "ef6a50c75234b2bf8b157a91c691646011d6a624b3705458bb3422fb86ad576b", "X_d4_oH_r35_s2__seed02.json": "e5ce4811fc26c4420793a2ed630fea04e8cecc4442aca5bf8ac72f0c9cde6441", "X_d4_oH_r35_s2__seed03.json": "ffce55171fc61bbc978fb8dad053136a0b4101bc984b6780a64e536002672f24", "X_d4_oH_r35_s2__seed04.json": "ceadc44b38a73cef2b9dd80bf2f316a91d8ad875d4558670bfa29ccf627cabc0", "X_d4_oH_r35_s2__seed05.json": "897c28ee95630a69ab4bf50a37cd8e373c6fd57eb6ba4aa4e8a71dfb373651a7", "X_d4_oH_r35_s3__seed01.json": "92d5fa6a2f321b97c2186b435706b4b3135110ed28f30b7b03709685aef0b2ed", "X_d4_oH_r35_s3__seed02.json": "5ea0db649a83cbc3e26ff72321fb1714afd974946b5cc9d130ee30ac2df5e628", "X_d4_oH_r35_s3__seed03.json": "828e4bbcc8bc6c8bd5aee676f871b61809ee69a246fd9364a84990cd02a8631a", "X_d4_oH_r35_s3__seed04.json": "3d19fa656a9785bcb8014599c6df824f5f083220fa66203a7f3a694acc1784de", "X_d4_oH_r35_s3__seed05.json": "5c065fe0874b0a3d07b68799a6d16580de3f8fce352caf6c08e6fa6bebb310da", "X_d4_oH_r50_s1__seed01.json": "a31864967f6d39757f1e07ae47627934e127b3a455dfa715bfef013f07c935f2", "X_d4_oH_r50_s1__seed02.json": "5218803aff9dcf4d2baafe2b4cc755193f038e22ebc7fe8e826b4d6a009bb56e", "X_d4_oH_r50_s1__seed03.json": "ae9aff49711dcc75ca39381529637f9702788c1d9e2040c2d764317dd9f241d4", "X_d4_oH_r50_s1__seed04.json": "ef7fc5339054e5dd384f784d6cd21e18b5365c0bcacff81c5a3095d34ba9dc1c", "X_d4_oH_r50_s1__seed05.json": "8f733ed95d45a5f387eb6903e0d39ab4d63971beb4d217558dbc9b0a40bb6ec2", "X_d4_oH_r50_s2__seed01.json": "1663d122382ad042f70142a23c2fbc0838e1add19bd56e70989c2400984d7067", "X_d4_oH_r50_s2__seed02.json": "0d4c8516930f26ac0a23a7f586e0e7c2e39eca29d99752ec87cb439f7d62ecf9", "X_d4_oH_r50_s2__seed03.json": "799f460d49d4764edf1c6264dc72a99444cb56a9c8b76c39b1ca0a887786fbcb", "X_d4_oH_r50_s2__seed04.json": "6bb08d77c9ee6e58781b5cac48412ab438a9087ca5b12508ef88d4822b897196", "X_d4_oH_r50_s2__seed05.json": "399eebcfaec9e6c585724e744b8a0f1c3cf44445b368ad6f815a66f0ce7684a6", "X_d4_oH_r50_s3__seed01.json": "c867689bb05abb40aa451596c2de8372787a73549ff88ed397636974c5181fb2", "X_d4_oH_r50_s3__seed02.json": "e9e8d3c82c57c78dd7b2d16afed46ab2e9c9a7efd37da9f89d35ceab7aa46905", "X_d4_oH_r50_s3__seed03.json": "1cb3891e22d0bb6e45e04cd445037bdeac331541aa4d71f79175143d9af31fbc", "X_d4_oH_r50_s3__seed04.json": "395057e9d58720225676a1ccc199653209bafae28717a6164a97441d2658655f", "X_d4_oH_r50_s3__seed05.json": "00d15c98305e73a486dfaeb69a100eee5c1dfbf14baa3f95a31244823c31031b", "X_d4_oM_r35_s1__seed01.json": "ceacb61ca9f6cf79a0733bfd860a981e5487f9e38624ad2f95d8047c864253fa", "X_d4_oM_r35_s1__seed02.json": "f0294f3224268d270cb910eae0955251594aa65a9aff0952245032eabd9f5ddf", "X_d4_oM_r35_s1__seed03.json": "485a742484520c84ad1e09807e29eb0b8502a6f28f0f7c01c39521e99268f891", "X_d4_oM_r35_s1__seed04.json": "4e5d2cdd962de21a677227eec3802cdeb4daa7182077744c766e3b76c80adf52", "X_d4_oM_r35_s1__seed05.json": "9b5e7e85500195a238454844b23be09db964902315d0efff8c9ab0dc7762e5b8", "X_d4_oM_r35_s2__seed01.json": "813fee8f89747e752acd78c48b13763c0e4236af9f6cf8c5729dd09442d9c578", "X_d4_oM_r35_s2__seed02.json": "bf5cbe274290b10992e776e9fd8e4628931638affd204f6db219de47b0e0146d", "X_d4_oM_r35_s2__seed03.json": "30e0b5df020316af229ac5ddb77af84e8c58d40049eb3acc60b1a4560758b853", "X_d4_oM_r35_s2__seed04.json": "00ff0b88a2a08bf7fceacd538d1a7347ab28078ade32c89166b406c07b531183", "X_d4_oM_r35_s2__seed05.json": "5fc6300eef0f3aa44f25b9dc9ed6e924b07c61e7edec51a26a1cd5ebf771abee", "X_d4_oM_r35_s3__seed01.json": "44168a7b4da78f9f1a6c51f2b474f681c0bfce0b49e3a65ce9bc3319e96de3c3", "X_d4_oM_r35_s3__seed02.json": "58db53dfcd1eca19635a67d8105289ec33720bd3f0c2a4f6495546cb10f50dbd", "X_d4_oM_r35_s3__seed03.json": "075b437656fe7d0564fab088f30ceea4552fef8ebe4244a2a7b234d6f9c8c7b7", "X_d4_oM_r35_s3__seed04.json": "f488f3f27ab24d9c4460c49317a251d2f0bf0359ddc6abcdc46b967b82d1870f", "X_d4_oM_r35_s3__seed05.json": "1183ac3990fe15b1cc2d98d452fd14c5f3b6ee9f3e2be3312a3584fef28d8aca", "X_d4_oM_r50_s1__seed01.json": "fa94ad839e165e7ea2b151c2694ea65a87616668c116b9588be3ef1b6e64ae4f", "X_d4_oM_r50_s1__seed02.json": "745552b7be17af183197503e0db1fe56c89d78cd721de5b00be445e7786be01c", "X_d4_oM_r50_s1__seed03.json": "efc5051f0811ec91a82433bd2f7fffd2b7285bc04b32fd60f62760151b47eaf6", "X_d4_oM_r50_s1__seed04.json": "41217b6cbf1b69991753204343a95a30522f811223e26b81b92a9bfaade100c4", "X_d4_oM_r50_s1__seed05.json": "0699853289837e42a6933b80c9c09ef57995cc5c33d72ed3f609f0c167e067ef", "X_d4_oM_r50_s2__seed01.json": "e0df2eb64bd17a6033b8fb14d018ac336d4f98756796617149b875eb693bddf5", "X_d4_oM_r50_s2__seed02.json": "293bb2ce3a1df711bb1244e807f79aade23892d107b2b6a011d6008c68548775", "X_d4_oM_r50_s2__seed03.json": "6806492c5ed9aace6b2d10136a6486cdc73287dc2d14fd08ca3b2981ef0e39fb", "X_d4_oM_r50_s2__seed04.json": "b476dc832040fc98078a39f018bafb0fee4e72620c29fabe64124b3fd9dcd05b", "X_d4_oM_r50_s2__seed05.json": "4f6706951a6a42a74079678bed077ae8693422b1eec5584f5480a987c7e0e6f2", "X_d4_oM_r50_s3__seed01.json": "270691f3cae4f2885b97085801bfe51304fb510d140ba6ad3cc2ca14cd9090b3", "X_d4_oM_r50_s3__seed02.json": "16672d54e78f74d9b6d289b153b858b1e2a4b15a767a59af111210920c5c60fc", "X_d4_oM_r50_s3__seed03.json": "3703563eaa57f35a173bcd49ede0fdb92105ae44bc256de4b8cc189a0b6a10de", "X_d4_oM_r50_s3__seed04.json": "af89107a4d74c103d1a821ed017ed86b358d20e20456dba6c87fbf20d3963c00", "X_d4_oM_r50_s3__seed05.json": "20baf83f38006cfe55ad41c232734e9ae8e6ceda2f2fbe263d5f1e28c62cf195", "X_d6_oH_r35_s1__seed01.json": "15d26543e8c0ab0bc40a501653b4dda16a2da9d565dc3c660649da9e2ed93be0", "X_d6_oH_r35_s1__seed02.json": "b0be65fb6c6c127a359a92886671933bb3c572a2d110d086428a63af9f153aab", "X_d6_oH_r35_s1__seed03.json": "c95f418c23eddc1ed941189c0562c7c7dbfd265845e1e540a2aac3553678fbda", "X_d6_oH_r35_s1__seed04.json": "5b422eefa727d4543eac591036625cb3f9f3013e1abd71f62dfa13ee7ca3df7a", "X_d6_oH_r35_s1__seed05.json": "b052b7d457f7582a664cb1c84f2b6401f523a377e2512039effc4fa983cf03d3", "X_d6_oH_r35_s2__seed01.json": "0d061c71577cbbfa8703587366cb68db6e3bbebb2ba75a8d368954f02217d0a6", "X_d6_oH_r35_s2__seed02.json": "523d33b06bce4eb170974320b370cedc045ee8ef8efbf4c3eecd5a217caa29e6", "X_d6_oH_r35_s2__seed03.json": "572ae360643567b440f5134ddc4e6d82ab1ecd5567931e4afabd872464000ee7", "X_d6_oH_r35_s2__seed04.json": "fdc04f2d57b8d1f449a06392e31b2d48194d1879780362d700714d17b92a3ce2", "X_d6_oH_r35_s2__seed05.json": "80bda4e49f8a625f088ba69795aa5480d649de9cb5eee0ef4215f8f9b2ee4d7a", "X_d6_oH_r35_s3__seed01.json": "9cd6de959249e4ae6d80b1404648e11b2de18ce71ad06058a9aaf73724baabd0", "X_d6_oH_r35_s3__seed02.json": "77dc0d8f715e47f2a096c3bc1fcb2d91f36627b04d0747d97531d61b093a6ccf", "X_d6_oH_r35_s3__seed03.json": "eb5f73f293dfef2da468c251cb33a61eb546215d0bfb86c136f11f546ef7cec5", "X_d6_oH_r35_s3__seed04.json": "99ca5f8bc449b94bf356edfb6fee362576b21678e40963be8aab9b23f020c5bc", "X_d6_oH_r35_s3__seed05.json": "248d82d0d84c10df959eafdf5b8b34767ca30816a7bcea6db0dfa421c70e9291", "X_d6_oH_r50_s1__seed01.json": "9cf903da6b65bdd3be02a2fbbe47bed16a66c9ef4c5083900c5f35cd2a0fd2da", "X_d6_oH_r50_s1__seed02.json": "2b9ce917b0eb85e2eed906a206ffafba81773313fbe370b49d53d59c82a777a1", "X_d6_oH_r50_s1__seed03.json": "a18cd14791fda32fb72d7d803e2f381980e549539255d71866b6c14e25f2310b", "X_d6_oH_r50_s1__seed04.json": "2e1158835bf59ac27ecd31e55ef19e6a9756e10b09ca83ec10bbbc5a6b223cf0", "X_d6_oH_r50_s1__seed05.json": "bed734a2c28348da9ef804fabcf855a71d5760d3ac86f6f3968385c395937ff0", "X_d6_oH_r50_s2__seed01.json": "6887f68c456a920b8500ece05ada04c4c9731008fae5e6f538cc4c9d5e998cc5", "X_d6_oH_r50_s2__seed02.json": "1b05084c54c2f4af612d8797f27b40aeb85b7b32a41061d721066d6dd9bf7eb8", "X_d6_oH_r50_s2__seed03.json": "0aa6f9cd0282e18c7707f4bc27770ec28abeb87733d9a3b63d70606298fdf151", "X_d6_oH_r50_s2__seed04.json": "601f85660ba0e9e935bf688309b6e1e7030cae4a28dd113d68d964fdb19b0d07", "X_d6_oH_r50_s2__seed05.json": "11b68ed8510505ac751f60d76bd471b4a769faf83a4b7a55c00fabf16f7b1594", "X_d6_oH_r50_s3__seed01.json": "af3118006654975933e8236ce1b6dbeef1108642524f11acdd6fe1ad7dd4014e", "X_d6_oH_r50_s3__seed02.json": "69afd27a8d6e09d46823b7ec60f632cf91a206e1f48de4b960e43e203445c97c", "X_d6_oH_r50_s3__seed03.json": "979a23a59d9e4e460f5e7257a97ab338e1b7ae9d1ce8db849011f86043a23bf0", "X_d6_oH_r50_s3__seed04.json": "1ef35d6abe19e89e6ece1e6a6f298a1da2983cac08b295d127075340d8c8249f", "X_d6_oH_r50_s3__seed05.json": "4ec97be2d941825678e04ed28f83a01c4ecd212756bdcbaebceea65577991b69", "X_d6_oM_r35_s1__seed01.json": "0f0c0ff4e8bfc9d542dd610e5b421c76d2ffc03699f1f81a5e7406b75f433448", "X_d6_oM_r35_s1__seed02.json": "ba648fe193b7656f7698dc1fb57424584f3bb7112c6bf6fc5cd127a8ae9c9a76", "X_d6_oM_r35_s1__seed03.json": "5fd7e11cf20aa4855c264c1f41a3c17707922aaf852cf5f5fb8bb7ab9cb724f8", "X_d6_oM_r35_s1__seed04.json": "c422b4afd79c5f1e9fb0f94609ccd6cde40b953f86141c9d41b2f66996372894", "X_d6_oM_r35_s1__seed05.json": "f705dafb3e65902f9695aadf77fa731ab7a9b3f46621de40fd3a7abcbff0aab8", "X_d6_oM_r35_s2__seed01.json": "a32eb3201cb93e9600f97b4671745d3ff0f0544ccd22288305c75be34f399ba0", "X_d6_oM_r35_s2__seed02.json": "af28ba9ba0daf6c7076e4879a63dc6b8d08d840de767c5db24126c0122264ce3", "X_d6_oM_r35_s2__seed03.json": "c3fe7047195ca955635a47e72bc8b0937be4a964fcdb0e79e0ca5e38edcc25aa", "X_d6_oM_r35_s2__seed04.json": "e68f8ab203b589c71c878202fcfd83f5a89d3a5f3a6b4a1985fe6abe838c4a09", "X_d6_oM_r35_s2__seed05.json": "85443f5fa289bc2305bb891b6e7c63f599844ca90a6025df8ed16e3b3b78bf88", "X_d6_oM_r35_s3__seed01.json": "0e3d9dcae688e9ad0965cd94e9a89db5489a77a7c68e4484063d6e8613026d80", "X_d6_oM_r35_s3__seed02.json": "43b9500016a62025eb4ac4515982254acb8bf0077c316e964f38099e48347a1f", "X_d6_oM_r35_s3__seed03.json": "26063373453c3fd14b8832b9c1bed61b73180f6cffb6a54fdda3e6e3e2cbafff", "X_d6_oM_r35_s3__seed04.json": "6439e994fb543f5ec90926d73400a15b3a60057bac4d04d73fb635345f6052b7", "X_d6_oM_r35_s3__seed05.json": "0ce09e73a1a8be3327139c253a17859a7c9842c873413da9abfb514990b0772d", "X_d6_oM_r50_s1__seed01.json": "46a92f171e2083e66816bbe5ba2aaee6de14d6a11950ff6d8ed1c4d128d707a2", "X_d6_oM_r50_s1__seed02.json": "c68a4e16a4f1b9e600a436070ccb090f574572d8c572105136cce4790422bce2", "X_d6_oM_r50_s1__seed03.json": "c51516bb9790440b5f4cdee6d0e44127c7659e3ad0c4fa37adccf436e6112cef", "X_d6_oM_r50_s1__seed04.json": "c8b613b069790e037a1438efc7270034b3a72e01c6620afaf099016f656cd3f8", "X_d6_oM_r50_s1__seed05.json": "608f5b66befd7c447f4a1e732972b1d237dc84a07e37e64e381028a07291e63f", "X_d6_oM_r50_s2__seed01.json": "d9a3da06d01becf648454c6232624148fc837aee965256493bf01468d98d4cef", "X_d6_oM_r50_s2__seed02.json": "cdc96b10dbfe179332762217533c489d35a19e6d7b8e031c6ea9e7748126836a", "X_d6_oM_r50_s2__seed03.json": "257a3dcc0435c8977cec4bd69d29dcbab2e7d0d9961f04f87c816c59f3db96ae", "X_d6_oM_r50_s2__seed04.json": "18cde7a00cba4d0b962b8d89fc6c1da0faeb68e0a176fe3938b6a6b426966c5d", "X_d6_oM_r50_s2__seed05.json": "9bdf225a58406fc2071a0b8c68297ab4850da81c1f718f799e81fd51594892de", "X_d6_oM_r50_s3__seed01.json": "a206b491c7fb4157e09a469d77be17809b626dccaf1b31edd3d870cfed5189df", "X_d6_oM_r50_s3__seed02.json": "07d3675995886f9f13f1203789a927b52ac0f7417b8d7b899403c88a581e9cd6", "X_d6_oM_r50_s3__seed03.json": "b2607974f054ddb5ccb45bf0afbb2308bb5f658b34ff467ac17ca579c7e26589", "X_d6_oM_r50_s3__seed04.json": "9528a2dcc3d6473a1cd07d7e1f86dd8ffaa70c148115f8fe834bc6094c8c53c9", "X_d6_oM_r50_s3__seed05.json": "ac7fead02356ed9160fa25bcf8521a2f0b74b31a6a8f63640134e220418fb11b"}, "official_checker_replay": {"successful_schedules_replayed": 240, "terminal_failure_rows_without_schedule_replay": 0, "checker_wrapper_sha256": "93a95f10e0c27adae29f9f3702bbb37306fa4b283cae18cbfa7d8a5f9a112ca6", "checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94", "checker_build_sha": "564ff61d6d7a652606fad8bec2aebfcfd35cc51b64d0c6abb747c2af9dc4e69f"}}, "analysis_json_sha256": "6f9de09d5aa4cae43b5bc8ab2af502bc15d15ac35cb94945889b24e0edcc8bbe", "analysis_csv_sha256": "059f249a2c653c7ed7df2f4308b552cca5ee6853457938b2b0744c1c5efcd026", "analysis_inputs": {"design_lock_sha256": "601c4af731e8daf6e71045269c4640f2174aefee0b8a6c2c5fb0fb59c8527dc9", "analyzer_sha256": "91c7c3cd7f5466f1e9cd97c01b7ebaf25a332c1f6a359d18a2ce526740b12d30", "reference_180_completion_sha256": "19c3f2fed093102b7c8bf8e38a848830c9ed0fcc6f1194bcc798335a1da77ebb", "reference_180_ledger_sha256": "c8457d087939397a60dc5bbc7e214321c7a2ef2220098d3557eeb84ceac7e8e0", "reference_180_run_meta_sha256": "f5a35fb1e27ffaf69442b0a943912a70db0ee3cf8a13d0de0a28c7445520363e", "primary_600_completion_sha256": "147934ae5a46fe8fb4e8b2fa80d82a7d0272fef2d93da9f301a51845ff5aec4b", "primary_600_ledger_sha256": "248519e8f9e843b83562af3f50bf7bd11692631d24999c64547d92020bb91799", "primary_600_run_meta_sha256": "647c60fcbc38136238f99b0633d20074f2c2a44231f1a4337743c91fc580df4f", "recovery_lock_sha256": "90648058083b34d472a9f4abdbca2e2209ada8c038bff79d5fd8008767496dde", "analysis_absent_before_resume": true}, "reference_180": {"n_instances": 24, "median": 3.4173532942879827, "wins_ties_losses": [23, 0, 1], "excluded_instances": []}, "primary_600": {"n_instances": 24, "median": 3.9228006970447726, "wins_ties_losses": [23, 0, 1], "bootstrap_95_ci": [3.0123433863990994, 4.326495112665669], "exact_wilcoxon_two_sided_p": 5.125999450683594e-06, "wilcoxon_nonzero_n": 24, "decision": "supported", "excluded_instances": []}, "interpretation": "Follow-up on 24 previously studied extension instances; 180 seconds is descriptive. No independent-population confirmation or budget-interaction test is performed."}
+2026-10-14T16:09:33.1639286+09:00 PASS verify-recovery-and-analysis
+2026-10-14T16:09:33.1806461+09:00 RECOVERY PIPELINE COMPLETE

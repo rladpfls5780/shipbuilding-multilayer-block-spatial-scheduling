@@ -1,0 +1,380 @@
+{
+  "gate": "PASS",
+  "primary_inference_valid": true,
+  "rows": 480,
+  "failures": [],
+  "failure_stage_counts": {},
+  "source_sha256": "9fc0a29d09b56e3782a4c93a9c4389628229ad9156230d658b6e78ce7d56d051",
+  "manifest_sha256": "a78db5e5e07973635047110fd64bab197e5f61b1d8280b6886538636ad78e5f4",
+  "package_source_digest": "6417e70c3d7d6d49190955b6730a1ab5153cdcbf5c84c315c473eeaddc97a250",
+  "primary_field_vs_rebuild_objective_reduction_pct": {
+    "median": 0.341226432706749,
+    "stratified_bootstrap_95_ci": [
+      0.103513588690726,
+      0.6377505896863787
+    ],
+    "exact_wilcoxon_two_sided_p": 0.01068878173828125,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      15,
+      0,
+      5
+    ],
+    "support_rule": "95% CI lower endpoint > 0 and exact Wilcoxon p < 0.05",
+    "supported": true
+  },
+  "secondary_field_vs_rebuild_instrumented_scan_time_query_rate_ratio": {
+    "median": 1.3410785709513873,
+    "stratified_bootstrap_95_ci": [
+      1.3093244072235084,
+      1.368391440874217
+    ],
+    "exact_wilcoxon_two_sided_p": 1.9073486328125e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      20,
+      0,
+      0
+    ]
+  },
+  "secondary_field_vs_rebuild_wall_time_query_rate_ratio": {
+    "median": 1.27142192065919,
+    "stratified_bootstrap_95_ci": [
+      1.2489542141155456,
+      1.3263287538294852
+    ],
+    "exact_wilcoxon_two_sided_p": 1.9073486328125e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      20,
+      0,
+      0
+    ]
+  },
+  "secondary_field_vs_rebuild_iteration_ratio": {
+    "median": 1.336420618576405,
+    "stratified_bootstrap_95_ci": [
+      1.3004372547212515,
+      1.3742725025826135
+    ],
+    "exact_wilcoxon_two_sided_p": 1.9073486328125e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      20,
+      0,
+      0
+    ]
+  },
+  "secondary_field_vs_rebuild_window_qps_ratio": {
+    "median": 1.9180517191627713,
+    "stratified_bootstrap_95_ci": [
+      1.829153969718981,
+      2.018598723057414
+    ],
+    "exact_wilcoxon_two_sided_p": 1.9073486328125e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      20,
+      0,
+      0
+    ]
+  },
+  "secondary_field_minus_rebuild_window_time_share_percentage_points": {
+    "median": -11.692472766385322,
+    "stratified_bootstrap_95_ci": [
+      -12.608245591966117,
+      -10.665546786319439
+    ],
+    "exact_wilcoxon_two_sided_p": 3.814697265625e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      1,
+      0,
+      19
+    ]
+  },
+  "secondary_field_minus_rebuild_peak_rss_mb": {
+    "median": 3.8500000000000227,
+    "stratified_bootstrap_95_ci": [
+      2.25,
+      5.125000000000028
+    ],
+    "exact_wilcoxon_two_sided_p": 9.5367431640625e-06,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      19,
+      0,
+      1
+    ]
+  },
+  "secondary_rebuild_minus_field_time_to_first_incumbent_s": {
+    "median": 0.1299999999999999,
+    "stratified_bootstrap_95_ci": [
+      0.07750000000000012,
+      0.20000000000000018
+    ],
+    "exact_wilcoxon_two_sided_p": 0.000125885009765625,
+    "wilcoxon_nonzero_n": 19,
+    "wins_ties_losses": [
+      18,
+      1,
+      1
+    ]
+  },
+  "secondary_field_minus_rebuild_n_improvements": {
+    "median": 2.25,
+    "stratified_bootstrap_95_ci": [
+      1.0,
+      3.0
+    ],
+    "exact_wilcoxon_two_sided_p": 0.0040435791015625,
+    "wilcoxon_nonzero_n": 20,
+    "wins_ties_losses": [
+      16,
+      0,
+      4
+    ]
+  },
+  "per_instance": [
+    {
+      "instance": "X_d6_oH_r35_s1",
+      "field_vs_rebuild_objective_reduction_pct": 1.7048261333252324,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.290416765002074,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.236319826266243,
+      "field_vs_rebuild_iteration_ratio": 1.209783826397245,
+      "field_vs_rebuild_window_qps_ratio": 1.7976564391942897,
+      "field_minus_rebuild_window_time_share_percentage_points": -10.767332193978378,
+      "field_minus_rebuild_peak_rss_mb": 0.6000000000000227,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.034999999999999254,
+      "field_minus_rebuild_n_improvements": 10.5
+    },
+    {
+      "instance": "X_d6_oH_r35_s2",
+      "field_vs_rebuild_objective_reduction_pct": -0.19909931377266388,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.2848187051470057,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.2410630593256295,
+      "field_vs_rebuild_iteration_ratio": 1.3005138525996753,
+      "field_vs_rebuild_window_qps_ratio": 1.8184482855849637,
+      "field_minus_rebuild_window_time_share_percentage_points": -10.512970429579003,
+      "field_minus_rebuild_peak_rss_mb": 5.600000000000023,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.27999999999999936,
+      "field_minus_rebuild_n_improvements": 2.5
+    },
+    {
+      "instance": "X_d6_oH_r35_s3",
+      "field_vs_rebuild_objective_reduction_pct": 0.7994562323393253,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.315915988129686,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.2546796650047445,
+      "field_vs_rebuild_iteration_ratio": 1.3089932528409092,
+      "field_vs_rebuild_window_qps_ratio": 2.108694685120127,
+      "field_minus_rebuild_window_time_share_percentage_points": -12.007306454049122,
+      "field_minus_rebuild_peak_rss_mb": 6.25,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.10000000000000053,
+      "field_minus_rebuild_n_improvements": 6.5
+    },
+    {
+      "instance": "X_d6_oH_r35_s4",
+      "field_vs_rebuild_objective_reduction_pct": 0.22604224412961227,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.2584101609312022,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.198977122555677,
+      "field_vs_rebuild_iteration_ratio": 1.2380536749511848,
+      "field_vs_rebuild_window_qps_ratio": 1.6402537567109459,
+      "field_minus_rebuild_window_time_share_percentage_points": -8.785764761346526,
+      "field_minus_rebuild_peak_rss_mb": 2.1000000000000227,
+      "rebuild_minus_field_time_to_first_incumbent_s": -0.14499999999999957,
+      "field_minus_rebuild_n_improvements": 2.5
+    },
+    {
+      "instance": "X_d6_oH_r35_s5",
+      "field_vs_rebuild_objective_reduction_pct": 0.8257768476270158,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.3529682069926572,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3327378887069998,
+      "field_vs_rebuild_iteration_ratio": 1.374803868011273,
+      "field_vs_rebuild_window_qps_ratio": 2.0151246722808596,
+      "field_minus_rebuild_window_time_share_percentage_points": -12.756697581706737,
+      "field_minus_rebuild_peak_rss_mb": 4.250000000000057,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.2999999999999998,
+      "field_minus_rebuild_n_improvements": 4.0
+    },
+    {
+      "instance": "X_d6_oH_r50_s1",
+      "field_vs_rebuild_objective_reduction_pct": -0.054032964833809996,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.012188447845075,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.0277859718636626,
+      "field_vs_rebuild_iteration_ratio": 1.0554909003350925,
+      "field_vs_rebuild_window_qps_ratio": 0.9613094255075773,
+      "field_minus_rebuild_window_time_share_percentage_points": 1.1868343205984289,
+      "field_minus_rebuild_peak_rss_mb": 2.0499999999999545,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.08999999999999986,
+      "field_minus_rebuild_n_improvements": 6.5
+    },
+    {
+      "instance": "X_d6_oH_r50_s2",
+      "field_vs_rebuild_objective_reduction_pct": 0.3749257451323709,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.214648610582391,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.166094628277956,
+      "field_vs_rebuild_iteration_ratio": 1.089487734078432,
+      "field_vs_rebuild_window_qps_ratio": 1.49186471452263,
+      "field_minus_rebuild_window_time_share_percentage_points": -6.537573908870431,
+      "field_minus_rebuild_peak_rss_mb": 5.75,
+      "rebuild_minus_field_time_to_first_incumbent_s": 8.881784197001252e-16,
+      "field_minus_rebuild_n_improvements": 0.5
+    },
+    {
+      "instance": "X_d6_oH_r50_s3",
+      "field_vs_rebuild_objective_reduction_pct": -0.5401457508782117,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.2007118163370518,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.1533730087608642,
+      "field_vs_rebuild_iteration_ratio": 1.1586029693810782,
+      "field_vs_rebuild_window_qps_ratio": 1.4411341021897797,
+      "field_minus_rebuild_window_time_share_percentage_points": -6.312856229096763,
+      "field_minus_rebuild_peak_rss_mb": -1.5499999999999545,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.06500000000000039,
+      "field_minus_rebuild_n_improvements": -2.0
+    },
+    {
+      "instance": "X_d6_oH_r50_s4",
+      "field_vs_rebuild_objective_reduction_pct": 0.9995454402573135,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.3644637360958152,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3204916732175662,
+      "field_vs_rebuild_iteration_ratio": 1.3737411371539539,
+      "field_vs_rebuild_window_qps_ratio": 2.021125617894113,
+      "field_minus_rebuild_window_time_share_percentage_points": -12.459793602225496,
+      "field_minus_rebuild_peak_rss_mb": 5.550000000000011,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.27000000000000046,
+      "field_minus_rebuild_n_improvements": 6.5
+    },
+    {
+      "instance": "X_d6_oH_r50_s5",
+      "field_vs_rebuild_objective_reduction_pct": -0.4690540879003076,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.2002798972297062,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.1535239431446964,
+      "field_vs_rebuild_iteration_ratio": 1.222841835205113,
+      "field_vs_rebuild_window_qps_ratio": 1.511486545788796,
+      "field_minus_rebuild_window_time_share_percentage_points": -7.252498809758915,
+      "field_minus_rebuild_peak_rss_mb": 1.3500000000000227,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.20000000000000018,
+      "field_minus_rebuild_n_improvements": -4.5
+    },
+    {
+      "instance": "X_d6_oM_r35_s1",
+      "field_vs_rebuild_objective_reduction_pct": -0.27486443099911323,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.3725220041881363,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.2675352211213529,
+      "field_vs_rebuild_iteration_ratio": 1.318286989502477,
+      "field_vs_rebuild_window_qps_ratio": 1.926499981758321,
+      "field_minus_rebuild_window_time_share_percentage_points": -12.724103269242674,
+      "field_minus_rebuild_peak_rss_mb": 2.8999999999999773,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.08000000000000007,
+      "field_minus_rebuild_n_improvements": 0.5
+    },
+    {
+      "instance": "X_d6_oM_r35_s2",
+      "field_vs_rebuild_objective_reduction_pct": 0.9709269529216044,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.5238473324581232,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.4336480981553823,
+      "field_vs_rebuild_iteration_ratio": 1.5431076500742318,
+      "field_vs_rebuild_window_qps_ratio": 2.434825424447686,
+      "field_minus_rebuild_window_time_share_percentage_points": -16.636024653076174,
+      "field_minus_rebuild_peak_rss_mb": 2.1499999999999773,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.1949999999999994,
+      "field_minus_rebuild_n_improvements": 1.0
+    },
+    {
+      "instance": "X_d6_oM_r35_s3",
+      "field_vs_rebuild_objective_reduction_pct": 0.5382755494768077,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.4003388082167088,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3337101393970368,
+      "field_vs_rebuild_iteration_ratio": 1.4681295084681145,
+      "field_vs_rebuild_window_qps_ratio": 1.9096034565672217,
+      "field_minus_rebuild_window_time_share_percentage_points": -11.664585951855313,
+      "field_minus_rebuild_peak_rss_mb": 3.550000000000068,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.15000000000000036,
+      "field_minus_rebuild_n_improvements": 1.5
+    },
+    {
+      "instance": "X_d6_oM_r35_s4",
+      "field_vs_rebuild_objective_reduction_pct": 0.12699933563985533,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.4056886488851084,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3263287538294852,
+      "field_vs_rebuild_iteration_ratio": 1.3577181218602132,
+      "field_vs_rebuild_window_qps_ratio": 2.016071828220715,
+      "field_minus_rebuild_window_time_share_percentage_points": -13.778307487495773,
+      "field_minus_rebuild_peak_rss_mb": 3.1000000000000227,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.015000000000000124,
+      "field_minus_rebuild_n_improvements": -1.0
+    },
+    {
+      "instance": "X_d6_oM_r35_s5",
+      "field_vs_rebuild_objective_reduction_pct": 0.48481032140200714,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.415813001681836,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.345745972650712,
+      "field_vs_rebuild_iteration_ratio": 1.3838069849280794,
+      "field_vs_rebuild_window_qps_ratio": 2.043648350174852,
+      "field_minus_rebuild_window_time_share_percentage_points": -13.413569366523598,
+      "field_minus_rebuild_peak_rss_mb": 4.7000000000000455,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.01499999999999968,
+      "field_minus_rebuild_n_improvements": 2.0
+    },
+    {
+      "instance": "X_d6_oM_r50_s1",
+      "field_vs_rebuild_objective_reduction_pct": 0.35613013466294663,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.4490543622612329,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3809400240666059,
+      "field_vs_rebuild_iteration_ratio": 1.4369662729671961,
+      "field_vs_rebuild_window_qps_ratio": 2.181111669051692,
+      "field_minus_rebuild_window_time_share_percentage_points": -15.244692828910539,
+      "field_minus_rebuild_peak_rss_mb": 4.300000000000011,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.3250000000000002,
+      "field_minus_rebuild_n_improvements": 3.0
+    },
+    {
+      "instance": "X_d6_oM_r50_s2",
+      "field_vs_rebuild_objective_reduction_pct": 0.3263227307505514,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.372319145652619,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3054941757229557,
+      "field_vs_rebuild_iteration_ratio": 1.4216611515523727,
+      "field_vs_rebuild_window_qps_ratio": 2.0013474468880306,
+      "field_minus_rebuild_window_time_share_percentage_points": -11.72035958091533,
+      "field_minus_rebuild_peak_rss_mb": 6.2000000000000455,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.10999999999999943,
+      "field_minus_rebuild_n_improvements": 2.0
+    },
+    {
+      "instance": "X_d6_oM_r50_s3",
+      "field_vs_rebuild_objective_reduction_pct": 0.1927525475695519,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.3093244072235084,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.2489542141155456,
+      "field_vs_rebuild_iteration_ratio": 1.354554247650333,
+      "field_vs_rebuild_window_qps_ratio": 1.829153969718981,
+      "field_minus_rebuild_window_time_share_percentage_points": -10.5637613786605,
+      "field_minus_rebuild_peak_rss_mb": 2.25,
+      "rebuild_minus_field_time_to_first_incumbent_s": 1.3100000000000005,
+      "field_minus_rebuild_n_improvements": -1.0
+    },
+    {
+      "instance": "X_d6_oM_r50_s4",
+      "field_vs_rebuild_objective_reduction_pct": 0.08002784174159666,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.4123175020917207,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.3440554103157587,
+      "field_vs_rebuild_iteration_ratio": 1.436999861727402,
+      "field_vs_rebuild_window_qps_ratio": 2.1400631670052235,
+      "field_minus_rebuild_window_time_share_percentage_points": -14.164532996489235,
+      "field_minus_rebuild_peak_rss_mb": 6.10000000000008,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.16999999999999993,
+      "field_minus_rebuild_n_improvements": 2.5
+    },
+    {
+      "instance": "X_d6_oM_r50_s5",
+      "field_vs_rebuild_objective_reduction_pct": 0.7372256298959496,
+      "field_vs_rebuild_instrumented_scan_time_query_rate_ratio": 1.3291889349101174,
+      "field_vs_rebuild_wall_time_query_rate_ratio": 1.2753086201970272,
+      "field_vs_rebuild_iteration_ratio": 1.3003606568428276,
+      "field_vs_rebuild_window_qps_ratio": 1.866538001049016,
+      "field_minus_rebuild_window_time_share_percentage_points": -11.028115998882003,
+      "field_minus_rebuild_peak_rss_mb": 4.149999999999977,
+      "rebuild_minus_field_time_to_first_incumbent_s": 0.20000000000000018,
+      "field_minus_rebuild_n_improvements": 8.5
+    }
+  ]
+}
