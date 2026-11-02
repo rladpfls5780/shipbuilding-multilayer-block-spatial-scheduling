@@ -31,18 +31,20 @@ The script copies the repository into a temporary folder with the folder layout 
 runs each analysis script on the archived run-level records, and compares every regenerated output with the archived
 one (timestamps, the run times of the analyses themselves, and absolute paths are ignored). It first checks that every
 instance file listed in the experiment records is present and equals the input recorded for the runs. Without the
-organizer files, twelve checks run; each should report `MATCH`:
+organizer files, fourteen checks run; each should report `MATCH`:
 
 ```text
 Inputs     MATCH   Section 6.1 (instance files equal to the inputs recorded for the runs)
 Table2     MATCH   Table 2 (instance characteristics; OGC row needs --ogc-train)
+RA6        MATCH   Sections 4.2 and 6.2 (convex-hull replacement shares; OGC row needs --ogc-train)
 E10        MATCH   Section 6.2 (instances on which the admission rule can act)
 MILP       MATCH   Table 3, Appendix A
-E9-main    MATCH   Table 4 (extension rows), Table 6, Section 7.2
-EB         MATCH   Table 4 (broad benchmark rows), Section 7.1
-LB600      MATCH   Section 7.1 (600-s follow-up)
-E8         MATCH   Table 5 (field reuse), Section 7.2
-E5         MATCH   Table 5 (bit-packed checking)
+E9-main    MATCH   Table 5 (extension-set row), Table 6, Section 7.3
+EB         MATCH   Table 5 (broad benchmark rows), Table 7, Section 7.3
+Prelim     MATCH   Section 7.3 (earlier preliminary comparison with F2D and FS)
+LB600      MATCH   Table 5 (600-s follow-up row), Section 7.3
+E8         MATCH   Table 4 (field reuse), Section 7.2
+E5         MATCH   Table 4 (bit-packed checking)
 kernel     MATCH   Section 7.2 (kernel speedup on pre-built states)
 RA4        MATCH   Section 7.1 (re-scan of final K2 schedules)
 crane      MATCH   Section 7.1 (crane-interference diagnostic)
@@ -50,9 +52,9 @@ crane      MATCH   Section 7.1 (crane-interference diagnostic)
 
 Each line also shows the run time of the check, and indented lines below a check give details or say what was skipped.
 The checks that need organizer files (`OPS`, `OGC-stats`) are reported as `SKIPPED`. With the organizer files, the OGC
-rows of Table 2 and of the admission-rule diagnostic, the OGC set statistics, the operational decomposition, and the
-post hoc conflict analysis (`EA`, which takes several minutes and needs Numba) also run, and `Inputs` also checks the
-organizer files against the hashes recorded for the runs:
+rows of Table 2, of the convex-hull counts, and of the admission-rule diagnostic, the OGC set statistics, the
+operational decomposition, and the post hoc conflict analysis (`EA`, which takes several minutes and needs Numba) also
+run, and `Inputs` also checks the organizer files against the hashes recorded for the runs:
 
 ```bash
 python reproduce/verify_analyses.py --ogc-utils PATH/TO/utils.py --ogc-train PATH/TO/train
@@ -75,17 +77,20 @@ Windows installation). The checks were run under Linux with Python 3.10 and 3.12
 | Table 2 | `runtime/instance_generator/benchmark/klevel_ext/`, `experiments/STORM_EB_broad_complete_config_20261007/instances/` | instance files | `reproduce/table2_instance_characteristics.py` | `Table2` |
 | Section 6.1 (OGC set statistics) | `experiments/STORM_OGC_instance_statistics_20261007/` | OGC instances (organizers) | `ogc_instance_stats.py` → `ogc_instance_stats.json` | `OGC-stats` |
 | Section 6.2 (admission rule) | `experiments/STORM_E10_admission_rule_sensitivity_20261024/` | instance files | `diag_slack_fast.py` → `diag_slack_at_release_all_sets.json` | `E10` |
+| Sections 4.2 and 6.2 (convex-hull replacement shares) | `experiments/STORM_RA_post_hoc_reanalysis_20261012/` | instance files | `ra_stats.py` → `ra_stats.json`, `ra_stats.md` (RA6); recomputed by `reproduce/convex_hull_shares.py` | `RA6` |
 | Table 3, Appendix A | `experiments/STORM_exact_MILP_comparison_20260828/` | `runs.jsonl`, `starts/` | `scripts/analyze_milp_exact.py` → `analyze_final_출력.txt`; model `scripts/milp_exact.py` with `scripts/milp_rq4.py` (needs Gurobi); staged plan `gurobi_7200s_exact_validation_plan_20260827.md` | `MILP` |
-| Table 4 (extension rows), Table 6, Section 7.2 interaction | `experiments/STORM_E9_unified_depth_checking_20261001/` | `results/e9_main_depth_x_scan_strict180.jsonl` | `analyze_e9.py main` → `results/e9_main_depth_x_scan_strict180_analysis.json` | `E9-main` |
-| Table 4 (broad benchmark rows), Section 7.1 | `experiments/STORM_EB_broad_complete_config_20261007/` | `results/eb_broad_complete_strict180.jsonl` | `analyze_eb.py full` → `results/eb_broad_complete_strict180_analysis.json` | `EB` |
-| Section 7.1 (600-s follow-up) | `experiments/STORM_long_budget_followup_20261013/` | `runs/long_600/results/`, `runs/long_180/results/` | `analyze_validation.py long` → `analysis/long_analysis.json` | `LB600` |
+| Table 5 (extension-set row), Table 6, Section 7.3 (depth × checking interaction) | `experiments/STORM_E9_unified_depth_checking_20261001/` | `results/e9_main_depth_x_scan_strict180.jsonl` | `analyze_e9.py main` → `results/e9_main_depth_x_scan_strict180_analysis.json` | `E9-main` |
+| Table 5 (broad benchmark rows), Section 7.3 | `experiments/STORM_EB_broad_complete_config_20261007/` | `results/eb_broad_complete_strict180.jsonl` | `analyze_eb.py full` → `results/eb_broad_complete_strict180_analysis.json` (`P1_full_vs_k2_changed`, `N1_full_vs_k2_identical`) | `EB` |
+| Table 7, Section 7.3 (single-footprint controls F2D and FS) | `experiments/STORM_EB_broad_complete_config_20261007/` | `results/eb_broad_complete_strict180.jsonl` | `analyze_eb.py full` → `results/eb_broad_complete_strict180_analysis.json` (`S1_full_vs_f2d_all`, `S2_full_vs_fs_all`, `supporting_f2d_vs_fs_all`; OGC rows in `by_set`; iteration medians in `arms`) | `EB` |
+| Section 7.3 (earlier preliminary comparison with F2D and FS) | `experiments/STORM_reference_config_comparisons_20260728/` | `raw.csv` (suite `main`) | `make_paper_tables.py` → `paper_tables.tex` (first table, rows "all"); recomputed with the article's conventions by `reproduce/preliminary_comparison.py` | `Prelim` |
+| Table 5 (600-s follow-up row), Section 7.3 | `experiments/STORM_long_budget_followup_20261013/` | `runs/long_600/results/`, `runs/long_180/results/` | `analyze_validation.py long` → `analysis/long_analysis.json` | `LB600` |
 | Section 7.1 (conflicting pairs in final Full schedules) | `experiments/STORM_EA_full_only_mechanism_20261007/` | `results/ea_main_k2_full_strict180.jsonl`, final schedules in `results/ea_main_k2_full_strict180_blocks/` | `analyze_ea.py full` → `results/ea_main_k2_full_strict180_analysis.json` | `EA` |
 | Section 7.1 (re-scan of final K2 schedules under Full) | `experiments/STORM_RA_post_hoc_reanalysis_20261012/` | `ra4_rows/` | `ra4_opportunity.py --summarize` → `ra4_summary.json` | `RA4` |
 | Section 7.1 (crane-interference diagnostic) | `experiments/STORM_crane_interference_diagnostic_20261011/` | `rows/` | `diag_e4_crane.py`, `summarize_e4.py` → `e4_summary.json` | `crane` |
 | Section 7.2 (agreement and incremental-update audits) | `experiments/STORM_matched_cellwise_kernel_20260909/`, `experiments/incremental_occupancy_validation_20260908/` | `targeted_candidate_accuracy.json`, `incremental_occupancy_validation.json` | `run_targeted_candidate_accuracy.py`, `validate_incremental_occupancy_20260908.py` (re-run with the solver) | – |
 | Section 7.2 (kernel speedup on 288 pre-built states) | `experiments/STORM_matched_cellwise_kernel_20260909/` | `matched_kernel.jsonl` | `run_matched_cellwise_kernel.py` → `matched_kernel_analysis.json` (recomputed by `reproduce/kernel_speedup.py`) | `kernel` |
-| Table 5 (field reuse), Section 7.2 (mask supply) | `experiments/STORM_E8_compiled_reconstruction_20260911/` | `results/e8_compiled_reconstruction_strict180.jsonl` | `analyze_e8.py full` → `results/e8_compiled_reconstruction_analysis.json` | `E8` |
-| Table 5 (bit-packed checking) | `experiments/STORM_E5_sparse_endtoend_20260909/` | `results/e5_sparse_strict180.jsonl` | `analyze_e5.py full` → `results/e5_sparse_analysis.json` | `E5` |
+| Table 4 (field reuse), Section 7.2 (mask supply) | `experiments/STORM_E8_compiled_reconstruction_20260911/` | `results/e8_compiled_reconstruction_strict180.jsonl` | `analyze_e8.py full` → `results/e8_compiled_reconstruction_analysis.json` | `E8` |
+| Table 4 (bit-packed checking) | `experiments/STORM_E5_sparse_endtoend_20260909/` | `results/e5_sparse_strict180.jsonl` | `analyze_e5.py full` → `results/e5_sparse_analysis.json` | `E5` |
 | Section 7.3 (tardiness reductions) | `experiments/STORM_operational_decomposition_20261013/` | E9 and EB records | `analyze_operational.py` → `summary.csv`, `operational_metrics.json` | `OPS` |
 | Appendix C (search settings) | `runtime/YR_16/solver.py` | – | – | – |
 
@@ -164,7 +169,7 @@ returned schedule with the official checker.
 
 | Folder | Contents |
 |---|---|
-| `reproduce/` | `verify_analyses.py` (runs all checks), `check_inputs.py`, `table2_instance_characteristics.py`, `admission_rule_slack.py`, `kernel_speedup.py`, `regenerate_instances.py`, `prepare_rerun.py`, and `compat.py` (runs an archived script unchanged on another machine). |
+| `reproduce/` | `verify_analyses.py` (runs all checks), `check_inputs.py`, `table2_instance_characteristics.py`, `admission_rule_slack.py`, `kernel_speedup.py`, `convex_hull_shares.py`, `preliminary_comparison.py`, `regenerate_instances.py`, `prepare_rerun.py`, and `compat.py` (runs an archived script unchanged on another machine). |
 | `runtime/` | Frozen solver build `YR_16/` (`solver.py`, `myalgorithm.py`), the checker build `BEST/`, the run harness (`instance_generator/bitpack_ablation_20260904/`), and the 40 synthetic extension instances (`instance_generator/benchmark/klevel_ext/`). See `runtime/README.md`. |
 | `instance_generator/` | Instance generator (`generator.py`, `make_benchmark.py`, `validate.py`), the design table `manifest.csv`, the ESICUP-derived base shapes (`esicup_shapes.json`), and the milp set (`benchmark_milp.zip`; the exact MILP comparison uses its instances with 10 and 15 blocks). |
 | `experiments/` | One folder per reported experiment: protocol, manifest, run and analysis scripts, run-level records, and archived analysis outputs. The calibration, scale, and ESICUP-derived instances are in `experiments/STORM_EB_broad_complete_config_20261007/instances/`. Folder names are those of the original project; the scripts locate each other by these names. |
@@ -177,7 +182,8 @@ Experiment numbers in folder names (E5, E8, E9, E10, EA, EB, RA) are the numbers
 |---|---|---|
 | E9 (complete-configuration comparison) | K2 and Full × Boolean-array, compiled sparse-cell, and compiled bit-packed checking; 40 extension instances, seeds 1–20, strict 180 s | 4,800 |
 | Long-budget follow-up | K2 and Full, bit-packed checking; 24 extension instances, seeds 1–5; separate strict 180-s and 600-s runs | 480 |
-| EB (broad comparison) | K2, Full, F2D, FS with bit-packed checking; 104 broad-benchmark instances, seeds 1–10 (the article reports K2 and Full) | 4,160 |
+| EB (broad comparison) | K2, Full, F2D, FS with bit-packed checking; 104 broad-benchmark instances, seeds 1–10 (K2 and Full in Table 5, F2D and FS in Table 7) | 4,160 |
+| Earlier preliminary comparison | K2, Full, F2D, FS in an earlier configuration of the solver (Boolean-array checking, nominal 60-s budget); 104 broad-benchmark instances, seeds 1–10 | 4,160 |
 | EA (post hoc rerun) | K2 and Full, bit-packed checking, seeds 1–5, keeping the final schedules | 400 |
 | RA4, crane diagnostic | Post hoc re-scans of the EA final schedules | – |
 | E8 | Field reuse vs compiled reconstruction; Full, bit-packed, 20 six-layer instances, 12 seeds | 480 |
@@ -202,9 +208,21 @@ match the included records.
 `experiments/STORM_E2_E4_experiment_package_v1_20260904/` holds the two files of an earlier experiment
 package that the later experiments use: `experiment_common.py` (shared helpers, imported by every later experiment)
 and `experiment_manifest.json`, which it loads (instance list, seeds, and build hashes). The RA
-protocol defines six post hoc re-analyses; the article reports RA4, whose inputs and outputs are included. The staged
+protocol defines six post hoc re-analyses; the article reports RA4 and RA6. The inputs and outputs of RA4 are included,
+and `ra_stats.py` wrote `ra_stats.json` and `ra_stats.md` (RA1–RA3, RA5, and RA6), with the frozen inputs recorded in
+`ra_manifest.json` (`ra_freeze.py`). `ra_stats.py` reads files of the original project that are not all included, so it
+is archived rather than re-run; `reproduce/convex_hull_shares.py` recomputes RA6 from the instance files. The staged
 MILP plan and the long-budget plan are written in Korean; they are kept unchanged (the hash of the long-budget plan is
 recorded in `DESIGN_LOCK.json` and the run metadata).
+
+`experiments/STORM_reference_config_comparisons_20260728/` holds the run-level records of the comparisons made with the
+first experiment harness (`raw.csv`). Its suite `main` is the earlier preliminary comparison reported in Section 7.3,
+with the arms `repr_full` (Full), `repr_2lvl` (K2), `repr_flat` (F2D), and `repr_stack` (FS); the other suites are
+earlier runs that the article does not report. The folder also holds the representation transforms of that harness
+(`transforms.py`) and the analysis that produced the archived table (`make_paper_tables.py` → `paper_tables.tex`, where
+Full is labeled KL and K2 2L; `python make_paper_tables.py raw.csv` regenerates it with pandas and SciPy). These runs
+used an earlier build of the solver, which is not included; the reported values are recomputed from the records
+(`Prelim`).
 
 ## Third-party material
 
@@ -221,6 +239,9 @@ recorded in `DESIGN_LOCK.json` and the run metadata).
   `.gitignore`, and the scripts in `reproduce/` are byte-for-byte copies of the archived originals. `.gitattributes`
   disables line-ending conversion so that the hashes recorded in the manifests remain valid after checkout.
 - Run records contain the original absolute Windows paths and workstation names; these are left unchanged.
+- Archived protocols, summaries, and plans cite the table and section numbers of the manuscript version current when
+  they were written (for example, "Table 2" in the EB protocol and summary is the earlier preliminary comparison). The
+  [Results map](#2-results-map) gives the numbers of the article.
 - Some paths are up to about 135 characters long below the repository folder; on Windows, clone into a short folder or
   enable long paths (`git config --global core.longpaths true`).
 

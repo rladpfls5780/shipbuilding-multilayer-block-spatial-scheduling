@@ -5,8 +5,9 @@ The script copies the repository into a temporary folder that has the folder lay
 authors' original project (the archived scripts locate each other by relative paths), runs each
 archived analysis script there through ``compat.py``, and compares the regenerated outputs with the
 archived ones.  Some checks run scripts of this folder instead: the input files
-(``check_inputs.py``), Table 2 (``table2_instance_characteristics.py``), the admission-rule diagnostic
-(``admission_rule_slack.py``), the kernel comparison (``kernel_speedup.py``), and, on request, the
+(``check_inputs.py``), Table 2 (``table2_instance_characteristics.py``), the convex-hull replacement counts
+(``convex_hull_shares.py``), the admission-rule diagnostic (``admission_rule_slack.py``), the earlier preliminary
+comparison (``preliminary_comparison.py``), the kernel comparison (``kernel_speedup.py``), and, on request, the
 regeneration of the synthetic instances (``regenerate_instances.py``).  The repository itself is never
 modified.
 
@@ -75,6 +76,8 @@ JOBS = [
         where="Section 6.1 (instance files equal to the inputs recorded for the runs)"),
     job("Table2", "reproduce", "table2_instance_characteristics.py", ["{ogc_train}"],
         where="Table 2 (instance characteristics; OGC row needs --ogc-train)"),
+    job("RA6", "reproduce", "convex_hull_shares.py", ["{ogc_train}"],
+        where="Sections 4.2 and 6.2 (convex-hull replacement shares; OGC row needs --ogc-train)"),
     job("E10", "reproduce", "admission_rule_slack.py", ["{ogc_train}"],
         where="Section 6.2 (instances on which the admission rule can act)"),
     job("MILP", E + "STORM_exact_MILP_comparison_20260828", "scripts/analyze_milp_exact.py",
@@ -82,20 +85,22 @@ JOBS = [
     job("E9-main", E + "STORM_E9_unified_depth_checking_20261001", "analyze_e9.py", ["main"],
         ["results/e9_main_depth_x_scan_strict180_analysis.json",
          "results/e9_main_depth_x_scan_strict180_summary.md"],
-        where="Table 4 (extension rows), Table 6, Section 7.2"),
+        where="Table 5 (extension-set row), Table 6, Section 7.3"),
     job("EB", E + "STORM_EB_broad_complete_config_20261007", "analyze_eb.py", ["full"],
         ["results/eb_broad_complete_strict180_analysis.json",
          "results/eb_broad_complete_strict180_summary.md",
          "results/eb_broad_complete_strict180_instances.csv"],
-        where="Table 4 (broad benchmark rows), Section 7.1"),
+        where="Table 5 (broad benchmark rows), Table 7, Section 7.3"),
+    job("Prelim", "reproduce", "preliminary_comparison.py",
+        where="Section 7.3 (earlier preliminary comparison with F2D and FS)"),
     job("LB600", E + "STORM_long_budget_followup_20261013", "analyze_validation.py", ["long"],
         ["analysis/long_analysis.json", "analysis/long_instance_effects.csv"], lock=True, relax=True,
-        where="Section 7.1 (600-s follow-up)"),
+        where="Table 5 (600-s follow-up row), Section 7.3"),
     job("E8", E + "STORM_E8_compiled_reconstruction_20260911", "analyze_e8.py", ["full"],
         ["results/e8_compiled_reconstruction_analysis.json"], relax=True,
-        where="Table 5 (field reuse), Section 7.2"),
+        where="Table 4 (field reuse), Section 7.2"),
     job("E5", E + "STORM_E5_sparse_endtoend_20260909", "analyze_e5.py", ["full"],
-        ["results/e5_sparse_analysis.json"], where="Table 5 (bit-packed checking)"),
+        ["results/e5_sparse_analysis.json"], where="Table 4 (bit-packed checking)"),
     job("kernel", "reproduce", "kernel_speedup.py", where="Section 7.2 (kernel speedup on pre-built states)"),
     job("OPS", E + "STORM_operational_decomposition_20261013", "analyze_operational.py", [],
         ["operational_metrics.json", "summary.csv", "paired_metrics.csv"], needs=["train"],
