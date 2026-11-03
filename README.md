@@ -31,7 +31,7 @@ The script copies the repository into a temporary folder with the folder layout 
 runs each analysis script on the archived run-level records, and compares every regenerated output with the archived
 one (timestamps, the run times of the analyses themselves, and absolute paths are ignored). It first checks that every
 instance file listed in the experiment records is present and equals the input recorded for the runs. Without the
-organizer files, fourteen checks run; each should report `MATCH`:
+organizer files, fifteen checks run; each should report `MATCH`:
 
 ```text
 Inputs     MATCH   Section 6.1 (instance files equal to the inputs recorded for the runs)
@@ -42,6 +42,7 @@ MILP       MATCH   Table 3, Appendix A
 E9-main    MATCH   Table 5 (extension-set row), Table 6, Section 7.3
 EB         MATCH   Table 5 (broad benchmark rows), Table 7, Section 7.3
 Prelim     MATCH   Section 7.3 (earlier preliminary comparison with F2D and FS)
+K2round    MATCH   Appendix C (rounded K2: comparisons without the changed instances)
 LB600      MATCH   Table 5 (600-s follow-up row), Section 7.3
 E8         MATCH   Table 4 (field reuse), Section 7.2
 E5         MATCH   Table 4 (bit-packed checking)
@@ -60,11 +61,17 @@ run, and `Inputs` also checks the organizer files against the hashes recorded fo
 python reproduce/verify_analyses.py --ogc-utils PATH/TO/utils.py --ogc-train PATH/TO/train
 ```
 
+Without `--skip-heavy`, two further checks of the rounded K2 transform (Appendix C) also run: `K2masks` rebuilds the
+masks of every block and orientation of the 144 instances of the search experiments with the solver's own
+preprocessing (tens of minutes; its OGC row needs `--ogc-train` and is otherwise taken from the archived output), and
+`K2sched` re-checks the stored final K2 schedules of the instances with missing cells (a few minutes).
+
 `--ogc-utils` is `utils.py` from the organizer package (it contains the benchmark checker) and `--ogc-train` the
 folder with the 40 training instances `prob_1.json` … `prob_40.json`. `--list` lists all checks, `--only NAME ...`
 runs selected ones, and `--regenerate` adds the regeneration of the synthetic instances (Section 3.1). The scripts run
 in Python's UTF-8 mode, so the result does not depend on the system's default encoding (for example CP949 on a Korean
-Windows installation). The checks were run under Linux with Python 3.10 and 3.12.
+Windows installation). If `--workdir DIR` is used to keep the mirror, `DIR` must be new or empty and outside this
+repository; the verifier never removes existing contents. The checks were run under Linux with Python 3.10 and 3.12.
 
 ## 2. Results map
 
@@ -92,6 +99,7 @@ Windows installation). The checks were run under Linux with Python 3.10 and 3.12
 | Table 4 (field reuse), Section 7.2 (mask supply) | `experiments/STORM_E8_compiled_reconstruction_20260911/` | `results/e8_compiled_reconstruction_strict180.jsonl` | `analyze_e8.py full` → `results/e8_compiled_reconstruction_analysis.json` | `E8` |
 | Table 4 (bit-packed checking) | `experiments/STORM_E5_sparse_endtoend_20260909/` | `results/e5_sparse_strict180.jsonl` | `analyze_e5.py full` → `results/e5_sparse_analysis.json` | `E5` |
 | Section 7.3 (tardiness reductions) | `experiments/STORM_operational_decomposition_20261013/` | E9 and EB records | `analyze_operational.py` → `summary.csv`, `operational_metrics.json` | `OPS` |
+| Proposition 1 and Appendix C (rounded K2 transform) | `reproduce/k2_rounding_check/` | instance files; run records from E9, EB, and the long-budget follow-up; final schedules from EB, the long-budget follow-up, and EA | `reproduce/k2_mask_inclusion.py` → `k2_mask_inclusion.json`; `reproduce/k2_rounding_effects.py` → `k2_rounding_sensitivity.json` and, with `--schedules`, `k2_stored_schedules.json` | `K2masks`, `K2round`, `K2sched` |
 | Appendix C (search settings) | `runtime/YR_16/solver.py` | – | – | – |
 
 The final schedules (`*_blocks/` folders) and the JSONL records hold the same runs: the analyses read both and check
@@ -169,7 +177,7 @@ returned schedule with the official checker.
 
 | Folder | Contents |
 |---|---|
-| `reproduce/` | `verify_analyses.py` (runs all checks), `check_inputs.py`, `table2_instance_characteristics.py`, `admission_rule_slack.py`, `kernel_speedup.py`, `convex_hull_shares.py`, `preliminary_comparison.py`, `regenerate_instances.py`, `prepare_rerun.py`, and `compat.py` (runs an archived script unchanged on another machine). |
+| `reproduce/` | `verify_analyses.py` (runs all checks), `check_inputs.py`, `table2_instance_characteristics.py`, `admission_rule_slack.py`, `kernel_speedup.py`, `convex_hull_shares.py`, `preliminary_comparison.py`, `k2_mask_inclusion.py` and `k2_rounding_effects.py` with their outputs in `k2_rounding_check/`, `regenerate_instances.py`, `prepare_rerun.py`, and `compat.py` (runs an archived script unchanged on another machine). |
 | `runtime/` | Frozen solver build `YR_16/` (`solver.py`, `myalgorithm.py`), the checker build `BEST/`, the run harness (`instance_generator/bitpack_ablation_20260904/`), and the 40 synthetic extension instances (`instance_generator/benchmark/klevel_ext/`). See `runtime/README.md`. |
 | `instance_generator/` | Instance generator (`generator.py`, `make_benchmark.py`, `validate.py`), the design table `manifest.csv`, the ESICUP-derived base shapes (`esicup_shapes.json`), and the milp set (`benchmark_milp.zip`; the exact MILP comparison uses its instances with 10 and 15 blocks). |
 | `experiments/` | One folder per reported experiment: protocol, manifest, run and analysis scripts, run-level records, and archived analysis outputs. The calibration, scale, and ESICUP-derived instances are in `experiments/STORM_EB_broad_complete_config_20261007/instances/`. Folder names are those of the original project; the scripts locate each other by these names. |
@@ -191,6 +199,7 @@ Experiment numbers in folder names (E5, E8, E9, E10, EA, EB, RA) are the numbers
 | Matched kernel and audits | Kernel timing on 288 pre-built states; candidate-agreement and incremental-update audits | – |
 | Exact MILP | Finite-candidate MILP, K2 and Full, 24 single-bay instances, 7,200 s | 48 |
 | E10 diagnostic | Slack at release: the instances on which the admission rule can act | – |
+| K2 rounding check | Masks of Full, of K2 as run, and of K2 without the rounding of the merged layer for the 144 instances of the search experiments; Full–K2 contrasts without the 14 instances whose K2 masks the rounding changed; re-check of the 75 stored final K2 schedules of the 8 instances with missing cells | – |
 
 The protocols (`protocol_*.md`, the staged MILP plan, and the locked design of the long-budget follow-up) state the
 design of each experiment; the manifests and the run metadata (`*_run_meta.json`, with the execution environment)
@@ -236,9 +245,13 @@ used an earlier build of the solver, which is not included; the reported values 
 ## Notes
 
 - All files except `README.md`, `runtime/README.md`, the license files, `requirements.txt`, `.gitattributes`,
-  `.gitignore`, and the scripts in `reproduce/` are byte-for-byte copies of the archived originals. `.gitattributes`
+  `.gitignore`, and the scripts in `reproduce/` with the outputs in `reproduce/k2_rounding_check/` are byte-for-byte
+  copies of the archived originals. `.gitattributes`
   disables line-ending conversion so that the hashes recorded in the manifests remain valid after checkout.
 - Run records contain the original absolute Windows paths and workstation names; these are left unchanged.
+- The K2 transform of the runs (`transforms.py`, `k2`) stores the merged upper layer with its vertex coordinates
+  rounded to four decimals. `reproduce/k2_rounding_check/` holds the outputs of the check of this rounding
+  (Appendix C), made for release v1.0.2 with Python 3.13, NumPy 2.3.1, and Shapely 2.1.2.
 - Archived protocols, summaries, and plans cite the table and section numbers of the manuscript version current when
   they were written (for example, "Table 2" in the EB protocol and summary is the earlier preliminary comparison). The
   [Results map](#2-results-map) gives the numbers of the article.
