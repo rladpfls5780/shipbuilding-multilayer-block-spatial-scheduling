@@ -1,0 +1,3871 @@
+{
+  "checked": 48,
+  "full_fixed_order_pass": 48,
+  "merge_fixed_order_pass": 5,
+  "script_sha256": "4aa28546711131b7bb35c2a249692a21d04356b4c8d4855e43fad4c5bc829ad5",
+  "records": [
+    {
+      "run_id": "main--final_practice--prob_15--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_15",
+      "search_seed": 52001,
+      "solution_sha256": "8fa48366569f8aa209de460705f588bf70d9f8cd12fa039e4ef537f5175b06bd",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 5902
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 212,
+            "resident": 192
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 212,
+            "resident": 192
+          },
+          {
+            "date": 23,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 11,
+            "resident": 119
+          },
+          {
+            "date": 33,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 11,
+            "resident": 119
+          },
+          {
+            "date": 42,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 109,
+            "resident": 137
+          },
+          {
+            "date": 54,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 109,
+            "resident": 137
+          }
+        ],
+        "directed_checks": 5902
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_15--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_15",
+      "search_seed": 52002,
+      "solution_sha256": "2744271c98336e52414202f7c413601af30359f6b3aa27005df833057ec963c7",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 6014
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 4,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 136,
+            "resident": 80
+          },
+          {
+            "date": 4,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 148,
+            "resident": 171
+          },
+          {
+            "date": 14,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 148,
+            "resident": 171
+          },
+          {
+            "date": 21,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 136,
+            "resident": 80
+          },
+          {
+            "date": 72,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 59,
+            "resident": 51
+          },
+          {
+            "date": 83,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 59,
+            "resident": 51
+          }
+        ],
+        "directed_checks": 6014
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_15--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_15",
+      "search_seed": 52003,
+      "solution_sha256": "f9a2a6a4e897d44c53fc3b22cd103b80a2406705a5df0b184007c2534d28ca81",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 5990
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 2,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 149,
+            "resident": 33
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 149,
+            "resident": 33
+          }
+        ],
+        "directed_checks": 5990
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_18--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_18",
+      "search_seed": 52001,
+      "solution_sha256": "9098f9b2ec6427c8737f63d9cff9387e766da821a37d07d1ca2832729d0e0be7",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2788
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 53,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 54,
+            "resident": 71
+          },
+          {
+            "date": 67,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 54,
+            "resident": 71
+          },
+          {
+            "date": 74,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 154,
+            "resident": 150
+          },
+          {
+            "date": 85,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 154,
+            "resident": 150
+          }
+        ],
+        "directed_checks": 2788
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_18--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_18",
+      "search_seed": 52002,
+      "solution_sha256": "a8fad3ec2a1d1f41047a2ce2343f88d6ff9d6df6865bffa73d6187555ffa30d8",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2796
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 42,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 188
+          },
+          {
+            "date": 50,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 188
+          },
+          {
+            "date": 53,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 54,
+            "resident": 71
+          },
+          {
+            "date": 53,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 54,
+            "resident": 113
+          },
+          {
+            "date": 67,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 54,
+            "resident": 71
+          },
+          {
+            "date": 67,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 54,
+            "resident": 113
+          }
+        ],
+        "directed_checks": 2796
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_18--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_18",
+      "search_seed": 52003,
+      "solution_sha256": "b64f618ad939db440d5bc44e0a4a95bc101aa8e8470a9425fccb57a5cbe8ef17",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2744
+      },
+      "merge": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2744
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_23--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_23",
+      "search_seed": 52001,
+      "solution_sha256": "567b1b6f4fb53a9e9d722e6498265993bd291311f08bc8388b8a962fbd106193",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 5482
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 5,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 7,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 30,
+            "resident": 59
+          },
+          {
+            "date": 8,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 55,
+            "resident": 146
+          },
+          {
+            "date": 16,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 30,
+            "resident": 59
+          },
+          {
+            "date": 17,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 55,
+            "resident": 146
+          },
+          {
+            "date": 19,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 21,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 10,
+            "resident": 94
+          },
+          {
+            "date": 21,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 41,
+            "resident": 80
+          },
+          {
+            "date": 31,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 10,
+            "resident": 94
+          },
+          {
+            "date": 33,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 41,
+            "resident": 80
+          },
+          {
+            "date": 39,
+            "bay": 4,
+            "operation": "ENTRY",
+            "moving": 280,
+            "resident": 96
+          },
+          {
+            "date": 53,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 6,
+            "resident": 248
+          },
+          {
+            "date": 56,
+            "bay": 4,
+            "operation": "EXIT",
+            "moving": 280,
+            "resident": 96
+          },
+          {
+            "date": 63,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 6,
+            "resident": 248
+          },
+          {
+            "date": 75,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 152,
+            "resident": 43
+          },
+          {
+            "date": 82,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 58,
+            "resident": 32
+          },
+          {
+            "date": 84,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 152,
+            "resident": 43
+          },
+          {
+            "date": 97,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 58,
+            "resident": 32
+          }
+        ],
+        "directed_checks": 5482
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_23--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_23",
+      "search_seed": 52002,
+      "solution_sha256": "2853ef1bf79255790ec04badcf4fa2b905a85cad91d4bfc66e1e708bef7c9a59",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 5394
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 5,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 8,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 55,
+            "resident": 146
+          },
+          {
+            "date": 8,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 2,
+            "resident": 123
+          },
+          {
+            "date": 17,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 55,
+            "resident": 146
+          },
+          {
+            "date": 18,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 2,
+            "resident": 123
+          },
+          {
+            "date": 19,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 26,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 215,
+            "resident": 235
+          },
+          {
+            "date": 29,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 18,
+            "resident": 98
+          },
+          {
+            "date": 38,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 215,
+            "resident": 235
+          },
+          {
+            "date": 44,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 18,
+            "resident": 98
+          },
+          {
+            "date": 44,
+            "bay": 4,
+            "operation": "ENTRY",
+            "moving": 261,
+            "resident": 129
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 93
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 237
+          },
+          {
+            "date": 55,
+            "bay": 4,
+            "operation": "EXIT",
+            "moving": 261,
+            "resident": 129
+          },
+          {
+            "date": 66,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 93
+          },
+          {
+            "date": 66,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 237
+          },
+          {
+            "date": 69,
+            "bay": 4,
+            "operation": "ENTRY",
+            "moving": 128,
+            "resident": 43
+          },
+          {
+            "date": 79,
+            "bay": 4,
+            "operation": "EXIT",
+            "moving": 128,
+            "resident": 43
+          },
+          {
+            "date": 86,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 58,
+            "resident": 269
+          },
+          {
+            "date": 100,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 58,
+            "resident": 269
+          }
+        ],
+        "directed_checks": 5394
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_23--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_23",
+      "search_seed": 52003,
+      "solution_sha256": "1d81a4648992f535c931765dafff9b1dbfef5712b383f2b88ae93c32904e50c5",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 5428
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 1,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 211,
+            "resident": 57
+          },
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 5,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 8,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 2,
+            "resident": 59
+          },
+          {
+            "date": 12,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 211,
+            "resident": 57
+          },
+          {
+            "date": 18,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 2,
+            "resident": 59
+          },
+          {
+            "date": 19,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 213,
+            "resident": 23
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 192,
+            "resident": 123
+          },
+          {
+            "date": 21,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 41,
+            "resident": 80
+          },
+          {
+            "date": 33,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 41,
+            "resident": 80
+          },
+          {
+            "date": 44,
+            "bay": 4,
+            "operation": "ENTRY",
+            "moving": 261,
+            "resident": 129
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 93
+          },
+          {
+            "date": 55,
+            "bay": 4,
+            "operation": "EXIT",
+            "moving": 261,
+            "resident": 129
+          },
+          {
+            "date": 66,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 93
+          },
+          {
+            "date": 75,
+            "bay": 4,
+            "operation": "ENTRY",
+            "moving": 179,
+            "resident": 34
+          },
+          {
+            "date": 86,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 58,
+            "resident": 14
+          },
+          {
+            "date": 91,
+            "bay": 4,
+            "operation": "EXIT",
+            "moving": 179,
+            "resident": 34
+          },
+          {
+            "date": 100,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 58,
+            "resident": 14
+          }
+        ],
+        "directed_checks": 5428
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_31--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_31",
+      "search_seed": 52001,
+      "solution_sha256": "5350d6bde27c23b7a17377bfc071787f1577f0a107b120ff31b217cab09f365e",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3778
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 17,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 43,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 153
+          },
+          {
+            "date": 52,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 153
+          }
+        ],
+        "directed_checks": 3778
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_31--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_31",
+      "search_seed": 52002,
+      "solution_sha256": "821e25b541aaed814d42e29ead1af431535ae4fe9ff01ccb0dab99d8c7e66059",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3782
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 17,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 27,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 54,
+            "resident": 185
+          },
+          {
+            "date": 37,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 54,
+            "resident": 185
+          },
+          {
+            "date": 43,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 153
+          },
+          {
+            "date": 52,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 153
+          }
+        ],
+        "directed_checks": 3782
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_31--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_31",
+      "search_seed": 52003,
+      "solution_sha256": "1b7ea72ae08b48073358441c9a9d5ad7a935fe77b0f7d65be125f3ee8a0df008",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3788
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 17,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 133,
+            "resident": 52
+          },
+          {
+            "date": 42,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 5
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 5
+          }
+        ],
+        "directed_checks": 3788
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_35--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_35",
+      "search_seed": 52001,
+      "solution_sha256": "5e4a1bcc82c14985edf26a6d62f21a707349f4c6d1c67580075b08791f22c7cc",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4270
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 1,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 137,
+            "resident": 207
+          },
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 247
+          },
+          {
+            "date": 13,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 247
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 137,
+            "resident": 207
+          },
+          {
+            "date": 20,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 198,
+            "resident": 231
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 133,
+            "resident": 141
+          },
+          {
+            "date": 29,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 198,
+            "resident": 231
+          },
+          {
+            "date": 31,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 133,
+            "resident": 141
+          },
+          {
+            "date": 31,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 111,
+            "resident": 233
+          },
+          {
+            "date": 46,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 111,
+            "resident": 233
+          },
+          {
+            "date": 47,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 130,
+            "resident": 166
+          },
+          {
+            "date": 56,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 130,
+            "resident": 166
+          },
+          {
+            "date": 74,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 246,
+            "resident": 102
+          },
+          {
+            "date": 74,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 246,
+            "resident": 173
+          },
+          {
+            "date": 85,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 246,
+            "resident": 102
+          },
+          {
+            "date": 85,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 246,
+            "resident": 173
+          }
+        ],
+        "directed_checks": 4270
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_35--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_35",
+      "search_seed": 52002,
+      "solution_sha256": "96f8cac3f12bcb821d4ce4e4e715e1bd829805c8a4bac8ab0486579a2e6812ea",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4156
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 93,
+            "resident": 116
+          },
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 210,
+            "resident": 109
+          },
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 210,
+            "resident": 116
+          },
+          {
+            "date": 6,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 55,
+            "resident": 163
+          },
+          {
+            "date": 13,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 93,
+            "resident": 116
+          },
+          {
+            "date": 14,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 210,
+            "resident": 109
+          },
+          {
+            "date": 14,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 210,
+            "resident": 116
+          },
+          {
+            "date": 18,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 113,
+            "resident": 95
+          },
+          {
+            "date": 24,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 55,
+            "resident": 163
+          },
+          {
+            "date": 26,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 113,
+            "resident": 95
+          },
+          {
+            "date": 34,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 239,
+            "resident": 92
+          },
+          {
+            "date": 35,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 182,
+            "resident": 212
+          },
+          {
+            "date": 45,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 182,
+            "resident": 212
+          },
+          {
+            "date": 45,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 239,
+            "resident": 92
+          },
+          {
+            "date": 46,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 199,
+            "resident": 81
+          },
+          {
+            "date": 46,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 199,
+            "resident": 228
+          },
+          {
+            "date": 50,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 142,
+            "resident": 166
+          },
+          {
+            "date": 53,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 53,
+            "resident": 166
+          },
+          {
+            "date": 56,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 199,
+            "resident": 81
+          },
+          {
+            "date": 56,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 199,
+            "resident": 228
+          },
+          {
+            "date": 62,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 142,
+            "resident": 166
+          },
+          {
+            "date": 63,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 53,
+            "resident": 166
+          },
+          {
+            "date": 71,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 136,
+            "resident": 235
+          },
+          {
+            "date": 86,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 136,
+            "resident": 235
+          }
+        ],
+        "directed_checks": 4156
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_35--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_35",
+      "search_seed": 52003,
+      "solution_sha256": "55e5b5eca084e1c0a662d0e581d988c0dcaa5eb40eafe3ca9e4592868e8f77b8",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4212
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 210,
+            "resident": 115
+          },
+          {
+            "date": 14,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 210,
+            "resident": 115
+          },
+          {
+            "date": 19,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 114,
+            "resident": 95
+          },
+          {
+            "date": 19,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 114,
+            "resident": 77
+          },
+          {
+            "date": 20,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 133,
+            "resident": 97
+          },
+          {
+            "date": 20,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 113,
+            "resident": 41
+          },
+          {
+            "date": 28,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 113,
+            "resident": 41
+          },
+          {
+            "date": 29,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 114,
+            "resident": 95
+          },
+          {
+            "date": 29,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 114,
+            "resident": 77
+          },
+          {
+            "date": 31,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 133,
+            "resident": 97
+          },
+          {
+            "date": 44,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 86,
+            "resident": 131
+          },
+          {
+            "date": 44,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 86,
+            "resident": 23
+          },
+          {
+            "date": 54,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 86,
+            "resident": 131
+          },
+          {
+            "date": 54,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 86,
+            "resident": 23
+          },
+          {
+            "date": 58,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 117,
+            "resident": 160
+          },
+          {
+            "date": 61,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 10,
+            "resident": 82
+          },
+          {
+            "date": 70,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 117,
+            "resident": 160
+          },
+          {
+            "date": 73,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 10,
+            "resident": 82
+          }
+        ],
+        "directed_checks": 4212
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_38--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_38",
+      "search_seed": 52001,
+      "solution_sha256": "f022ffe77dd8819342e3938095edcba31dd1ad57860a7ea7322e30a4ea6034e7",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3904
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 4,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 100,
+            "resident": 5
+          },
+          {
+            "date": 4,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 88,
+            "resident": 99
+          },
+          {
+            "date": 9,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 17,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 100,
+            "resident": 5
+          },
+          {
+            "date": 18,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 88,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 34,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 0,
+            "resident": 84
+          },
+          {
+            "date": 54,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 0,
+            "resident": 84
+          },
+          {
+            "date": 84,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 56,
+            "resident": 193
+          },
+          {
+            "date": 96,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 56,
+            "resident": 193
+          }
+        ],
+        "directed_checks": 3904
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_38--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_38",
+      "search_seed": 52002,
+      "solution_sha256": "1d1398061d326ea9def56393094b7b6e2fd5e0385e7a289d1468e5f66a2fe6e4",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3882
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 4,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 88,
+            "resident": 99
+          },
+          {
+            "date": 9,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 18,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 88,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 59,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 23,
+            "resident": 179
+          },
+          {
+            "date": 69,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 64,
+            "resident": 86
+          },
+          {
+            "date": 69,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 199,
+            "resident": 36
+          },
+          {
+            "date": 80,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 23,
+            "resident": 179
+          },
+          {
+            "date": 88,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 64,
+            "resident": 86
+          },
+          {
+            "date": 89,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 199,
+            "resident": 36
+          }
+        ],
+        "directed_checks": 3882
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_38--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_38",
+      "search_seed": 52003,
+      "solution_sha256": "981332122d06093dce91380f27f99a98f740a32523d6071f5f48cd8d8e6a9053",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3878
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 3,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 5,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 113,
+            "resident": 99
+          },
+          {
+            "date": 9,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 18,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 113,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 73,
+            "resident": 99
+          },
+          {
+            "date": 23,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 81,
+            "resident": 55
+          },
+          {
+            "date": 26,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 152,
+            "resident": 92
+          },
+          {
+            "date": 28,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 34,
+            "resident": 92
+          },
+          {
+            "date": 45,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 152,
+            "resident": 92
+          },
+          {
+            "date": 50,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 34,
+            "resident": 92
+          },
+          {
+            "date": 59,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 23,
+            "resident": 179
+          },
+          {
+            "date": 80,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 23,
+            "resident": 179
+          }
+        ],
+        "directed_checks": 3878
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_39--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_39",
+      "search_seed": 52001,
+      "solution_sha256": "1244bd98009c51c2e5b2322caef9305bc5b043ef50f2d239af52f6a8504bbcc2",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1740
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 35,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 67,
+            "resident": 134
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 67,
+            "resident": 134
+          },
+          {
+            "date": 192,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 70,
+            "resident": 139
+          },
+          {
+            "date": 212,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 70,
+            "resident": 139
+          }
+        ],
+        "directed_checks": 1740
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_39--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_39",
+      "search_seed": 52002,
+      "solution_sha256": "35b96f41dce28c6a49ae88cc4202a42b8aec1f40e3ba1affbd5f130c58e0f3e7",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1746
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 21,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 27,
+            "resident": 64
+          },
+          {
+            "date": 21,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 27,
+            "resident": 68
+          },
+          {
+            "date": 33,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 27,
+            "resident": 64
+          },
+          {
+            "date": 33,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 27,
+            "resident": 68
+          },
+          {
+            "date": 192,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 70,
+            "resident": 139
+          },
+          {
+            "date": 212,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 70,
+            "resident": 139
+          }
+        ],
+        "directed_checks": 1746
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_39--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_39",
+      "search_seed": 52003,
+      "solution_sha256": "a510f79470e6ec291f515a18d28605006dfd26cfa212f75961378d76b26db737",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1736
+      },
+      "merge": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1736
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_5--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_5",
+      "search_seed": 52001,
+      "solution_sha256": "1e2df0fcdeb858d554745bbec58f18a61495c9c05c4a0ecf99974a858a3e26c5",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2686
+      },
+      "merge": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2686
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_5--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_5",
+      "search_seed": 52002,
+      "solution_sha256": "29050023e8462cc50031e00b2bf9314fb6510a2be5a578a0978a71125c0c2e15",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2768
+      },
+      "merge": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2768
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_5--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_5",
+      "search_seed": 52003,
+      "solution_sha256": "2a68a31e624deedb0eb4204ea1669877e735880724915a77eca32b9278d9614a",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2598
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 7,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 104,
+            "resident": 102
+          },
+          {
+            "date": 20,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 104,
+            "resident": 102
+          },
+          {
+            "date": 43,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 29,
+            "resident": 2
+          },
+          {
+            "date": 57,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 29,
+            "resident": 2
+          },
+          {
+            "date": 62,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 121,
+            "resident": 127
+          },
+          {
+            "date": 75,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 121,
+            "resident": 127
+          }
+        ],
+        "directed_checks": 2598
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_8--i1109--s52001--A--4T",
+      "instance_id": "final_practice/prob_8",
+      "search_seed": 52001,
+      "solution_sha256": "02df6ea3fef4e746f1c9c50b63642d567c6ee131da1dd85c079b9d208b0f7811",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3174
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 1,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 37,
+            "resident": 83
+          },
+          {
+            "date": 10,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 12,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 37,
+            "resident": 83
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 100,
+            "resident": 63
+          },
+          {
+            "date": 21,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 100,
+            "resident": 63
+          },
+          {
+            "date": 28,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 21,
+            "resident": 57
+          },
+          {
+            "date": 33,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 74,
+            "resident": 53
+          },
+          {
+            "date": 34,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 49,
+            "resident": 121
+          },
+          {
+            "date": 35,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 21,
+            "resident": 57
+          },
+          {
+            "date": 41,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 49,
+            "resident": 121
+          },
+          {
+            "date": 43,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 74,
+            "resident": 53
+          },
+          {
+            "date": 68,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 168,
+            "resident": 179
+          },
+          {
+            "date": 79,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 168,
+            "resident": 179
+          }
+        ],
+        "directed_checks": 3174
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_8--i1110--s52002--A--4T",
+      "instance_id": "final_practice/prob_8",
+      "search_seed": 52002,
+      "solution_sha256": "a0d2a5914d14c6256b23284a67b789deb76e389fddd17bd86e69c69a9522f7be",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3078
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 10,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 100,
+            "resident": 34
+          },
+          {
+            "date": 21,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 100,
+            "resident": 34
+          },
+          {
+            "date": 24,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 54,
+            "resident": 32
+          },
+          {
+            "date": 28,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 21,
+            "resident": 145
+          },
+          {
+            "date": 28,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 21,
+            "resident": 149
+          },
+          {
+            "date": 30,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 54,
+            "resident": 32
+          },
+          {
+            "date": 35,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 21,
+            "resident": 145
+          },
+          {
+            "date": 35,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 21,
+            "resident": 149
+          },
+          {
+            "date": 43,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 134,
+            "resident": 62
+          },
+          {
+            "date": 48,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 134,
+            "resident": 62
+          },
+          {
+            "date": 63,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 141,
+            "resident": 73
+          },
+          {
+            "date": 74,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 141,
+            "resident": 73
+          }
+        ],
+        "directed_checks": 3078
+      }
+    },
+    {
+      "run_id": "main--final_practice--prob_8--i1111--s52003--A--4T",
+      "instance_id": "final_practice/prob_8",
+      "search_seed": 52003,
+      "solution_sha256": "bf04ca9373ebbe3daedded65f8b3d197c8196961aa7f4334e3841eaae8d898ae",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3126
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 10,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 118,
+            "resident": 160
+          },
+          {
+            "date": 15,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 100,
+            "resident": 63
+          },
+          {
+            "date": 21,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 100,
+            "resident": 63
+          },
+          {
+            "date": 29,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 21,
+            "resident": 57
+          },
+          {
+            "date": 32,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 39,
+            "resident": 53
+          },
+          {
+            "date": 34,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 49,
+            "resident": 121
+          },
+          {
+            "date": 36,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 21,
+            "resident": 57
+          },
+          {
+            "date": 39,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 39,
+            "resident": 53
+          },
+          {
+            "date": 41,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 49,
+            "resident": 121
+          },
+          {
+            "date": 68,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 168,
+            "resident": 179
+          },
+          {
+            "date": 79,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 168,
+            "resident": 179
+          }
+        ],
+        "directed_checks": 3126
+      }
+    },
+    {
+      "run_id": "main--train--prob_10--i1109--s52001--A--4T",
+      "instance_id": "train/prob_10",
+      "search_seed": 52001,
+      "solution_sha256": "1b15d42694200a99af74f716cffa1aa067eb564d55a90a36d9c70e4fff7f01ba",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1950
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 7,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 182,
+            "resident": 40
+          },
+          {
+            "date": 12,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 182,
+            "resident": 40
+          },
+          {
+            "date": 15,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 141,
+            "resident": 23
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 141,
+            "resident": 23
+          },
+          {
+            "date": 31,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 90,
+            "resident": 135
+          },
+          {
+            "date": 35,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 90,
+            "resident": 135
+          },
+          {
+            "date": 55,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 88,
+            "resident": 97
+          },
+          {
+            "date": 62,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 88,
+            "resident": 97
+          },
+          {
+            "date": 68,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 124,
+            "resident": 133
+          },
+          {
+            "date": 70,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 22,
+            "resident": 41
+          },
+          {
+            "date": 74,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 124,
+            "resident": 133
+          },
+          {
+            "date": 78,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 22,
+            "resident": 41
+          }
+        ],
+        "directed_checks": 1950
+      }
+    },
+    {
+      "run_id": "main--train--prob_10--i1110--s52002--A--4T",
+      "instance_id": "train/prob_10",
+      "search_seed": 52002,
+      "solution_sha256": "175cd346295a312315c5135c7fa00c90bc6973133ea9cb5fef6058c139887da5",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1894
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 9,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 170,
+            "resident": 183
+          },
+          {
+            "date": 14,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 170,
+            "resident": 183
+          },
+          {
+            "date": 15,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 141,
+            "resident": 23
+          },
+          {
+            "date": 20,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 141,
+            "resident": 23
+          },
+          {
+            "date": 31,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 90,
+            "resident": 146
+          },
+          {
+            "date": 35,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 90,
+            "resident": 146
+          },
+          {
+            "date": 68,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 124,
+            "resident": 133
+          },
+          {
+            "date": 68,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 76,
+            "resident": 142
+          },
+          {
+            "date": 72,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 76,
+            "resident": 142
+          },
+          {
+            "date": 74,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 124,
+            "resident": 133
+          }
+        ],
+        "directed_checks": 1894
+      }
+    },
+    {
+      "run_id": "main--train--prob_10--i1111--s52003--A--4T",
+      "instance_id": "train/prob_10",
+      "search_seed": 52003,
+      "solution_sha256": "3e22d6d3205fe9e1419c8d189916c37c8418d522b839d7cf37abc16443f1f457",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1910
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 9,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 170,
+            "resident": 183
+          },
+          {
+            "date": 14,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 170,
+            "resident": 183
+          },
+          {
+            "date": 31,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 90,
+            "resident": 146
+          },
+          {
+            "date": 35,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 90,
+            "resident": 146
+          },
+          {
+            "date": 68,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 124,
+            "resident": 133
+          },
+          {
+            "date": 74,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 124,
+            "resident": 133
+          }
+        ],
+        "directed_checks": 1910
+      }
+    },
+    {
+      "run_id": "main--train--prob_14--i1109--s52001--A--4T",
+      "instance_id": "train/prob_14",
+      "search_seed": 52001,
+      "solution_sha256": "2e1cca17ce7091040fd891952fe3cb7e1a1dac10bdf035ff0a4ba35043452dd9",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4152
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 187,
+            "resident": 199
+          },
+          {
+            "date": 10,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 187,
+            "resident": 199
+          },
+          {
+            "date": 12,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 70,
+            "resident": 28
+          },
+          {
+            "date": 17,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 70,
+            "resident": 28
+          },
+          {
+            "date": 24,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 32,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 51,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 114,
+            "resident": 12
+          },
+          {
+            "date": 56,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 114,
+            "resident": 12
+          },
+          {
+            "date": 63,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 77,
+            "resident": 104
+          },
+          {
+            "date": 66,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 85,
+            "resident": 25
+          },
+          {
+            "date": 68,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 77,
+            "resident": 104
+          },
+          {
+            "date": 73,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 85,
+            "resident": 25
+          }
+        ],
+        "directed_checks": 4152
+      }
+    },
+    {
+      "run_id": "main--train--prob_14--i1110--s52002--A--4T",
+      "instance_id": "train/prob_14",
+      "search_seed": 52002,
+      "solution_sha256": "edb7c7b3e41d29a73f22c4a14814bc2e267beb6b9b2548bfccd39e27fa6cf1f0",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4144
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 24,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 32,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 36,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 130,
+            "resident": 231
+          },
+          {
+            "date": 40,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 130,
+            "resident": 231
+          },
+          {
+            "date": 42,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 200,
+            "resident": 119
+          },
+          {
+            "date": 45,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 75,
+            "resident": 16
+          },
+          {
+            "date": 48,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 200,
+            "resident": 119
+          },
+          {
+            "date": 50,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 75,
+            "resident": 16
+          },
+          {
+            "date": 51,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 218,
+            "resident": 88
+          },
+          {
+            "date": 51,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 114,
+            "resident": 12
+          },
+          {
+            "date": 55,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 218,
+            "resident": 88
+          },
+          {
+            "date": 56,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 114,
+            "resident": 12
+          },
+          {
+            "date": 63,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 152,
+            "resident": 68
+          },
+          {
+            "date": 72,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 152,
+            "resident": 68
+          }
+        ],
+        "directed_checks": 4144
+      }
+    },
+    {
+      "run_id": "main--train--prob_14--i1111--s52003--A--4T",
+      "instance_id": "train/prob_14",
+      "search_seed": 52003,
+      "solution_sha256": "58ea463d1ee5ba4183989cd631e8fa41f4d8bf4fc40cf8f4565e35ebc49de126",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4152
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 187,
+            "resident": 199
+          },
+          {
+            "date": 10,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 187,
+            "resident": 199
+          },
+          {
+            "date": 24,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 74,
+            "resident": 207
+          },
+          {
+            "date": 24,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 29,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 74,
+            "resident": 207
+          },
+          {
+            "date": 32,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 249,
+            "resident": 207
+          },
+          {
+            "date": 34,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 223,
+            "resident": 43
+          },
+          {
+            "date": 36,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 130,
+            "resident": 43
+          },
+          {
+            "date": 38,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 223,
+            "resident": 43
+          },
+          {
+            "date": 40,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 130,
+            "resident": 43
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 174,
+            "resident": 237
+          },
+          {
+            "date": 59,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 174,
+            "resident": 237
+          },
+          {
+            "date": 63,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 77,
+            "resident": 104
+          },
+          {
+            "date": 66,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 85,
+            "resident": 25
+          },
+          {
+            "date": 68,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 77,
+            "resident": 104
+          },
+          {
+            "date": 73,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 85,
+            "resident": 25
+          }
+        ],
+        "directed_checks": 4152
+      }
+    },
+    {
+      "run_id": "main--train--prob_24--i1109--s52001--A--4T",
+      "instance_id": "train/prob_24",
+      "search_seed": 52001,
+      "solution_sha256": "0e09d6ad52d5cd0788bb0e2b99ead6e0d89cce9eac35bafa9824a0cba93b568d",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1576
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 5,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 55,
+            "resident": 81
+          },
+          {
+            "date": 18,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 55,
+            "resident": 81
+          },
+          {
+            "date": 41,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 75,
+            "resident": 36
+          },
+          {
+            "date": 48,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 79,
+            "resident": 64
+          },
+          {
+            "date": 55,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 51,
+            "resident": 43
+          },
+          {
+            "date": 57,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 75,
+            "resident": 36
+          },
+          {
+            "date": 58,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 79,
+            "resident": 64
+          },
+          {
+            "date": 71,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 51,
+            "resident": 43
+          }
+        ],
+        "directed_checks": 1576
+      }
+    },
+    {
+      "run_id": "main--train--prob_24--i1110--s52002--A--4T",
+      "instance_id": "train/prob_24",
+      "search_seed": 52002,
+      "solution_sha256": "0c547ad90b1299d77f29d2667e241f6442bef49cc76e46150b3c88018d3cfd7f",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1582
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 41,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 75,
+            "resident": 36
+          },
+          {
+            "date": 55,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 51,
+            "resident": 43
+          },
+          {
+            "date": 57,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 75,
+            "resident": 36
+          },
+          {
+            "date": 71,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 51,
+            "resident": 43
+          }
+        ],
+        "directed_checks": 1582
+      }
+    },
+    {
+      "run_id": "main--train--prob_24--i1111--s52003--A--4T",
+      "instance_id": "train/prob_24",
+      "search_seed": 52003,
+      "solution_sha256": "290f9604e4baf6fd11c5e760c3a9ac19c0cd458a0d21326fd26029b2ee9bb984",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 1570
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 41,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 75,
+            "resident": 36
+          },
+          {
+            "date": 57,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 75,
+            "resident": 36
+          }
+        ],
+        "directed_checks": 1570
+      }
+    },
+    {
+      "run_id": "main--train--prob_26--i1109--s52001--A--4T",
+      "instance_id": "train/prob_26",
+      "search_seed": 52001,
+      "solution_sha256": "b57cbe961107d032248a7205b248116c030eb9cbdbcbbe3f40f4513f064369ea",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2264
+      },
+      "merge": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2264
+      }
+    },
+    {
+      "run_id": "main--train--prob_26--i1110--s52002--A--4T",
+      "instance_id": "train/prob_26",
+      "search_seed": 52002,
+      "solution_sha256": "aa47b43cf4290a41f14508bbd810195b9eca87fd3ec7e8dd7667f51e84f21e47",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2310
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 37,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 119,
+            "resident": 27
+          },
+          {
+            "date": 56,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 119,
+            "resident": 27
+          }
+        ],
+        "directed_checks": 2310
+      }
+    },
+    {
+      "run_id": "main--train--prob_26--i1111--s52003--A--4T",
+      "instance_id": "train/prob_26",
+      "search_seed": 52003,
+      "solution_sha256": "d7755e79856b711d33a550c78b48fc9d4c3db570593b2ba755e2a95e411e516e",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2328
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 7,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 129,
+            "resident": 5
+          },
+          {
+            "date": 18,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 129,
+            "resident": 5
+          },
+          {
+            "date": 20,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 12,
+            "resident": 81
+          },
+          {
+            "date": 35,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 12,
+            "resident": 81
+          },
+          {
+            "date": 37,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 119,
+            "resident": 27
+          },
+          {
+            "date": 44,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 69,
+            "resident": 38
+          },
+          {
+            "date": 56,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 119,
+            "resident": 27
+          },
+          {
+            "date": 57,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 69,
+            "resident": 38
+          }
+        ],
+        "directed_checks": 2328
+      }
+    },
+    {
+      "run_id": "main--train--prob_32--i1109--s52001--A--4T",
+      "instance_id": "train/prob_32",
+      "search_seed": 52001,
+      "solution_sha256": "ad0368f63e7acb5fc84b49e067654dd96c66dbc881051c595f7e15859acef81d",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3794
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 5,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 5,
+            "resident": 28
+          },
+          {
+            "date": 11,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 15,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 5,
+            "resident": 28
+          },
+          {
+            "date": 47,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 88,
+            "resident": 103
+          },
+          {
+            "date": 56,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 88,
+            "resident": 103
+          },
+          {
+            "date": 63,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 31,
+            "resident": 26
+          },
+          {
+            "date": 65,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 6,
+            "resident": 160
+          },
+          {
+            "date": 71,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 78,
+            "resident": 141
+          },
+          {
+            "date": 72,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 31,
+            "resident": 26
+          },
+          {
+            "date": 79,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 6,
+            "resident": 160
+          },
+          {
+            "date": 82,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 78,
+            "resident": 141
+          }
+        ],
+        "directed_checks": 3794
+      }
+    },
+    {
+      "run_id": "main--train--prob_32--i1110--s52002--A--4T",
+      "instance_id": "train/prob_32",
+      "search_seed": 52002,
+      "solution_sha256": "14f05b10f4ddf4cd426876d2a6543d99db170517fbba856b08611d17d6ff2649",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3652
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 5,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 5,
+            "resident": 28
+          },
+          {
+            "date": 11,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 15,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 5,
+            "resident": 28
+          },
+          {
+            "date": 71,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 148,
+            "resident": 142
+          },
+          {
+            "date": 80,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 148,
+            "resident": 142
+          }
+        ],
+        "directed_checks": 3652
+      }
+    },
+    {
+      "run_id": "main--train--prob_32--i1111--s52003--A--4T",
+      "instance_id": "train/prob_32",
+      "search_seed": 52003,
+      "solution_sha256": "333145879febd2d97fd96e1e7a3f247a54365d367570bedfcbfb1306a3194a57",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 3716
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 0,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 11,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 138,
+            "resident": 156
+          },
+          {
+            "date": 30,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 116,
+            "resident": 90
+          },
+          {
+            "date": 44,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 116,
+            "resident": 90
+          },
+          {
+            "date": 44,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 163,
+            "resident": 49
+          },
+          {
+            "date": 55,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 163,
+            "resident": 49
+          }
+        ],
+        "directed_checks": 3716
+      }
+    },
+    {
+      "run_id": "main--train--prob_40--i1109--s52001--A--4T",
+      "instance_id": "train/prob_40",
+      "search_seed": 52001,
+      "solution_sha256": "6822f3114b19486e5aabd9875b3d754ae9c2700e88d48d0b38c26071897cd218",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4370
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 4,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 21,
+            "resident": 88
+          },
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 18,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 21,
+            "resident": 88
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 27,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 46,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 73,
+            "resident": 160
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 139,
+            "resident": 177
+          },
+          {
+            "date": 72,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 73,
+            "resident": 160
+          },
+          {
+            "date": 76,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 139,
+            "resident": 177
+          },
+          {
+            "date": 99,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 37,
+            "resident": 219
+          },
+          {
+            "date": 102,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 193,
+            "resident": 85
+          },
+          {
+            "date": 105,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 46,
+            "resident": 50
+          },
+          {
+            "date": 120,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 37,
+            "resident": 219
+          },
+          {
+            "date": 125,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 46,
+            "resident": 50
+          },
+          {
+            "date": 127,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 193,
+            "resident": 85
+          }
+        ],
+        "directed_checks": 4370
+      }
+    },
+    {
+      "run_id": "main--train--prob_40--i1110--s52002--A--4T",
+      "instance_id": "train/prob_40",
+      "search_seed": 52002,
+      "solution_sha256": "d540b1ffc9447e823dbce4252f07c26a339d80f548cdecfc9505ae6324ba8926",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4334
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 27,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 46,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 51,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 73,
+            "resident": 160
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 139,
+            "resident": 177
+          },
+          {
+            "date": 72,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 73,
+            "resident": 160
+          },
+          {
+            "date": 76,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 139,
+            "resident": 177
+          },
+          {
+            "date": 102,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 193,
+            "resident": 85
+          },
+          {
+            "date": 103,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 194,
+            "resident": 199
+          },
+          {
+            "date": 123,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 194,
+            "resident": 199
+          },
+          {
+            "date": 127,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 193,
+            "resident": 85
+          }
+        ],
+        "directed_checks": 4334
+      }
+    },
+    {
+      "run_id": "main--train--prob_40--i1111--s52003--A--4T",
+      "instance_id": "train/prob_40",
+      "search_seed": 52003,
+      "solution_sha256": "c2d1036323c9e5084e9e73bf5a1c92237d66c71c64456b8349999657e07a25ab",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 4274
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 6,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 150
+          },
+          {
+            "date": 22,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 123,
+            "resident": 135
+          },
+          {
+            "date": 27,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 35,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 238,
+            "resident": 236
+          },
+          {
+            "date": 42,
+            "bay": 3,
+            "operation": "ENTRY",
+            "moving": 176,
+            "resident": 236
+          },
+          {
+            "date": 46,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 38,
+            "resident": 187
+          },
+          {
+            "date": 50,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 238,
+            "resident": 236
+          },
+          {
+            "date": 57,
+            "bay": 3,
+            "operation": "EXIT",
+            "moving": 176,
+            "resident": 236
+          },
+          {
+            "date": 80,
+            "bay": 2,
+            "operation": "ENTRY",
+            "moving": 191,
+            "resident": 203
+          },
+          {
+            "date": 105,
+            "bay": 2,
+            "operation": "EXIT",
+            "moving": 191,
+            "resident": 203
+          }
+        ],
+        "directed_checks": 4274
+      }
+    },
+    {
+      "run_id": "main--train--prob_9--i1109--s52001--A--4T",
+      "instance_id": "train/prob_9",
+      "search_seed": 52001,
+      "solution_sha256": "d86ab0d8218fb9d06db7b140c6d869bfbbc99f2992e8df3f6bc1c509da57e59a",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2198
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 16,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 22,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 25,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 28,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 72,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 45,
+            "resident": 108
+          },
+          {
+            "date": 79,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 45,
+            "resident": 108
+          }
+        ],
+        "directed_checks": 2198
+      }
+    },
+    {
+      "run_id": "main--train--prob_9--i1110--s52002--A--4T",
+      "instance_id": "train/prob_9",
+      "search_seed": 52002,
+      "solution_sha256": "dde522a4becdd025fd021f977252d9fcd6cdfd416e46cd5b992718320ffddcaa",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2232
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 2,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 95,
+            "resident": 63
+          },
+          {
+            "date": 10,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 95,
+            "resident": 63
+          },
+          {
+            "date": 16,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 22,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 25,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 28,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 92,
+            "resident": 161
+          },
+          {
+            "date": 56,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 148,
+            "resident": 93
+          },
+          {
+            "date": 60,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 92,
+            "resident": 161
+          },
+          {
+            "date": 61,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 148,
+            "resident": 93
+          },
+          {
+            "date": 76,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 56,
+            "resident": 152
+          },
+          {
+            "date": 80,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 56,
+            "resident": 152
+          }
+        ],
+        "directed_checks": 2232
+      }
+    },
+    {
+      "run_id": "main--train--prob_9--i1111--s52003--A--4T",
+      "instance_id": "train/prob_9",
+      "search_seed": 52003,
+      "solution_sha256": "7b4c3a42ae4f7d8ec7fe8c46eb600a7924f70d67fc668ec6bcb926282943ae06",
+      "full": {
+        "saved_order_feasible": true,
+        "blocked_events": [],
+        "directed_checks": 2220
+      },
+      "merge": {
+        "saved_order_feasible": false,
+        "blocked_events": [
+          {
+            "date": 16,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 22,
+            "bay": 0,
+            "operation": "ENTRY",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 25,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 122,
+            "resident": 1
+          },
+          {
+            "date": 28,
+            "bay": 0,
+            "operation": "EXIT",
+            "moving": 167,
+            "resident": 117
+          },
+          {
+            "date": 54,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 92,
+            "resident": 161
+          },
+          {
+            "date": 60,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 92,
+            "resident": 161
+          },
+          {
+            "date": 76,
+            "bay": 1,
+            "operation": "ENTRY",
+            "moving": 56,
+            "resident": 108
+          },
+          {
+            "date": 80,
+            "bay": 1,
+            "operation": "EXIT",
+            "moving": 56,
+            "resident": 108
+          }
+        ],
+        "directed_checks": 2220
+      }
+    }
+  ]
+}

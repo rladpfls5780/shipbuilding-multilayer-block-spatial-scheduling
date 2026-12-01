@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "gate": "G5",
+  "stage": "outcome_blind_case_freeze_audit",
+  "status": "PASS",
+  "objective_evaluated": false,
+  "selected_case_count": 4,
+  "freeze_manifest_sha256": "7461f8ee43b2fd82c455be9f098188911d30718e965d53e8381210dbf8e5aa36",
+  "freeze_summary_sha256": "e3cce1f96b63ce09e80aee3e19a599b140dceb3b304e3c1fefc01c03b0b0cfd9",
+  "failures": [],
+  "generated_utc": "2026-11-10T17:09:07.779343+00:00",
+  "audit_payload_sha256": "05592a2b28bfbee299ca094815c983a2e06051e97a76a09df7636d0c10f8470d"
+}

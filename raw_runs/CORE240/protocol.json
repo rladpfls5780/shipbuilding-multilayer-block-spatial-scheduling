@@ -1,0 +1,72 @@
+{
+  "base_limits_s": {
+    "100": 120,
+    "150": 240,
+    "200": 360,
+    "250": 480,
+    "300": 600
+  },
+  "campaign_id": "ROLLBACK_REPAIR_20261122",
+  "cells": {
+    "A": [
+      "full",
+      "m2"
+    ],
+    "B": [
+      "merge",
+      "m2"
+    ],
+    "C": [
+      "full",
+      "reference"
+    ]
+  },
+  "combined_quality_nominal_seconds": 317520,
+  "core_conditions": [
+    [
+      "A",
+      "T"
+    ],
+    [
+      "B",
+      "T"
+    ],
+    [
+      "A",
+      "4T"
+    ],
+    [
+      "B",
+      "4T"
+    ],
+    [
+      "C",
+      "4T"
+    ]
+  ],
+  "descriptive_comparisons": [
+    "A versus B at T",
+    "A versus C at 4T"
+  ],
+  "extended_D_included": false,
+  "initial_seeds": [
+    1109,
+    1110,
+    1111
+  ],
+  "main_rows": 240,
+  "nominal_serial_seconds": 246960,
+  "paired_cases": 48,
+  "primary_comparison": "A versus B at 4T",
+  "provenance": "post-observation rollback-repair revision; fresh quality results",
+  "quality_based_adaptation_forbidden": true,
+  "schema": "core400-protocol-v1",
+  "search_seeds": [
+    52001,
+    52002,
+    52003
+  ],
+  "selected_workers": 1,
+  "separate_D_rows": 48,
+  "status": "FROZEN"
+}

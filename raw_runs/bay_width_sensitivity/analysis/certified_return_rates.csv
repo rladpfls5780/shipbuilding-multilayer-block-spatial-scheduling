@@ -1,0 +1,7 @@
+﻿area_pct,cell,planned,certified_on_time,pipeline_success_rate,valid_shared_initials,conditional_return_reliability,initial_improved_count,initial_improved_rate,median_completed_iterations,missing_by_status
+100,A,48,48,1.0,48,1.0,47,0.9791666666666666,143.0,{}
+100,B,48,48,1.0,48,1.0,47,0.9791666666666666,176.5,{}
+90,A,48,48,1.0,48,1.0,45,0.9375,153.5,{}
+90,B,48,48,1.0,48,1.0,48,1.0,182.5,{}
+80,A,48,48,1.0,48,1.0,46,0.9583333333333334,156.0,{}
+80,B,48,48,1.0,48,1.0,46,0.9583333333333334,180.5,{}

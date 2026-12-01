@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "solver": "deterministic complete-state exhaustive enumerator",
+  "solver_version": "storm_g5_exact_v1",
+  "representation": "merge",
+  "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+  "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+  "status": "OPTIMAL",
+  "complete_enumeration": true,
+  "time_limit_s": 7200.0,
+  "solve_time_s": 56.1211817,
+  "cartesian_combination_count": 259584,
+  "enumerated_combination_count": 259584,
+  "feasible_combination_count": 203575,
+  "infeasible_combination_count": 56009,
+  "lower_bound": 9540.0,
+  "upper_bound": 9540.0,
+  "best": {
+    "candidate_ids": [
+      "b0055-c000001",
+      "b0067-c000001"
+    ],
+    "assignments": [
+      {
+        "block_id": 55,
+        "bay_id": 1,
+        "x": 52,
+        "y": 8,
+        "orientation_index": 0,
+        "entry": 25,
+        "exit": 39
+      },
+      {
+        "block_id": 67,
+        "bay_id": 1,
+        "x": 41,
+        "y": 19,
+        "orientation_index": 0,
+        "entry": 33,
+        "exit": 43
+      }
+    ],
+    "objective": {
+      "total": 9540.0,
+      "tardiness": 0.0,
+      "imbalance": 24.0,
+      "preference_loss": 62.0
+    },
+    "state_sha256": "8269da6517d9b4c6478c72b13ec5b458e91789c48d52fc3a2a2b20c6149cba50"
+  },
+  "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+  "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+  "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+  "case_id": "G5C04",
+  "instance_id": "final_practice/prob_31",
+  "case_manifest_file_sha256": "f2235beca953d3746508461a303c3fd2dda78e332a9e2fd997db5e9b193fa4b4",
+  "candidate_set_file_sha256": "244349d21de00180634564ad356f33a758fb251fae0b3e0ef09c5fb99b715197",
+  "model_payload_sha256": "24ed91284b01d146e07e957cf96ff4c41f8a3ff816a8dd561ada6d03fca5ff55",
+  "result_payload_sha256": "064cf77cd548aa4250410b07f56e664fb551ba23ef5a331ff3cc4e6274ddc96b"
+}

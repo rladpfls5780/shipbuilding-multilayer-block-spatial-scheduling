@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "protocol_label": "STORM-G4B-ALNS-v1",
+  "input_contract": "A complete feasible assignment of every block; G4B provides no initializer.",
+  "destroy_operators": ["D1_random", "D2_time_bay_related"],
+  "destroy_size": {
+    "distribution": "DiscreteUniform",
+    "lower": 2,
+    "upper": "min(10,max(2,ceil(0.05*n)))",
+    "special_case": "q=1 when n<=2"
+  },
+  "repair_operators": ["R1_greedy", "R2_regret2"],
+  "repair_ranking": "Exact official objective recomputed on the placed subset; canonical assignment tuple breaks ties.",
+  "adaptive_weights": {
+    "initial_pair_weight": 1.0,
+    "segment_length": 50,
+    "reaction_factor": 0.2,
+    "weight_floor": 0.05,
+    "rewards": {
+      "global_best": 6.0,
+      "current_improvement": 3.0,
+      "accepted_non_improvement": 1.0,
+      "reject": 0.0
+    }
+  },
+  "simulated_annealing": {
+    "normalized_delta": "(candidate-current)/max(1,abs(current))",
+    "ties": "accepted",
+    "initial_temperature": 0.02,
+    "cooling": 0.9995,
+    "minimum_temperature": 0.0001,
+    "objective_tolerance": 1e-9,
+    "temperature_index": "number of completed iterations"
+  },
+  "candidate_pool": {
+    "geometry": "raw polygon bounding boxes; raster masks are forbidden",
+    "stream_order": ["original", "local", "contact", "global"],
+    "unique_candidate_cap": 64,
+    "raw_draw_cap": 640,
+    "local_cap": 24,
+    "contact_cap": 24,
+    "horizon": "max_due_date + max_processing_time",
+    "raw_draw_accounting": "640 caps all attempted local, contact, and global raw candidates; original is always first and is not a draw",
+    "local_contact_randomness": "local and contact streams are deterministic; candidate_local and candidate_contact RNG purpose labels are reserved and unused",
+    "stream_caps": "local and contact each add at most 24 unique candidates; every attempted valid, invalid, or duplicate anchor consumes the shared 640 raw-draw budget",
+    "materialization": "fully materialize, deduplicate, and hash before feasibility evaluation",
+    "deadline_rule": "an incomplete pool rolls back the whole ALNS iteration"
+  },
+  "rng": {
+    "engine": "NumPy PCG64",
+    "seed_material": "first 128 bits of SHA-256(protocol|instance_sha|runseed|purpose|iteration|operatorpair|repairstage|block)",
+    "purpose_separation": true
+  },
+  "deadline_and_counters": {
+    "clock": "absolute perf_counter_ns integer deadline",
+    "no_start_at_or_after_deadline": true,
+    "crossing_result": "discard and do not count",
+    "check_counter": "count only feasibility checks finishing no later than the deadline, even when the iteration later rolls back",
+    "iteration_counter": "count a fully repaired and scored move, or a fully exhausted infeasible repair, only when the whole iteration finishes no later than the deadline",
+    "timeout_atomicity": "incumbent, current state, weights, temperature index, and completed-iteration index remain unchanged"
+  }
+}

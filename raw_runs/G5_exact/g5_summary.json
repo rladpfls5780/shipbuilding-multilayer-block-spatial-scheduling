@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "gate": "G5",
+  "status": "PASS",
+  "complete": true,
+  "restricted_subproblem_only": true,
+  "case_count": 4,
+  "freeze_manifest_sha256": "7461f8ee43b2fd82c455be9f098188911d30718e965d53e8381210dbf8e5aa36",
+  "preobjective_audit_sha256": "13223b39b999993e7647bb9b71995cea50b8de0d3c4fb156750e134a8bb7ed0a",
+  "run_summary_sha256": "bc44eb015c1a321b736105f42d67a94ff349a2bb248cf08fc4f0bf5be8dfeb36",
+  "result_audit_sha256": "9449e05ff4d6bb7feae9e708875fb7a172c6c19b0a4ec57880901a1576688393",
+  "table4_sha256": "687b0b279675033905f44db5e2466ee1e7190a4720dbed1267d62c8253b6bccc",
+  "generated_utc": "2026-11-10T17:38:01.960611+00:00",
+  "summary_payload_sha256": "e161702b089445bd9e2c7a135e0673a380cc9cb678a084da689354f6ef726c18"
+}

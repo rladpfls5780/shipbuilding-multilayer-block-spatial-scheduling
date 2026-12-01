@@ -1,0 +1,33 @@
+{
+  "analysis_script_sha256": "bdc77f614ce2605740f7d566854e21cb1fbf287b8d2e7388fbf697506f6696fa",
+  "campaign_id": "ROLLBACK_REPAIR_20261122",
+  "freeze_manifest_sha256": "dea518902063e02ce46abaace94d67d83a539ddbf61d71e4e65c897a2557e1ea",
+  "independent_verification_summary_sha256": "ccd75637661b3d03011c4e4d2574184852f8c0b277ba3ea881531d2db6ffe9ae",
+  "instances": 16,
+  "outputs": {
+    "runs/TIME_QUALITY_20261116/analysis/instance_effects.csv": "4aac91d344dcd87811e491d18c0b55439b0ea953ba15b58ad7a4df1289062ead",
+    "runs/TIME_QUALITY_20261116/analysis/paired_seed_effects.csv": "7c03aa99f9cbc0cd64d9906d91f8efcc45199d61df7eb64ec2f67dcfdd260c62",
+    "runs/TIME_QUALITY_20261116/analysis/quality_summary.json": "46831788168727ca8244da1af214bd7df9ceda6059558bf5329895040c0e11ca",
+    "runs/TIME_QUALITY_20261116/analysis/time_quality_aggregate.csv": "8a0d21bc737471aba030f3a55fdde14eca8fbdc82554e9128740ff25fe636014",
+    "runs/TIME_QUALITY_20261116/analysis/time_quality_seed.csv": "6b7e55e3789789b94980850d6d28986dd6575ff0289c14a81853b4a608229da3",
+    "runs/TIME_QUALITY_20261116/figures/full_merge_effect_4T.pdf": "9268e8443ce282b69846e5cb36124bacd6dc0eff0d9885af7b14144a92a354f0",
+    "runs/TIME_QUALITY_20261116/figures/full_merge_effect_4T.png": "9616848b85d3a58e3551f5dff0ebc4b35b65cb0ff194b93f483925ec4f2fbd85",
+    "runs/TIME_QUALITY_20261116/figures/time_quality_curve.pdf": "67089dafe8de15858bc4f1000bfaab9430483923ff32f81edefc693c3dace8ed",
+    "runs/TIME_QUALITY_20261116/figures/time_quality_curve.png": "dc887bbfe5eb917cf35d993d1236358331128ce5ee4ff7a24f17a940bcfe46ee",
+    "runs/TIME_QUALITY_20261116/tables/checker_cost.md": "0572068b5f2733d236c8bf2667f2936b9224611dd689c3ad70fbaad7aa0e2c17",
+    "runs/TIME_QUALITY_20261116/tables/instance_characteristics.csv": "351d33c096a7bfef60d6efb27024b94026da646c019f7f25634eb007e08e7a74",
+    "runs/TIME_QUALITY_20261116/tables/instance_characteristics.md": "553ee3cf866bde2990de626d68cef90eace703c6f433c025bbe51e2b7c3c724d",
+    "runs/TIME_QUALITY_20261116/tables/quality_components.md": "60947f1e8a28e257b98c9a31f6d625ab344ab555c21caef3b7512a721e1fe656",
+    "runs/TIME_QUALITY_20261116/tables/quality_summary.md": "16ca2f064ecb8f6eed03c4002be5d286256391b172f9aa394a44178974aac498",
+    "runs/TIME_QUALITY_20261116/tables/search_volume.csv": "1057e6886628a96bbbc41397c7f92199b7e1eff31384858f55cd68b9597d8469",
+    "runs/TIME_QUALITY_20261116/tables/speed_by_instance.csv": "c4fd3beec5391d435e5d6c6b5c96d3ccf42e6eabd9464d6e88a2a7920c06b49d"
+  },
+  "paired_seeds_per_instance": 3,
+  "payload_sha256": "1194c58e3ad9ddefb2b24808152de7f5ac78f180490cb4aea8d0b7696d1346ec",
+  "primary_comparison": "A versus B at 4T",
+  "provenance": "post-observation rollback-repair revision; fresh quality results",
+  "schema": "core400-analysis-manifest-v1",
+  "speed_summary_sha256": "d1840612fa6f9ac055bee487b56477a86c58453dc901eab9be82f838caace6db",
+  "status": "PASS",
+  "verified_runs": 240
+}

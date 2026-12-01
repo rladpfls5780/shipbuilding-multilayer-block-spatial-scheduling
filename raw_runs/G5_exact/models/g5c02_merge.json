@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "case_id": "G5C02",
+  "representation": "merge",
+  "retained_block_ids": [
+    32,
+    124
+  ],
+  "candidate_set_file_sha256": "71449a91c06bc730e784ce60a6fd9611dc65c2524e78f3a663f6294c7a427570",
+  "candidate_set_payload_sha256": "f945a116a3415962874b0fa4857ad718f4e77c4869c5d6149fce75a45a364cec",
+  "cartesian_combination_count": 403332,
+  "block_constraint": "every retained block selects exactly one frozen candidate",
+  "complete_state_predicate": "ReferenceEvaluator.validate_base is applied once to the complete LogicalState containing all retained assignments; sequential-prefix insertion is forbidden",
+  "nonspatial_constraints": "release, minimum processing duration, input orientation and witness bay are already enforced by the frozen common candidate set",
+  "objective": "exact official objective on the retained blocks, using the original instance bays, weights, due dates, workloads and bay preferences",
+  "solver": "deterministic complete-state exhaustive enumerator",
+  "solver_version": "storm_g5_exact_v1",
+  "solver_code_sha256": "7c8b5b5f23a28b91fc09acdd06e1aa5a4267138c9b96687c84f2f23588d53d4f",
+  "candidate_order": "retained block ID, then candidate assignment tuple",
+  "time_limit_s": 7200,
+  "coverage_rule": "OPTIMAL or INFEASIBLE requires evaluating every Cartesian combination under the complete-state predicate",
+  "bound_rule": "complete feasible: LB=UB=optimum; complete without feasible state: INFEASIBLE; timeout: LB=NA and incumbent objective is UB when present",
+  "timeout_rule": "never replace or reselect a case after timeout",
+  "restricted_scope": "certification is only for the frozen retained-block finite subproblem",
+  "model_payload_sha256": "31f731bad2c09b3b01b91220f5afd2d351cf85f79b61262e764737675ddafb65"
+}

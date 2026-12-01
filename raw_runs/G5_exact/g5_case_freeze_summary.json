@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "gate": "G5",
+  "stage": "outcome_blind_case_freeze",
+  "status": "FROZEN_AWAITING_PREOBJECTIVE_AUDIT",
+  "complete": true,
+  "objective_evaluated": false,
+  "selected_case_count": 4,
+  "freeze_manifest_sha256": "7461f8ee43b2fd82c455be9f098188911d30718e965d53e8381210dbf8e5aa36",
+  "freeze_manifest_payload_sha256": "a463966e538d8ed88c64e6efa46b5a327bf7cfdbcfb8fe661394ae2efb92e17d",
+  "candidate_generator_sha256": "4af44684941c91f52e468428feb098a9c7c5b93896c57b2085b11854a38f6f8a",
+  "solver_code_sha256": "7c8b5b5f23a28b91fc09acdd06e1aa5a4267138c9b96687c84f2f23588d53d4f",
+  "generated_utc": "2026-11-10T17:09:02.023649+00:00",
+  "summary_payload_sha256": "64ca6201936d4b7c8bdc1c89cf74ef30e7699b0e6f3fbe7acfc32cd8328b6944"
+}

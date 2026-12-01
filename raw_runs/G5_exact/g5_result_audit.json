@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "gate": "G5",
+  "stage": "independent_result_audit",
+  "status": "PASS",
+  "restricted_subproblem_only": true,
+  "independent_method": "separate no-timeout Cartesian product loop with complete-state Reference validation and exact official retained-block objective recomputation",
+  "case_count": 4,
+  "cases": [
+    {
+      "case_id": "G5C01",
+      "full": {
+        "cartesian_combination_count": 47520,
+        "enumerated_combination_count": 47520,
+        "feasible_combination_count": 18060,
+        "infeasible_combination_count": 29460,
+        "status": "OPTIMAL",
+        "lower_bound": 52914.0,
+        "upper_bound": 52914.0,
+        "best": {
+          "candidate_ids": [
+            "b0084-c000001",
+            "b0109-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 84,
+              "bay_id": 2,
+              "x": 100,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 16,
+              "exit": 31
+            },
+            {
+              "block_id": 109,
+              "bay_id": 2,
+              "x": 108,
+              "y": 9,
+              "orientation_index": 0,
+              "entry": 40,
+              "exit": 52
+            }
+          ],
+          "objective": {
+            "total": 52914.0,
+            "tardiness": 0.0,
+            "imbalance": 57.0,
+            "preference_loss": 88.0
+          },
+          "state_sha256": "a2711f0004cccd43e4d4a6e20c653580b6885eab7a2c52ad5c94af239b3f8e64"
+        }
+      },
+      "merge": {
+        "cartesian_combination_count": 47520,
+        "enumerated_combination_count": 47520,
+        "feasible_combination_count": 17100,
+        "infeasible_combination_count": 30420,
+        "status": "OPTIMAL",
+        "lower_bound": 52914.0,
+        "upper_bound": 52914.0,
+        "best": {
+          "candidate_ids": [
+            "b0084-c000001",
+            "b0109-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 84,
+              "bay_id": 2,
+              "x": 100,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 16,
+              "exit": 31
+            },
+            {
+              "block_id": 109,
+              "bay_id": 2,
+              "x": 108,
+              "y": 9,
+              "orientation_index": 0,
+              "entry": 40,
+              "exit": 52
+            }
+          ],
+          "objective": {
+            "total": 52914.0,
+            "tardiness": 0.0,
+            "imbalance": 57.0,
+            "preference_loss": 88.0
+          },
+          "state_sha256": "a2711f0004cccd43e4d4a6e20c653580b6885eab7a2c52ad5c94af239b3f8e64"
+        }
+      }
+    },
+    {
+      "case_id": "G5C02",
+      "full": {
+        "cartesian_combination_count": 403332,
+        "enumerated_combination_count": 403332,
+        "feasible_combination_count": 174533,
+        "infeasible_combination_count": 228799,
+        "status": "OPTIMAL",
+        "lower_bound": 1605.0,
+        "upper_bound": 1605.0,
+        "best": {
+          "candidate_ids": [
+            "b0032-c000001",
+            "b0124-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 32,
+              "bay_id": 1,
+              "x": 4,
+              "y": 6,
+              "orientation_index": 0,
+              "entry": 1,
+              "exit": 12
+            },
+            {
+              "block_id": 124,
+              "bay_id": 1,
+              "x": 7,
+              "y": 10,
+              "orientation_index": 0,
+              "entry": 19,
+              "exit": 37
+            }
+          ],
+          "objective": {
+            "total": 1605.0,
+            "tardiness": 0.0,
+            "imbalance": 321.0,
+            "preference_loss": 0.0
+          },
+          "state_sha256": "04e9276abc716cc827ced239c2b9d58a80db5c32478e480a510b68e0ca564689"
+        }
+      },
+      "merge": {
+        "cartesian_combination_count": 403332,
+        "enumerated_combination_count": 403332,
+        "feasible_combination_count": 150222,
+        "infeasible_combination_count": 253110,
+        "status": "OPTIMAL",
+        "lower_bound": 1605.0,
+        "upper_bound": 1605.0,
+        "best": {
+          "candidate_ids": [
+            "b0032-c000001",
+            "b0124-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 32,
+              "bay_id": 1,
+              "x": 4,
+              "y": 6,
+              "orientation_index": 0,
+              "entry": 1,
+              "exit": 12
+            },
+            {
+              "block_id": 124,
+              "bay_id": 1,
+              "x": 7,
+              "y": 10,
+              "orientation_index": 0,
+              "entry": 19,
+              "exit": 37
+            }
+          ],
+          "objective": {
+            "total": 1605.0,
+            "tardiness": 0.0,
+            "imbalance": 321.0,
+            "preference_loss": 0.0
+          },
+          "state_sha256": "04e9276abc716cc827ced239c2b9d58a80db5c32478e480a510b68e0ca564689"
+        }
+      }
+    },
+    {
+      "case_id": "G5C03",
+      "full": {
+        "cartesian_combination_count": 376200,
+        "enumerated_combination_count": 376200,
+        "feasible_combination_count": 333476,
+        "infeasible_combination_count": 42724,
+        "status": "OPTIMAL",
+        "lower_bound": 63049.0,
+        "upper_bound": 63049.0,
+        "best": {
+          "candidate_ids": [
+            "b0174-c000001",
+            "b0234-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 174,
+              "bay_id": 2,
+              "x": 48,
+              "y": 7,
+              "orientation_index": 0,
+              "entry": 15,
+              "exit": 25
+            },
+            {
+              "block_id": 234,
+              "bay_id": 2,
+              "x": 32,
+              "y": 14,
+              "orientation_index": 1,
+              "entry": 9,
+              "exit": 21
+            }
+          ],
+          "objective": {
+            "total": 63049.0,
+            "tardiness": 0.0,
+            "imbalance": 183.0,
+            "preference_loss": 125.0
+          },
+          "state_sha256": "1451a6263656a61e2f49af8fae79cdb168b796f4cbbe7ccb36e72c7890187cf6"
+        }
+      },
+      "merge": {
+        "cartesian_combination_count": 376200,
+        "enumerated_combination_count": 376200,
+        "feasible_combination_count": 324792,
+        "infeasible_combination_count": 51408,
+        "status": "OPTIMAL",
+        "lower_bound": 63049.0,
+        "upper_bound": 63049.0,
+        "best": {
+          "candidate_ids": [
+            "b0174-c000001",
+            "b0234-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 174,
+              "bay_id": 2,
+              "x": 48,
+              "y": 7,
+              "orientation_index": 0,
+              "entry": 15,
+              "exit": 25
+            },
+            {
+              "block_id": 234,
+              "bay_id": 2,
+              "x": 32,
+              "y": 14,
+              "orientation_index": 1,
+              "entry": 9,
+              "exit": 21
+            }
+          ],
+          "objective": {
+            "total": 63049.0,
+            "tardiness": 0.0,
+            "imbalance": 183.0,
+            "preference_loss": 125.0
+          },
+          "state_sha256": "1451a6263656a61e2f49af8fae79cdb168b796f4cbbe7ccb36e72c7890187cf6"
+        }
+      }
+    },
+    {
+      "case_id": "G5C04",
+      "full": {
+        "cartesian_combination_count": 259584,
+        "enumerated_combination_count": 259584,
+        "feasible_combination_count": 207130,
+        "infeasible_combination_count": 52454,
+        "status": "OPTIMAL",
+        "lower_bound": 9540.0,
+        "upper_bound": 9540.0,
+        "best": {
+          "candidate_ids": [
+            "b0055-c000001",
+            "b0067-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 55,
+              "bay_id": 1,
+              "x": 52,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 25,
+              "exit": 39
+            },
+            {
+              "block_id": 67,
+              "bay_id": 1,
+              "x": 41,
+              "y": 19,
+              "orientation_index": 0,
+              "entry": 33,
+              "exit": 43
+            }
+          ],
+          "objective": {
+            "total": 9540.0,
+            "tardiness": 0.0,
+            "imbalance": 24.0,
+            "preference_loss": 62.0
+          },
+          "state_sha256": "8269da6517d9b4c6478c72b13ec5b458e91789c48d52fc3a2a2b20c6149cba50"
+        }
+      },
+      "merge": {
+        "cartesian_combination_count": 259584,
+        "enumerated_combination_count": 259584,
+        "feasible_combination_count": 203575,
+        "infeasible_combination_count": 56009,
+        "status": "OPTIMAL",
+        "lower_bound": 9540.0,
+        "upper_bound": 9540.0,
+        "best": {
+          "candidate_ids": [
+            "b0055-c000001",
+            "b0067-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 55,
+              "bay_id": 1,
+              "x": 52,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 25,
+              "exit": 39
+            },
+            {
+              "block_id": 67,
+              "bay_id": 1,
+              "x": 41,
+              "y": 19,
+              "orientation_index": 0,
+              "entry": 33,
+              "exit": 43
+            }
+          ],
+          "objective": {
+            "total": 9540.0,
+            "tardiness": 0.0,
+            "imbalance": 24.0,
+            "preference_loss": 62.0
+          },
+          "state_sha256": "8269da6517d9b4c6478c72b13ec5b458e91789c48d52fc3a2a2b20c6149cba50"
+        }
+      }
+    }
+  ],
+  "freeze_manifest_sha256": "7461f8ee43b2fd82c455be9f098188911d30718e965d53e8381210dbf8e5aa36",
+  "preobjective_audit_sha256": "13223b39b999993e7647bb9b71995cea50b8de0d3c4fb156750e134a8bb7ed0a",
+  "run_summary_sha256": "bc44eb015c1a321b736105f42d67a94ff349a2bb248cf08fc4f0bf5be8dfeb36",
+  "table4_sha256": "687b0b279675033905f44db5e2466ee1e7190a4720dbed1267d62c8253b6bccc",
+  "verification_input_file_count": 67,
+  "verification_input_snapshot_sha256": "80f09688a4f53d5243a01ffcf8f156894822d78bc076bcfb41c20067cd2fa3f3",
+  "failures": [],
+  "generated_utc": "2026-11-10T17:38:01.957612+00:00",
+  "audit_payload_sha256": "9ffef396ec9acd69065ca553714846544c1f11547cb2522cfc96659b691af700"
+}

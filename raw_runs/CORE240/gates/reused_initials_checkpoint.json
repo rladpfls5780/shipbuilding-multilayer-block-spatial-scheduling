@@ -1,0 +1,1690 @@
+{
+  "initial_records": [
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "e0700384799f35abc33e9be6227a14d53097dcd80993431b6d4ebb13ed63677d",
+      "initial_solution_id": "final_practice--prob_15-s1109-initial",
+      "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+      "instance_id": "final_practice/prob_15",
+      "objective": {
+        "imbalance": 2783.0,
+        "preference_loss": 10197.0,
+        "tardiness": 5239.0,
+        "total": 41052179.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "9a9119fb3a6b03ac19aed5fbfa8b5e63bf6e9d5e8736af24790e9d4aa86ba4c2"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "28fc0e0a05672cc12b43bb338bd8e88833859bcc33dd3201f00b84efb1e9da75",
+      "initial_solution_id": "final_practice--prob_15-s1110-initial",
+      "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+      "instance_id": "final_practice/prob_15",
+      "objective": {
+        "imbalance": 782.0,
+        "preference_loss": 10755.0,
+        "tardiness": 5173.0,
+        "total": 40942955.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "9f94d3928cd703307d0d16f6682ad6e79c1285567745e62a81a6022f23de7e20"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "492439e26db47da28ac023254dbc9ed78f80ad24393e60b8959f9e00020f29a3",
+      "initial_solution_id": "final_practice--prob_15-s1111-initial",
+      "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+      "instance_id": "final_practice/prob_15",
+      "objective": {
+        "imbalance": 782.0,
+        "preference_loss": 10755.0,
+        "tardiness": 5174.0,
+        "total": 40949622.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "204791205893d3c7a83815b824e54fcdc36b7162c47469d0bacb4813d1c1a0cb"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "24202ee7fda7d7a34da9f03e68dc0daf901fba785f609fcadd72e60946587aae",
+      "initial_solution_id": "final_practice--prob_15-s1112-initial",
+      "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+      "instance_id": "final_practice/prob_15",
+      "objective": {
+        "imbalance": 845.0,
+        "preference_loss": 10868.0,
+        "tardiness": 5162.0,
+        "total": 40937544.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "01f7b475e478e568277a2fd16c642e2bbd70ec8601b79162dee04aee17fd80ad"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "d5afe9056286cffaae21ce42285fac875487251c4208559ffdaae6bc690aca8a",
+      "initial_solution_id": "final_practice--prob_15-s1113-initial",
+      "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+      "instance_id": "final_practice/prob_15",
+      "objective": {
+        "imbalance": 678.0,
+        "preference_loss": 9880.0,
+        "tardiness": 5237.0,
+        "total": 40844435.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "830463d71091bba6672babf1093de88c3df0f102fa763e634610cbdc436fbcef"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "738ac08462a80b82c632fbbe79626ca81463851e3f834a48b0b0a0455d821ac0",
+      "initial_solution_id": "final_practice--prob_18-s1109-initial",
+      "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+      "instance_id": "final_practice/prob_18",
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7220.0,
+        "total": 28852855.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "66acff48991379c541721dde9fbc92e1f79059b8763b3e68a5810a5627fe67b6",
+      "initial_solution_id": "final_practice--prob_18-s1110-initial",
+      "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+      "instance_id": "final_practice/prob_18",
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7220.0,
+        "total": 28852855.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "96cd9187fe58f3d30cfbd60e2ca2f94793f5dee037b5d22d053e068cbb5be62b",
+      "initial_solution_id": "final_practice--prob_18-s1111-initial",
+      "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+      "instance_id": "final_practice/prob_18",
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7220.0,
+        "total": 28852855.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "51ae9b9a439293f9a5947f5a002919f6df017b4fad900347b08d1d1d62ec13e1",
+      "initial_solution_id": "final_practice--prob_18-s1112-initial",
+      "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+      "instance_id": "final_practice/prob_18",
+      "objective": {
+        "imbalance": 1799.0,
+        "preference_loss": 7521.0,
+        "tardiness": 7203.0,
+        "total": 28939765.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "ebdff16fac8f157646001fd3f24152bd35d459cabec64c07aa73f57533d00dd7"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "8719a59f3b981997c7d55aa7d950a6fda97e6110ec25b0af9c739875eb2f87b7",
+      "initial_solution_id": "final_practice--prob_18-s1113-initial",
+      "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+      "instance_id": "final_practice/prob_18",
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7220.0,
+        "total": 28852855.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "f0070893ee3ee2705c2023629eb45b2e01f8f80bbb724b2144cc8d7361b3d180",
+      "initial_solution_id": "final_practice--prob_23-s1109-initial",
+      "input_sha256": "500bd452cba990541120bd9e278e188dde71cdb6fab1962ed99c39bc3e955ea8",
+      "instance_id": "final_practice/prob_23",
+      "objective": {
+        "imbalance": 3993.0,
+        "preference_loss": 11101.0,
+        "tardiness": 5540.0,
+        "total": 42497659.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "d53efbf81895ddfdf5968ed83af89786a3b4e9c1697281b34a7a708be2e6e70e"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "134c342cc404d02be3df133c4e0c6c5d599ede2874d1dfc48d17f6083347d70c",
+      "initial_solution_id": "final_practice--prob_23-s1110-initial",
+      "input_sha256": "500bd452cba990541120bd9e278e188dde71cdb6fab1962ed99c39bc3e955ea8",
+      "instance_id": "final_practice/prob_23",
+      "objective": {
+        "imbalance": 3799.0,
+        "preference_loss": 10582.0,
+        "tardiness": 5714.0,
+        "total": 43397635.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "e43ab986d39beb504888f5051bbd98cff3781152eb2566ea716320435c3e9a2a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "ae3a8c07c0cb9f0daadd128dd3d0ccc27bf4e7ab9b7564fb6c00ef875b6711e3",
+      "initial_solution_id": "final_practice--prob_23-s1111-initial",
+      "input_sha256": "500bd452cba990541120bd9e278e188dde71cdb6fab1962ed99c39bc3e955ea8",
+      "instance_id": "final_practice/prob_23",
+      "objective": {
+        "imbalance": 3422.0,
+        "preference_loss": 10626.0,
+        "tardiness": 5669.0,
+        "total": 43118489.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "503323024422cd1be3c9b049409391d677b2f890ba160579acd3c4ac8bc17765"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "92ab334981fb49904e0f454c940f7120d802f2cf974587e8ed196fe121a369a7",
+      "initial_solution_id": "final_practice--prob_23-s1112-initial",
+      "input_sha256": "500bd452cba990541120bd9e278e188dde71cdb6fab1962ed99c39bc3e955ea8",
+      "instance_id": "final_practice/prob_23",
+      "objective": {
+        "imbalance": 2281.0,
+        "preference_loss": 10470.0,
+        "tardiness": 5707.0,
+        "total": 43290412.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "b842d5fa08380f349c5948e0297d1cb4b94bda40d100f8b88a8660fa9f50c3d7"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "38a251f1a778bcc101be0d36a00142327b4eb205ac0759c005bef8823e574abd",
+      "initial_solution_id": "final_practice--prob_23-s1113-initial",
+      "input_sha256": "500bd452cba990541120bd9e278e188dde71cdb6fab1962ed99c39bc3e955ea8",
+      "instance_id": "final_practice/prob_23",
+      "objective": {
+        "imbalance": 5174.0,
+        "preference_loss": 11190.0,
+        "tardiness": 5843.0,
+        "total": 44565803.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "6be5f0f1e3e5def135d2fb4fd278f4ff94ca09705ba59d39919211d558297c6f"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "05c3552d90a9527c1ff763edaff3f734692561b41aba01c7074f357206df8cb2",
+      "initial_solution_id": "final_practice--prob_31-s1109-initial",
+      "input_sha256": "f105b656dfcc4baa74af3932eef7a4e29015084f0718f5cce1c055c072bfb92e",
+      "instance_id": "final_practice/prob_31",
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2716.0,
+        "total": 19197322.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "0efad1f0060383bb0c4e00ff1e39d5e665dcc91203c5eba92619449f63426b16"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "55fdcde5700f81bac12d7e55ed5d1c8e4c683c2d53b149cf9dd6cbceb213cec8",
+      "initial_solution_id": "final_practice--prob_31-s1110-initial",
+      "input_sha256": "f105b656dfcc4baa74af3932eef7a4e29015084f0718f5cce1c055c072bfb92e",
+      "instance_id": "final_practice/prob_31",
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2716.0,
+        "total": 19197322.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "103b90b043123e4de570162974bac5071b4681380293db9f31e0d1d665248494"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "320c57a99ac21d2670659b82aa0c089a31b1fd2627251f4b16f53fac4c6e4349",
+      "initial_solution_id": "final_practice--prob_31-s1111-initial",
+      "input_sha256": "f105b656dfcc4baa74af3932eef7a4e29015084f0718f5cce1c055c072bfb92e",
+      "instance_id": "final_practice/prob_31",
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2716.0,
+        "total": 19197322.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "0efad1f0060383bb0c4e00ff1e39d5e665dcc91203c5eba92619449f63426b16"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "fe5b201b339165b6d4a27006b5b9a6ea51d163f262938bde958f3d53a49fa675",
+      "initial_solution_id": "final_practice--prob_31-s1112-initial",
+      "input_sha256": "f105b656dfcc4baa74af3932eef7a4e29015084f0718f5cce1c055c072bfb92e",
+      "instance_id": "final_practice/prob_31",
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2716.0,
+        "total": 19197322.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "103b90b043123e4de570162974bac5071b4681380293db9f31e0d1d665248494"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "7f75f78354061c6de37491b0065c2095f52e448f8487664af29f9bb51d9d7f7a",
+      "initial_solution_id": "final_practice--prob_31-s1113-initial",
+      "input_sha256": "f105b656dfcc4baa74af3932eef7a4e29015084f0718f5cce1c055c072bfb92e",
+      "instance_id": "final_practice/prob_31",
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2716.0,
+        "total": 19197322.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "0efad1f0060383bb0c4e00ff1e39d5e665dcc91203c5eba92619449f63426b16"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "37beef12c80bb96bea776f786283c21ab5bc88e6a56249493c2257ca205ed0b1",
+      "initial_solution_id": "final_practice--prob_35-s1109-initial",
+      "input_sha256": "1f0ff9ecb43cf968d9407591b271c0898fdc5ff63348a0f3e9ee2c06984efabc",
+      "instance_id": "final_practice/prob_35",
+      "objective": {
+        "imbalance": 2019.0,
+        "preference_loss": 8737.0,
+        "tardiness": 3077.0,
+        "total": 1262559.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "34bca09b9bba367dfd08b37509b29e24ba126dbd71ea032a3b2a1a0c4a3631a8"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "77af39b5b38bac9756a8224065889580abe91540bfd036aa904b86fcae5cbdd7",
+      "initial_solution_id": "final_practice--prob_35-s1110-initial",
+      "input_sha256": "1f0ff9ecb43cf968d9407591b271c0898fdc5ff63348a0f3e9ee2c06984efabc",
+      "instance_id": "final_practice/prob_35",
+      "objective": {
+        "imbalance": 1705.0,
+        "preference_loss": 9180.0,
+        "tardiness": 3112.0,
+        "total": 1285861.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "a5e06823940e60bb8c436fe82a3d18e50b34cba764016cbdd233747e99fcaba9"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "1dd33b4e57fd06e3e737cd3a34cd68f272943e7dc65ce3bdf8e6e8e33a672a68",
+      "initial_solution_id": "final_practice--prob_35-s1111-initial",
+      "input_sha256": "1f0ff9ecb43cf968d9407591b271c0898fdc5ff63348a0f3e9ee2c06984efabc",
+      "instance_id": "final_practice/prob_35",
+      "objective": {
+        "imbalance": 2374.0,
+        "preference_loss": 9062.0,
+        "tardiness": 3021.0,
+        "total": 1253041.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "4df7a527ba8d730bcb51e5bd97304fef998bada2c72a3297a4e2851736290efa"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "f6192b8b7756f57e59cfdb7ac3462dba47a2d0f51f02194ed98cc7768a7874a5",
+      "initial_solution_id": "final_practice--prob_35-s1112-initial",
+      "input_sha256": "1f0ff9ecb43cf968d9407591b271c0898fdc5ff63348a0f3e9ee2c06984efabc",
+      "instance_id": "final_practice/prob_35",
+      "objective": {
+        "imbalance": 2275.0,
+        "preference_loss": 8936.0,
+        "tardiness": 3029.0,
+        "total": 1252204.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "8d665bd230a28045a3eb950427517c88cbaebbe953d45638db80c3f2322d7ae6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "85c5735172e10ffdcf271430213bd3354a58393511653979e619dbdc10c30ac5",
+      "initial_solution_id": "final_practice--prob_35-s1113-initial",
+      "input_sha256": "1f0ff9ecb43cf968d9407591b271c0898fdc5ff63348a0f3e9ee2c06984efabc",
+      "instance_id": "final_practice/prob_35",
+      "objective": {
+        "imbalance": 2509.0,
+        "preference_loss": 9058.0,
+        "tardiness": 3028.0,
+        "total": 1255399.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "075a0c8df35ea5db331aac54b50dfa1715dec940b25cf01482bf25bf62f71675"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "20e30b9c5372a827869ee2dec44719379a63e4eefe3988407354a80639d88202",
+      "initial_solution_id": "final_practice--prob_38-s1109-initial",
+      "input_sha256": "04cec87991458cecb73ed5ef4080e56064d366257ac8274da9597cef21b82b31",
+      "instance_id": "final_practice/prob_38",
+      "objective": {
+        "imbalance": 5742.0,
+        "preference_loss": 9449.0,
+        "tardiness": 2625.0,
+        "total": 38132484.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "2da8da0e07ba19e99899a0c54d050763ece4c100b3ef8be8364ac5d0f8607b27"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "4ed207c8baa342817011287b819301e385f414b9316393dfec1519114de8aed3",
+      "initial_solution_id": "final_practice--prob_38-s1110-initial",
+      "input_sha256": "04cec87991458cecb73ed5ef4080e56064d366257ac8274da9597cef21b82b31",
+      "instance_id": "final_practice/prob_38",
+      "objective": {
+        "imbalance": 5295.0,
+        "preference_loss": 9298.0,
+        "tardiness": 2602.0,
+        "total": 37778969.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "455f97a34e48a46b09006f41c4297b014e73822be7e1606ef92fa6f30ed9f9d3"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "41061eb4b9a3b65761978c9f8920c32468dc7e22b37aafc3f9764aa75d194164",
+      "initial_solution_id": "final_practice--prob_38-s1111-initial",
+      "input_sha256": "04cec87991458cecb73ed5ef4080e56064d366257ac8274da9597cef21b82b31",
+      "instance_id": "final_practice/prob_38",
+      "objective": {
+        "imbalance": 5118.0,
+        "preference_loss": 9178.0,
+        "tardiness": 2601.0,
+        "total": 37732839.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "49f43e9a698c00c02b6cfa14e49e88377408866a30d31970cb98726d90116c83"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "6e00edc5712b60536e6f4d5cae01aaf4a473462ac121489b29c33ecb2ba6c7ed",
+      "initial_solution_id": "final_practice--prob_38-s1112-initial",
+      "input_sha256": "04cec87991458cecb73ed5ef4080e56064d366257ac8274da9597cef21b82b31",
+      "instance_id": "final_practice/prob_38",
+      "objective": {
+        "imbalance": 5742.0,
+        "preference_loss": 9449.0,
+        "tardiness": 2625.0,
+        "total": 38132484.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "7f583212af9713b35def47f463ba92b357045e726776998e7612d54a8b1e71ed"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "c94bac22a461a47a2d68bf57f76dd9e20b43b27ab621d29bd82f902b108db9f2",
+      "initial_solution_id": "final_practice--prob_38-s1113-initial",
+      "input_sha256": "04cec87991458cecb73ed5ef4080e56064d366257ac8274da9597cef21b82b31",
+      "instance_id": "final_practice/prob_38",
+      "objective": {
+        "imbalance": 5742.0,
+        "preference_loss": 9449.0,
+        "tardiness": 2625.0,
+        "total": 38132484.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "7f583212af9713b35def47f463ba92b357045e726776998e7612d54a8b1e71ed"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "9e98e4bf546d0000be9e45d8c060dbfd7a8dedb798bb4a1a3240b99e0b0707c2",
+      "initial_solution_id": "final_practice--prob_39-s1109-initial",
+      "input_sha256": "a721099b0f1a353e5417e996895807d9bcce068086331a43e489fdbec967d701",
+      "instance_id": "final_practice/prob_39",
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "2caf076e04e68a97f22e27ca008df96b2f16199074490332e0f36e6d5c9710f5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "63c0049c96e36ed582ede27df66f824a46d2455810581f66b0302cc326ef0c6b",
+      "initial_solution_id": "final_practice--prob_39-s1110-initial",
+      "input_sha256": "a721099b0f1a353e5417e996895807d9bcce068086331a43e489fdbec967d701",
+      "instance_id": "final_practice/prob_39",
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "2caf076e04e68a97f22e27ca008df96b2f16199074490332e0f36e6d5c9710f5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "5a4ee44d5e2cfc65aad0afacfd8d6ba703a1c69b24d28667270259b44d06021d",
+      "initial_solution_id": "final_practice--prob_39-s1111-initial",
+      "input_sha256": "a721099b0f1a353e5417e996895807d9bcce068086331a43e489fdbec967d701",
+      "instance_id": "final_practice/prob_39",
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "2caf076e04e68a97f22e27ca008df96b2f16199074490332e0f36e6d5c9710f5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "c6412d8c3136635f4467cde107eb72e95be6dfaad0b7c32f1ae2daff0db11c1c",
+      "initial_solution_id": "final_practice--prob_39-s1112-initial",
+      "input_sha256": "a721099b0f1a353e5417e996895807d9bcce068086331a43e489fdbec967d701",
+      "instance_id": "final_practice/prob_39",
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "2caf076e04e68a97f22e27ca008df96b2f16199074490332e0f36e6d5c9710f5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "4f2f6e54cd6343aac78a1a41cc6cb6763a47d7473c4f770a0b5fdfb36696884c",
+      "initial_solution_id": "final_practice--prob_39-s1113-initial",
+      "input_sha256": "a721099b0f1a353e5417e996895807d9bcce068086331a43e489fdbec967d701",
+      "instance_id": "final_practice/prob_39",
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "2caf076e04e68a97f22e27ca008df96b2f16199074490332e0f36e6d5c9710f5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "596cc96e88c04524577cbe6539b2fbb67c8a16603f7c055a455f2f42cc63ff46",
+      "initial_solution_id": "final_practice--prob_5-s1109-initial",
+      "input_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+      "instance_id": "final_practice/prob_5",
+      "objective": {
+        "imbalance": 2540.0,
+        "preference_loss": 4738.0,
+        "tardiness": 5961.0,
+        "total": 21786073.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "b138eefa695a8602567d783b143480471eeec47931f35ec2a243a99642dcaa31"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "59503f3398a733e88c907f32787dc5e092e3aa93c45691b232366d398f69f24f",
+      "initial_solution_id": "final_practice--prob_5-s1110-initial",
+      "input_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+      "instance_id": "final_practice/prob_5",
+      "objective": {
+        "imbalance": 617.0,
+        "preference_loss": 4286.0,
+        "tardiness": 6135.0,
+        "total": 22167908.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "182cbf944c01a7001df107f31181035b36dd4dd9b8570abae15d9ec60bd2735a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "379ab8972b1d9a09c4f7d4236c8b78c35a692a74d470744184f81314a8fa001f",
+      "initial_solution_id": "final_practice--prob_5-s1111-initial",
+      "input_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+      "instance_id": "final_practice/prob_5",
+      "objective": {
+        "imbalance": 1509.0,
+        "preference_loss": 4662.0,
+        "tardiness": 6067.0,
+        "total": 22099692.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "81d9277495cc561999f215fe2809291457562cf7a27cada4a10c217d5c9297e9"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "d63d49a38116cba19d524dcef35c9c65e627dc011041a330c3d91ab0b7a63da0",
+      "initial_solution_id": "final_practice--prob_5-s1112-initial",
+      "input_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+      "instance_id": "final_practice/prob_5",
+      "objective": {
+        "imbalance": 2540.0,
+        "preference_loss": 4738.0,
+        "tardiness": 5961.0,
+        "total": 21786073.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "b138eefa695a8602567d783b143480471eeec47931f35ec2a243a99642dcaa31"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "fe36a8c0eb60f9bee5a6c08d9e376ce5d60d8bb054f699c91db7f730e6e1e25b",
+      "initial_solution_id": "final_practice--prob_5-s1113-initial",
+      "input_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+      "instance_id": "final_practice/prob_5",
+      "objective": {
+        "imbalance": 617.0,
+        "preference_loss": 4286.0,
+        "tardiness": 6135.0,
+        "total": 22167908.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "182cbf944c01a7001df107f31181035b36dd4dd9b8570abae15d9ec60bd2735a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "6030026b065c9db73ea453b1f49b87ed5b990e17a9896fda481dd0023c901ceb",
+      "initial_solution_id": "final_practice--prob_8-s1109-initial",
+      "input_sha256": "e2c00b03ff27461d11a42950cdcc1f986a11c94168688fed774ffcedb3fc7d1c",
+      "instance_id": "final_practice/prob_8",
+      "objective": {
+        "imbalance": 1812.0,
+        "preference_loss": 6962.0,
+        "tardiness": 1334.0,
+        "total": 634008.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "ee6b3b139fd189c84b92fd1f48a2b735b08fd16bcb3e1dc1303e22a8dfc64225"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "94fe870fece21e054c6fbfbe19cce6b08006ef395ff52ab5a0e25050b6790fcc",
+      "initial_solution_id": "final_practice--prob_8-s1110-initial",
+      "input_sha256": "e2c00b03ff27461d11a42950cdcc1f986a11c94168688fed774ffcedb3fc7d1c",
+      "instance_id": "final_practice/prob_8",
+      "objective": {
+        "imbalance": 1670.0,
+        "preference_loss": 7015.0,
+        "tardiness": 1329.0,
+        "total": 633632.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "e0c426ba1efd61de6d0701ab0d90f4c114e08c9fddd12405cfb47386d002005a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "530d289812d091e4ecabe7ec7b5af6cabeb3e85d991343b59c0afb0e27877161",
+      "initial_solution_id": "final_practice--prob_8-s1111-initial",
+      "input_sha256": "e2c00b03ff27461d11a42950cdcc1f986a11c94168688fed774ffcedb3fc7d1c",
+      "instance_id": "final_practice/prob_8",
+      "objective": {
+        "imbalance": 1812.0,
+        "preference_loss": 6962.0,
+        "tardiness": 1334.0,
+        "total": 634008.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "ee6b3b139fd189c84b92fd1f48a2b735b08fd16bcb3e1dc1303e22a8dfc64225"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "fc7199b1c4c37f1493aa610834917cae3c8d0970c9217eb4896ab52e62b94766",
+      "initial_solution_id": "final_practice--prob_8-s1112-initial",
+      "input_sha256": "e2c00b03ff27461d11a42950cdcc1f986a11c94168688fed774ffcedb3fc7d1c",
+      "instance_id": "final_practice/prob_8",
+      "objective": {
+        "imbalance": 1812.0,
+        "preference_loss": 6962.0,
+        "tardiness": 1334.0,
+        "total": 634008.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "ee6b3b139fd189c84b92fd1f48a2b735b08fd16bcb3e1dc1303e22a8dfc64225"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "be826cd49ae4a1ffee631cb34999f847278b512adf71acea6086cc22a6d1b0b7",
+      "initial_solution_id": "final_practice--prob_8-s1113-initial",
+      "input_sha256": "e2c00b03ff27461d11a42950cdcc1f986a11c94168688fed774ffcedb3fc7d1c",
+      "instance_id": "final_practice/prob_8",
+      "objective": {
+        "imbalance": 1670.0,
+        "preference_loss": 7015.0,
+        "tardiness": 1329.0,
+        "total": 633632.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "e0c426ba1efd61de6d0701ab0d90f4c114e08c9fddd12405cfb47386d002005a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "e9d115b4ab89ba4a4976aca0b6ae298a2cdc2d7cdf7c4dd4668f1b4462719e16",
+      "initial_solution_id": "train--prob_10-s1109-initial",
+      "input_sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "instance_id": "train/prob_10",
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "8366b990fb21a8306e3e38e9940a575d3e50778b265f9b7d26239d93f90a7062"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "530a5953a1922236b3c4d3d019ab56ab2058cfb05551a7af637053d489b5f2e3",
+      "initial_solution_id": "train--prob_10-s1110-initial",
+      "input_sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "instance_id": "train/prob_10",
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "2945d8af3b9deb3a4b00467b48755dd183435070bd7fc6ffb79d1ca12f07f19b"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "badc3d1148591cc98abcbf093f497f9d22ff0fa7164096179dd0041844a10260",
+      "initial_solution_id": "train--prob_10-s1111-initial",
+      "input_sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "instance_id": "train/prob_10",
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "872c1bddadbd958f860a30bfa652b41828741c40dcc79cc84340fb654b7e781a"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "c5a8915e841451ea73b5364ab64228d6bd1eec7e533c19d467de5a562066703a",
+      "initial_solution_id": "train--prob_10-s1112-initial",
+      "input_sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "instance_id": "train/prob_10",
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "504e26154d75c19f14af672c508fbdfd97ee2893b709add092cba2c7aa05f614"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "239b59ddcd055e611c37a2f43e1c4690fccca10538fffc09a75b5434a76aa600",
+      "initial_solution_id": "train--prob_10-s1113-initial",
+      "input_sha256": "dce28a56e0a3c8d486e9ae0b577777d22086b09d3d32f00582e845471fff07a9",
+      "instance_id": "train/prob_10",
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "ae2a130100c810b91723545d36a7fc51545975534027597a3f2e6d4754c5a24b"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "017257359dd0043ce05b039ec1177661fcba4ba1d3a1d5e00b2ef1998584ac5e",
+      "initial_solution_id": "train--prob_14-s1109-initial",
+      "input_sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "instance_id": "train/prob_14",
+      "objective": {
+        "imbalance": 5562.0,
+        "preference_loss": 8403.0,
+        "tardiness": 7.0,
+        "total": 1269855.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "ef135267a2f61d76760b1ab3f8a7420291a349d353dc6999a5778325c0efb795"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "2585a3762ce93b0ab3637e553220980e2e7542323357ae6e71f16b7246bab09d",
+      "initial_solution_id": "train--prob_14-s1110-initial",
+      "input_sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "instance_id": "train/prob_14",
+      "objective": {
+        "imbalance": 5562.0,
+        "preference_loss": 8329.0,
+        "tardiness": 7.0,
+        "total": 1260013.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "f96b9f2cf896ffb5881b3dea47c846939ebbf1eeef1eae10f86a86e648719c72"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "9b7618351c41c657e5c07e278943cf7455109d614b6f7939edd494ba01e21a3c",
+      "initial_solution_id": "train--prob_14-s1111-initial",
+      "input_sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "instance_id": "train/prob_14",
+      "objective": {
+        "imbalance": 5491.0,
+        "preference_loss": 8170.0,
+        "tardiness": 7.0,
+        "total": 1238511.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "9712bc85cc9d9e3080df0a89963dae0938e49d263ad8c2c697edbaadb6539ab9"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "73c91307bf6f1d7c45c1dad07f41da0bafd3a68f1bd5a9aaccf675d4abbc1b70",
+      "initial_solution_id": "train--prob_14-s1112-initial",
+      "input_sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "instance_id": "train/prob_14",
+      "objective": {
+        "imbalance": 5491.0,
+        "preference_loss": 8244.0,
+        "tardiness": 7.0,
+        "total": 1248353.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "f995b407e98f1da82aa3d8dbeec495184483066c17bbb5dd1f4e9653209ab705"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "60d3a294a3635bf3e193367f1b25c9b408c9d0c59c67f5bf4a77e15fa1ad4e1e",
+      "initial_solution_id": "train--prob_14-s1113-initial",
+      "input_sha256": "6c8572b811442afc9f7f464d16890be76ff5787c87392dd0c8adaae04043872d",
+      "instance_id": "train/prob_14",
+      "objective": {
+        "imbalance": 5491.0,
+        "preference_loss": 8245.0,
+        "tardiness": 7.0,
+        "total": 1248486.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "78285dc4e6115b0b83520e57227aeca09e319092143ed394aa2ddc76b15e9362"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "789e8263c89f645208537427fca81df271cf5e2c406729d96844d9c016ab2332",
+      "initial_solution_id": "train--prob_24-s1109-initial",
+      "input_sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "instance_id": "train/prob_24",
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 165.0,
+        "total": 3146525.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "ae233de39c50d3d69aa4f71f44f6599911100555497cfe4107815c7ed7656eb6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "b888e577b5d76e57951aed58183fedaeeb5d5db6cedc078e48744678a54aeb12",
+      "initial_solution_id": "train--prob_24-s1110-initial",
+      "input_sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "instance_id": "train/prob_24",
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 165.0,
+        "total": 3146525.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "ae233de39c50d3d69aa4f71f44f6599911100555497cfe4107815c7ed7656eb6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "32971fda903aabed113553f3b1fa8f142b101dd468aaf11c5d987239d142756c",
+      "initial_solution_id": "train--prob_24-s1111-initial",
+      "input_sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "instance_id": "train/prob_24",
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 165.0,
+        "total": 3146525.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "ae233de39c50d3d69aa4f71f44f6599911100555497cfe4107815c7ed7656eb6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "b33e757f69e55bedd23f8fc2d0ce5ce995908a407bea8f5cb21d374c242bfbc4",
+      "initial_solution_id": "train--prob_24-s1112-initial",
+      "input_sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "instance_id": "train/prob_24",
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 165.0,
+        "total": 3146525.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "ae233de39c50d3d69aa4f71f44f6599911100555497cfe4107815c7ed7656eb6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "f97fb611780753e3a50d23027789cec675bb6678ca26bec9f88c5908f7adb0f1",
+      "initial_solution_id": "train--prob_24-s1113-initial",
+      "input_sha256": "b236dc3e0a3326bf25af9762754fdb9ac8cd2277cc5eb030c37162c51d111e60",
+      "instance_id": "train/prob_24",
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 165.0,
+        "total": 3146525.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "ae233de39c50d3d69aa4f71f44f6599911100555497cfe4107815c7ed7656eb6"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "9158f4f233035eab31df2b1989a88e23d0af179b95b5aaa284c42748c827076f",
+      "initial_solution_id": "train--prob_26-s1109-initial",
+      "input_sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "instance_id": "train/prob_26",
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2507.0,
+        "total": 34382564.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "f188c59792b571a63bcd27672fdcb85b0369b29ff1497a1b011d72d791a060bc"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "494887a079d86c6ef9e001ebaebea62e409b1d0dc1436bae469f1b68a37bc8c2",
+      "initial_solution_id": "train--prob_26-s1110-initial",
+      "input_sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "instance_id": "train/prob_26",
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2507.0,
+        "total": 34382564.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "f188c59792b571a63bcd27672fdcb85b0369b29ff1497a1b011d72d791a060bc"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "0ceca0e680dbbc9a9d2ccbb5ca9f316bfc8643a592edae03cc95639ad7012616",
+      "initial_solution_id": "train--prob_26-s1111-initial",
+      "input_sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "instance_id": "train/prob_26",
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2507.0,
+        "total": 34382564.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "f188c59792b571a63bcd27672fdcb85b0369b29ff1497a1b011d72d791a060bc"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "55af37fb695d49f4cee72aef825bb6004d8798ff142975515de7f1fc27c6e991",
+      "initial_solution_id": "train--prob_26-s1112-initial",
+      "input_sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "instance_id": "train/prob_26",
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2507.0,
+        "total": 34382564.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "f188c59792b571a63bcd27672fdcb85b0369b29ff1497a1b011d72d791a060bc"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "c9ee56086e207a998dbcc6691add6684c13462ff54293444aa707562ba449a16",
+      "initial_solution_id": "train--prob_26-s1113-initial",
+      "input_sha256": "8eec21f19c23dc5ff463ee4b929a2061f03b6a4373926916e3c9cdda15050060",
+      "instance_id": "train/prob_26",
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2507.0,
+        "total": 34382564.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "f188c59792b571a63bcd27672fdcb85b0369b29ff1497a1b011d72d791a060bc"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "571b21595e5f50d17e87e55f3818d4f8f1e102786c30a6a4d99c3b5a8b2982f5",
+      "initial_solution_id": "train--prob_32-s1109-initial",
+      "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "instance_id": "train/prob_32",
+      "objective": {
+        "imbalance": 1976.0,
+        "preference_loss": 7196.0,
+        "tardiness": 2288.0,
+        "total": 11953384.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "b3da18a570f79c535cd331599e3212c51c7e4c7ffc97a39a79fdeb867fde96c0"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "32095467de3c6dd7a92e636d9e1a64d0a77ab524ea16dda8a312458f7810773d",
+      "initial_solution_id": "train--prob_32-s1110-initial",
+      "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "instance_id": "train/prob_32",
+      "objective": {
+        "imbalance": 1363.0,
+        "preference_loss": 6917.0,
+        "tardiness": 2329.0,
+        "total": 11919572.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "bf1b477076cc25c690b884b2a52e4bdea7d4cec7f635f28efcf74eaa3f7c193d"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "f147e3e85149a96a454268c174682b7381551205c91f3f543dbe153c29a8811c",
+      "initial_solution_id": "train--prob_32-s1111-initial",
+      "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "instance_id": "train/prob_32",
+      "objective": {
+        "imbalance": 1047.0,
+        "preference_loss": 6980.0,
+        "tardiness": 2330.0,
+        "total": 11959125.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "9f9c2c754dbbb6634ccb01f126a5fa7565f312b9e8264e1641fe2b4c61fe24ad"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "af2ed83aa965e40f46b4ac8b0e3fe310b3e099e9d7b0912e292d518901fdff26",
+      "initial_solution_id": "train--prob_32-s1112-initial",
+      "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "instance_id": "train/prob_32",
+      "objective": {
+        "imbalance": 1095.0,
+        "preference_loss": 7426.0,
+        "tardiness": 2341.0,
+        "total": 12263628.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "fe37085025cf21dcaaa4e8324d3ec24a100de984aa60d71b77c4bca6f9479fd5"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "9e49de5ae292b0a6daf51a266b369f54e5806ad19b1fe80c3660264e5627422b",
+      "initial_solution_id": "train--prob_32-s1113-initial",
+      "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+      "instance_id": "train/prob_32",
+      "objective": {
+        "imbalance": 1976.0,
+        "preference_loss": 7196.0,
+        "tardiness": 2288.0,
+        "total": 11953384.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "b3da18a570f79c535cd331599e3212c51c7e4c7ffc97a39a79fdeb867fde96c0"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "28280a91b8d90cd4cfed8853719aaa8615ac97a5a020552d91f1d75e2c483ee2",
+      "initial_solution_id": "train--prob_40-s1109-initial",
+      "input_sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "instance_id": "train/prob_40",
+      "objective": {
+        "imbalance": 4566.0,
+        "preference_loss": 11621.0,
+        "tardiness": 7756.0,
+        "total": 5328891.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "0d257f9c782322ebe7639194e7dc9fe03fb7f1fe9f50147119e69586c4071578"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "d3f8d2db60a2a5c88b02b8cb895aa4e4a41d56f3d2b407a0cae64927532ac9a5",
+      "initial_solution_id": "train--prob_40-s1110-initial",
+      "input_sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "instance_id": "train/prob_40",
+      "objective": {
+        "imbalance": 4566.0,
+        "preference_loss": 11621.0,
+        "tardiness": 7756.0,
+        "total": 5328891.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "0d257f9c782322ebe7639194e7dc9fe03fb7f1fe9f50147119e69586c4071578"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "2b2befff2c469f2db56c66ea95c7cce4a037ededa78c4de0d1942828407a6368",
+      "initial_solution_id": "train--prob_40-s1111-initial",
+      "input_sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "instance_id": "train/prob_40",
+      "objective": {
+        "imbalance": 5082.0,
+        "preference_loss": 12569.0,
+        "tardiness": 7884.0,
+        "total": 5427107.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "338714227c6ab18862655330049019228f107bc10662a3cd3326c5215410d9b8"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "2e3a94234527870810d73b7a30a2b0d0f5fc49e308dabbf8921d5e8de83b175e",
+      "initial_solution_id": "train--prob_40-s1112-initial",
+      "input_sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "instance_id": "train/prob_40",
+      "objective": {
+        "imbalance": 4946.0,
+        "preference_loss": 12413.0,
+        "tardiness": 7915.0,
+        "total": 5445620.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "208b4d214f417c980693ab78ef8df662564306c7a02ca9b76aaff63674a087a1"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "42b55e588cf9dec20ac550d48c52091a58865185ea1326b561ee75865dc7d774",
+      "initial_solution_id": "train--prob_40-s1113-initial",
+      "input_sha256": "8da9a9830346564aa1717ea0303e283add26a263860794b1ebbd5cbc2fb7e58c",
+      "instance_id": "train/prob_40",
+      "objective": {
+        "imbalance": 1942.0,
+        "preference_loss": 11547.0,
+        "tardiness": 7803.0,
+        "total": 5356654.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "5612996225fc2db35ac8829f82f0dce5111fadc7d59d9c443e956264ca80c751"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "9d81af45be8980321bdd0c89b2fde14330ca0895fee45a0198133832f01c873c",
+      "initial_solution_id": "train--prob_9-s1109-initial",
+      "input_sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "instance_id": "train/prob_9",
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "official_checker": "PASS",
+      "seed": 1109,
+      "solution_sha256": "62c2b8b093c0041a4b9d12f173b730892e81bdf203a39537e2d0352f9d9081cd"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "120313d39ccd7e2c162e6938ff5b8e05ff4c166a49dfef904aeb4571baf9235d",
+      "initial_solution_id": "train--prob_9-s1110-initial",
+      "input_sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "instance_id": "train/prob_9",
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "official_checker": "PASS",
+      "seed": 1110,
+      "solution_sha256": "62c2b8b093c0041a4b9d12f173b730892e81bdf203a39537e2d0352f9d9081cd"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "6c8ec1d7d1d99b8ab4bfaded0e5555e10ea5cbb548088960779431577f375b4f",
+      "initial_solution_id": "train--prob_9-s1111-initial",
+      "input_sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "instance_id": "train/prob_9",
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "official_checker": "PASS",
+      "seed": 1111,
+      "solution_sha256": "62c2b8b093c0041a4b9d12f173b730892e81bdf203a39537e2d0352f9d9081cd"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "6a68205535c414b6044c1a68c6c8ba85acc9bb7b57a412731ccebc199456dfba",
+      "initial_solution_id": "train--prob_9-s1112-initial",
+      "input_sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "instance_id": "train/prob_9",
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "official_checker": "PASS",
+      "seed": 1112,
+      "solution_sha256": "62c2b8b093c0041a4b9d12f173b730892e81bdf203a39537e2d0352f9d9081cd"
+    },
+    {
+      "adapter_statuses": {
+        "full_m2": "PASS",
+        "full_reference": "PASS",
+        "merge_m2": "PASS",
+        "merge_reference": "PASS"
+      },
+      "assignments_sha256": "dbf5e312c16c029aafe3d9da243f0e36da1030f8c889a594c765a34a8608e9ff",
+      "initial_solution_id": "train--prob_9-s1113-initial",
+      "input_sha256": "df9eab0a0ced6a227ee2e174cbe479ca87a7a02d12c936c09c1e26c9c46cd47a",
+      "instance_id": "train/prob_9",
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "official_checker": "PASS",
+      "seed": 1113,
+      "solution_sha256": "62c2b8b093c0041a4b9d12f173b730892e81bdf203a39537e2d0352f9d9081cd"
+    }
+  ],
+  "official_checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94",
+  "payload_sha256": "dc6a5a88ef1e08b1328e474054df8bb860429fea19b861470b7f9d99e508af4b",
+  "quality_source_bundle_sha256": "750efc32d933b9883f1d9e649f291b9bb5e15fdc04c5c23a3f1e941ad544140e",
+  "schema": "core400-reused-initials-checkpoint-v1",
+  "script_sha256": "ecc767ae5ccb85ffa3004f5a22e57c6bb19abee43939f94ea48e1791d804e3df",
+  "status": "PASS"
+}

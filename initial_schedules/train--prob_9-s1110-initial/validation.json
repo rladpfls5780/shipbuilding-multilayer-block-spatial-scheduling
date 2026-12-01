@@ -1,0 +1,15 @@
+{
+  "all_four_adapter_validations": "PASS",
+  "full_reference_context_sha256": "644a01868cc18302acd09d8678f9781b2430baa97420739ebe2753972fcb2a09",
+  "merge_reference_context_sha256": "a7849b4a248c3cc763aca60632b3243c750f75e7a87392564ffd2d4c096a60be",
+  "official": {
+    "feasible": true,
+    "obj1": 0.0,
+    "obj2": 9445,
+    "obj3": 7359.0,
+    "objective": 1151075.0,
+    "stage": 5,
+    "violations": []
+  },
+  "status": "PASS"
+}

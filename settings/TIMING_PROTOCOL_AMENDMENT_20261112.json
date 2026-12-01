@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "amendment_id": "G8-TIMING-20261112",
+  "status": "LOCKED_PREIMPLEMENTATION",
+  "decision_time_local": "2026-11-12T17:28:41.4809952+09:00",
+  "understood_as": "Preserve both aborted G8 batches as timing evidence only; repair and validate the deadline design; create G7R2; then rerun all 320 rows from row 1.",
+  "archived_batches_analysis_use": "FORBIDDEN",
+  "nominal_limits_s": [120, 240, 360, 480, 600],
+  "guard_rule": "ceil(max(10.0, 0.02*T))",
+  "production_guards_s": {
+    "120": 10,
+    "240": 10,
+    "360": 10,
+    "480": 10,
+    "600": 12
+  },
+  "timed_start_scope": "before mask, catalog, checker, cache, and engine construction",
+  "admission_deadline": "start + T - guard",
+  "hard_deadline": "start + T",
+  "hard_deadline_overrun_policy": "TIMING_PROTOCOL_FAILURE_AND_STOP",
+  "old_posthoc_allowance_eligible": false,
+  "watchdog": {
+    "scope": "worker process from spawn",
+    "cap_rule": "T + 60 seconds",
+    "counts_as_search_time": false,
+    "expiry_policy": "TERMINATE_PROCESS_TREE_AND_STOP_AS_TIMING_PROTOCOL_FAILURE"
+  },
+  "required_pilot": {
+    "purpose": "timing_only",
+    "limit_strata_s": [120, 240, 360, 480, 600],
+    "seeds": [1109, 1113],
+    "configurations_per_block": 4,
+    "planned_runs": 40,
+    "pass_rule": "40/40 eligible, zero hard-deadline overruns, zero watchdogs",
+    "objective_inspection": "FORBIDDEN",
+    "pool_with_main_g8": false
+  },
+  "new_freeze_id": "G7R2",
+  "main_g8_restart": "all 320 rows from row 1 without resume",
+  "preserve_g6": true,
+  "g6_median_m2_reference_qps_ratio": 0.6681312027768195,
+  "m2_speed_claim_supported_by_g6": false
+}

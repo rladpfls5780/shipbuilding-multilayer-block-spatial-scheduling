@@ -1,0 +1,41 @@
+{
+  "entry": {
+    "assignments_path": "runs/gates/G7R1/initial_solutions/train--prob_32-s1109-initial/assignments.json",
+    "assignments_sha256": "571b21595e5f50d17e87e55f3818d4f8f1e102786c30a6a4d99c3b5a8b2982f5",
+    "initial_solution_id": "train--prob_32-s1109-initial",
+    "input_path": "final_instances/train/prob_32.json",
+    "input_sha256": "34d916d766ca3ba861961b0eadd56b6d506353ba4e1674023932c9daa28badfd",
+    "instance_id": "train/prob_32",
+    "logical_state_sha256": "5f92df07b32ab0d23310359927c8cc7f1497213446ac77ef0c79d09500ac2520",
+    "seed": 1109,
+    "solution_path": "runs/gates/G7R1/initial_solutions/train--prob_32-s1109-initial/solution.json",
+    "solution_sha256": "b3da18a570f79c535cd331599e3212c51c7e4c7ffc97a39a79fdeb867fde96c0"
+  },
+  "files": {
+    "runs/gates/G7R1/initial_solutions/train--prob_32-s1109-initial/assignments.json": "571b21595e5f50d17e87e55f3818d4f8f1e102786c30a6a4d99c3b5a8b2982f5",
+    "runs/gates/G7R1/initial_solutions/train--prob_32-s1109-initial/solution.json": "b3da18a570f79c535cd331599e3212c51c7e4c7ffc97a39a79fdeb867fde96c0",
+    "runs/gates/G7R1/initial_solutions/train--prob_32-s1109-initial/validation.json": "cc378ae579d2e58c7f9704caf862d2a0d6033c812e597427173dfd93fd4dac6f"
+  },
+  "manifest_row": {
+    "created_utc": "2026-11-12T03:02:25.719996+00:00",
+    "generator_code_sha256": "8a7db7c3e10dfe12eff2ea8af233115684bacbde155417b4ba2b43906d4b24df",
+    "generator_config_sha256": "1e56fe563668df007a51ce2692e12595fead82a20d33fe0456c8f9c0f0af3487",
+    "generator_id": "g7-envelope-v2",
+    "initial_solution_id": "train--prob_32-s1109-initial",
+    "initial_solution_sha256": "b3da18a570f79c535cd331599e3212c51c7e4c7ffc97a39a79fdeb867fde96c0",
+    "instance_id": "train/prob_32",
+    "notes": "H=2338;last_exit=92;logical_state=5f92df07b32ab0d23310359927c8cc7f1497213446ac77ef0c79d09500ac2520",
+    "obj1_tardiness": 2288.0,
+    "obj2_load_gap": 1976,
+    "obj3_preference_loss": 7196.0,
+    "objective": 11953384.0,
+    "official_checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94",
+    "protocol_version": "1.0-preoutcome",
+    "schema_version": "3",
+    "seed": "1109",
+    "status": "completed",
+    "validation_status": "pass"
+  },
+  "pre_run_manifest_sha256": "1013139776bdf865f12b0ad84ed10e41304edc9da7ea663a6b1fe9cfa3c454cb",
+  "status": "completed"
+}

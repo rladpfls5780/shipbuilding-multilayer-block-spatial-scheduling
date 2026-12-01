@@ -1,0 +1,41 @@
+{
+  "status": "COMPLETE",
+  "checked": 48,
+  "full_accepted": 48,
+  "merge_rejected": 43,
+  "merge_rejected_fixed_saved_order": 43,
+  "saved_order_only_failures_reorderable": 0,
+  "rejected_instances": 16,
+  "unique_pairs_total_across_schedules": 218,
+  "pairs_per_schedule_min": 0,
+  "pairs_per_schedule_median": 4.0,
+  "pairs_per_schedule_max": 12,
+  "rejected_schedules_by_cause_nonexclusive": {
+    "C1": 43,
+    "C2": 42,
+    "work_order": 41
+  },
+  "cause_event_counts_nonexclusive": {
+    "C1": 218,
+    "C2": 278,
+    "work_order": 151
+  },
+  "unique_pairs_by_cause_across_schedules": {
+    "C1": 218,
+    "C2": 200,
+    "work_order": 140
+  },
+  "boolean_vs_sets_checks": {
+    "overlapping_stay_pairs": 161462,
+    "directed_blocker_pairs": 301932
+  },
+  "native_vs_enumeration_verdict_matches": 96,
+  "regression_tests": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "source_manifest_sha256": "dad1ffafafee76a640007afde67098bce57dac7791d45b421a9cae1b476fed6c",
+  "finalizer_sha256": "f57ba48f54959559f94e5e1eee185cec21cf9c9d6080c98ec74d77d9ef3a3be6"
+}

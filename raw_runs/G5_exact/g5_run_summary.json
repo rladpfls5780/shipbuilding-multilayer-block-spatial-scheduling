@@ -1,0 +1,572 @@
+{
+  "schema_version": 1,
+  "gate": "G5",
+  "stage": "exact_run",
+  "status": "COMPLETED_AWAITING_INDEPENDENT_AUDIT",
+  "complete": true,
+  "restricted_subproblem_only": true,
+  "case_count": 4,
+  "cases": [
+    {
+      "case_id": "G5C01",
+      "instance_id": "final_practice/prob_15",
+      "witness_id": "g4__final_practice__prob_15__s31001__b001__p0092__26eebc101928",
+      "full": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "full",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 12.7800765,
+        "cartesian_combination_count": 47520,
+        "enumerated_combination_count": 47520,
+        "feasible_combination_count": 18060,
+        "infeasible_combination_count": 29460,
+        "lower_bound": 52914.0,
+        "upper_bound": 52914.0,
+        "best": {
+          "candidate_ids": [
+            "b0084-c000001",
+            "b0109-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 84,
+              "bay_id": 2,
+              "x": 100,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 16,
+              "exit": 31
+            },
+            {
+              "block_id": 109,
+              "bay_id": 2,
+              "x": 108,
+              "y": 9,
+              "orientation_index": 0,
+              "entry": 40,
+              "exit": 52
+            }
+          ],
+          "objective": {
+            "total": 52914.0,
+            "tardiness": 0.0,
+            "imbalance": 57.0,
+            "preference_loss": 88.0
+          },
+          "state_sha256": "a2711f0004cccd43e4d4a6e20c653580b6885eab7a2c52ad5c94af239b3f8e64"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C01",
+        "instance_id": "final_practice/prob_15",
+        "case_manifest_file_sha256": "df7c8a19faf87ce3a34a469d8622a0bcaf25d5f03d864a0197ff06cfd3ce2e21",
+        "candidate_set_file_sha256": "0405909616538eafc35bc7abb844d3284c4f025c0f620b28b6d688344ddbb438",
+        "model_payload_sha256": "60cb7a386ea4032fc8e18eb7165e2a45547e2affeb436ece31c927df140934de",
+        "result_payload_sha256": "189733afd6d81aac9282a7920b94268849cb4d2f8f316b503fb51809622a179e"
+      },
+      "merge": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "merge",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 7.8356578,
+        "cartesian_combination_count": 47520,
+        "enumerated_combination_count": 47520,
+        "feasible_combination_count": 17100,
+        "infeasible_combination_count": 30420,
+        "lower_bound": 52914.0,
+        "upper_bound": 52914.0,
+        "best": {
+          "candidate_ids": [
+            "b0084-c000001",
+            "b0109-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 84,
+              "bay_id": 2,
+              "x": 100,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 16,
+              "exit": 31
+            },
+            {
+              "block_id": 109,
+              "bay_id": 2,
+              "x": 108,
+              "y": 9,
+              "orientation_index": 0,
+              "entry": 40,
+              "exit": 52
+            }
+          ],
+          "objective": {
+            "total": 52914.0,
+            "tardiness": 0.0,
+            "imbalance": 57.0,
+            "preference_loss": 88.0
+          },
+          "state_sha256": "a2711f0004cccd43e4d4a6e20c653580b6885eab7a2c52ad5c94af239b3f8e64"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C01",
+        "instance_id": "final_practice/prob_15",
+        "case_manifest_file_sha256": "df7c8a19faf87ce3a34a469d8622a0bcaf25d5f03d864a0197ff06cfd3ce2e21",
+        "candidate_set_file_sha256": "0405909616538eafc35bc7abb844d3284c4f025c0f620b28b6d688344ddbb438",
+        "model_payload_sha256": "e3992b2810561d31e1209cfd63d2902db812d34c2452f430f8d17c0b25d77602",
+        "result_payload_sha256": "b84b143610e611e947d2e046c63f71f2f93c3f720ba27a450db9eb30e4f3c116"
+      },
+      "certified_difference_merge_minus_full": 0.0,
+      "guaranteed_difference_lower_bound": 0.0,
+      "certificate_bundle": {
+        "case_id": "G5C01",
+        "instance_id": "final_practice/prob_15",
+        "witness_id": "g4__final_practice__prob_15__s31001__b001__p0092__26eebc101928",
+        "case_manifest_file_sha256": "df7c8a19faf87ce3a34a469d8622a0bcaf25d5f03d864a0197ff06cfd3ce2e21",
+        "candidate_set_file_sha256": "0405909616538eafc35bc7abb844d3284c4f025c0f620b28b6d688344ddbb438",
+        "full_model_sha256": "60cb7a386ea4032fc8e18eb7165e2a45547e2affeb436ece31c927df140934de",
+        "merge_model_sha256": "e3992b2810561d31e1209cfd63d2902db812d34c2452f430f8d17c0b25d77602",
+        "full_certificate_sha256": "cfa0c3faa723a769186df10d575fa037afa88c9e002568026bb851083e2e4001",
+        "merge_certificate_sha256": "4825adf52b0ae5065571cbcbf87a14d8195936894c896c2a7b67e3aa39b41949"
+      },
+      "certificate_bundle_sha256": "c79ffa5c325bc60508e40f6dacefaeee3bbac6aa0fd9a456640dafa12dfdb3e5"
+    },
+    {
+      "case_id": "G5C02",
+      "instance_id": "final_practice/prob_18",
+      "witness_id": "g4__final_practice__prob_18__s31001__b006__p0094__0ff7e57937e4",
+      "full": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "full",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 199.4052393,
+        "cartesian_combination_count": 403332,
+        "enumerated_combination_count": 403332,
+        "feasible_combination_count": 174533,
+        "infeasible_combination_count": 228799,
+        "lower_bound": 1605.0,
+        "upper_bound": 1605.0,
+        "best": {
+          "candidate_ids": [
+            "b0032-c000001",
+            "b0124-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 32,
+              "bay_id": 1,
+              "x": 4,
+              "y": 6,
+              "orientation_index": 0,
+              "entry": 1,
+              "exit": 12
+            },
+            {
+              "block_id": 124,
+              "bay_id": 1,
+              "x": 7,
+              "y": 10,
+              "orientation_index": 0,
+              "entry": 19,
+              "exit": 37
+            }
+          ],
+          "objective": {
+            "total": 1605.0,
+            "tardiness": 0.0,
+            "imbalance": 321.0,
+            "preference_loss": 0.0
+          },
+          "state_sha256": "04e9276abc716cc827ced239c2b9d58a80db5c32478e480a510b68e0ca564689"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C02",
+        "instance_id": "final_practice/prob_18",
+        "case_manifest_file_sha256": "72852c78eb18f4a9f6830ef91ad8f02280d41d936f0dfaefe080d0a124c131e0",
+        "candidate_set_file_sha256": "71449a91c06bc730e784ce60a6fd9611dc65c2524e78f3a663f6294c7a427570",
+        "model_payload_sha256": "30607ce460b85ec6008fc7d2246bf32292a98fec67ed4b021b3df4b05dd25a86",
+        "result_payload_sha256": "02215c493e557e15d542baca23a9c7e52d7b6247b96227d090395a1a7bdf096b"
+      },
+      "merge": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "merge",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 148.1074519,
+        "cartesian_combination_count": 403332,
+        "enumerated_combination_count": 403332,
+        "feasible_combination_count": 150222,
+        "infeasible_combination_count": 253110,
+        "lower_bound": 1605.0,
+        "upper_bound": 1605.0,
+        "best": {
+          "candidate_ids": [
+            "b0032-c000001",
+            "b0124-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 32,
+              "bay_id": 1,
+              "x": 4,
+              "y": 6,
+              "orientation_index": 0,
+              "entry": 1,
+              "exit": 12
+            },
+            {
+              "block_id": 124,
+              "bay_id": 1,
+              "x": 7,
+              "y": 10,
+              "orientation_index": 0,
+              "entry": 19,
+              "exit": 37
+            }
+          ],
+          "objective": {
+            "total": 1605.0,
+            "tardiness": 0.0,
+            "imbalance": 321.0,
+            "preference_loss": 0.0
+          },
+          "state_sha256": "04e9276abc716cc827ced239c2b9d58a80db5c32478e480a510b68e0ca564689"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C02",
+        "instance_id": "final_practice/prob_18",
+        "case_manifest_file_sha256": "72852c78eb18f4a9f6830ef91ad8f02280d41d936f0dfaefe080d0a124c131e0",
+        "candidate_set_file_sha256": "71449a91c06bc730e784ce60a6fd9611dc65c2524e78f3a663f6294c7a427570",
+        "model_payload_sha256": "31f731bad2c09b3b01b91220f5afd2d351cf85f79b61262e764737675ddafb65",
+        "result_payload_sha256": "6825742122b8151bc66ec388225aec1a205f0f6046a8fa1ac6c0e0562a2e8bba"
+      },
+      "certified_difference_merge_minus_full": 0.0,
+      "guaranteed_difference_lower_bound": 0.0,
+      "certificate_bundle": {
+        "case_id": "G5C02",
+        "instance_id": "final_practice/prob_18",
+        "witness_id": "g4__final_practice__prob_18__s31001__b006__p0094__0ff7e57937e4",
+        "case_manifest_file_sha256": "72852c78eb18f4a9f6830ef91ad8f02280d41d936f0dfaefe080d0a124c131e0",
+        "candidate_set_file_sha256": "71449a91c06bc730e784ce60a6fd9611dc65c2524e78f3a663f6294c7a427570",
+        "full_model_sha256": "30607ce460b85ec6008fc7d2246bf32292a98fec67ed4b021b3df4b05dd25a86",
+        "merge_model_sha256": "31f731bad2c09b3b01b91220f5afd2d351cf85f79b61262e764737675ddafb65",
+        "full_certificate_sha256": "0b9151341c4cc495a603d2e97fc82a25937b5a7f5c9e3a0343b8e91d2cd6990d",
+        "merge_certificate_sha256": "4260ca6e27e4485d6d8273189b193acd0bafc9bcb82abceb98d17b98d578592c"
+      },
+      "certificate_bundle_sha256": "9394e741b1662487f3345204d6ddeb69606b20dd67a7c8d82590afde9671fd6d"
+    },
+    {
+      "case_id": "G5C03",
+      "instance_id": "final_practice/prob_23",
+      "witness_id": "g4__final_practice__prob_23__s31001__b003__p0244__7b4d98f87810",
+      "full": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "full",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 86.5605787,
+        "cartesian_combination_count": 376200,
+        "enumerated_combination_count": 376200,
+        "feasible_combination_count": 333476,
+        "infeasible_combination_count": 42724,
+        "lower_bound": 63049.0,
+        "upper_bound": 63049.0,
+        "best": {
+          "candidate_ids": [
+            "b0174-c000001",
+            "b0234-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 174,
+              "bay_id": 2,
+              "x": 48,
+              "y": 7,
+              "orientation_index": 0,
+              "entry": 15,
+              "exit": 25
+            },
+            {
+              "block_id": 234,
+              "bay_id": 2,
+              "x": 32,
+              "y": 14,
+              "orientation_index": 1,
+              "entry": 9,
+              "exit": 21
+            }
+          ],
+          "objective": {
+            "total": 63049.0,
+            "tardiness": 0.0,
+            "imbalance": 183.0,
+            "preference_loss": 125.0
+          },
+          "state_sha256": "1451a6263656a61e2f49af8fae79cdb168b796f4cbbe7ccb36e72c7890187cf6"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C03",
+        "instance_id": "final_practice/prob_23",
+        "case_manifest_file_sha256": "8a2f8319469350d2669a94c94f39a56c080cb4366d9513eaaa467770867650bf",
+        "candidate_set_file_sha256": "1aff69fdbd1e9b9ab3dae22616e39b64bfa2fa7276b1b0e189d0ed6d601bfb14",
+        "model_payload_sha256": "ea0a32ab836fa735cc1e8fecfc4e523dd88edff48a92dcf6a293b05dcf8cd9fd",
+        "result_payload_sha256": "8f26bfdace614dd7ebc43a06176f2cc4ee4829752e7fb2302f9fea739cb4f3a1"
+      },
+      "merge": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "merge",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 71.5482569,
+        "cartesian_combination_count": 376200,
+        "enumerated_combination_count": 376200,
+        "feasible_combination_count": 324792,
+        "infeasible_combination_count": 51408,
+        "lower_bound": 63049.0,
+        "upper_bound": 63049.0,
+        "best": {
+          "candidate_ids": [
+            "b0174-c000001",
+            "b0234-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 174,
+              "bay_id": 2,
+              "x": 48,
+              "y": 7,
+              "orientation_index": 0,
+              "entry": 15,
+              "exit": 25
+            },
+            {
+              "block_id": 234,
+              "bay_id": 2,
+              "x": 32,
+              "y": 14,
+              "orientation_index": 1,
+              "entry": 9,
+              "exit": 21
+            }
+          ],
+          "objective": {
+            "total": 63049.0,
+            "tardiness": 0.0,
+            "imbalance": 183.0,
+            "preference_loss": 125.0
+          },
+          "state_sha256": "1451a6263656a61e2f49af8fae79cdb168b796f4cbbe7ccb36e72c7890187cf6"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C03",
+        "instance_id": "final_practice/prob_23",
+        "case_manifest_file_sha256": "8a2f8319469350d2669a94c94f39a56c080cb4366d9513eaaa467770867650bf",
+        "candidate_set_file_sha256": "1aff69fdbd1e9b9ab3dae22616e39b64bfa2fa7276b1b0e189d0ed6d601bfb14",
+        "model_payload_sha256": "925f7c9fd4be2e163d7adb6e73b8e07d93657e9c16b496bf7e0c8a56ae840504",
+        "result_payload_sha256": "01ae3bec99973e46120172ae56df71fc55f58a130a091e3619da16cfc371a963"
+      },
+      "certified_difference_merge_minus_full": 0.0,
+      "guaranteed_difference_lower_bound": 0.0,
+      "certificate_bundle": {
+        "case_id": "G5C03",
+        "instance_id": "final_practice/prob_23",
+        "witness_id": "g4__final_practice__prob_23__s31001__b003__p0244__7b4d98f87810",
+        "case_manifest_file_sha256": "8a2f8319469350d2669a94c94f39a56c080cb4366d9513eaaa467770867650bf",
+        "candidate_set_file_sha256": "1aff69fdbd1e9b9ab3dae22616e39b64bfa2fa7276b1b0e189d0ed6d601bfb14",
+        "full_model_sha256": "ea0a32ab836fa735cc1e8fecfc4e523dd88edff48a92dcf6a293b05dcf8cd9fd",
+        "merge_model_sha256": "925f7c9fd4be2e163d7adb6e73b8e07d93657e9c16b496bf7e0c8a56ae840504",
+        "full_certificate_sha256": "739c1ace1b05dd71d8e34b56b59b81defd44e9b4eb7946e5140a3d5dd5fc2ce2",
+        "merge_certificate_sha256": "b1acacbb848980a5d3ce020c60e1ebf10e081ef5f0476ab942e83585cea65d2b"
+      },
+      "certificate_bundle_sha256": "853f9bbb33c78c4b8c2f0b8954e9e3e8b2ee83d9cb736c8c1fead7e26b04c1ec"
+    },
+    {
+      "case_id": "G5C04",
+      "instance_id": "final_practice/prob_31",
+      "witness_id": "g4__final_practice__prob_31__s31001__b001__p0053__f3f9f1e59737",
+      "full": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "full",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 69.1848115,
+        "cartesian_combination_count": 259584,
+        "enumerated_combination_count": 259584,
+        "feasible_combination_count": 207130,
+        "infeasible_combination_count": 52454,
+        "lower_bound": 9540.0,
+        "upper_bound": 9540.0,
+        "best": {
+          "candidate_ids": [
+            "b0055-c000001",
+            "b0067-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 55,
+              "bay_id": 1,
+              "x": 52,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 25,
+              "exit": 39
+            },
+            {
+              "block_id": 67,
+              "bay_id": 1,
+              "x": 41,
+              "y": 19,
+              "orientation_index": 0,
+              "entry": 33,
+              "exit": 43
+            }
+          ],
+          "objective": {
+            "total": 9540.0,
+            "tardiness": 0.0,
+            "imbalance": 24.0,
+            "preference_loss": 62.0
+          },
+          "state_sha256": "8269da6517d9b4c6478c72b13ec5b458e91789c48d52fc3a2a2b20c6149cba50"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C04",
+        "instance_id": "final_practice/prob_31",
+        "case_manifest_file_sha256": "f2235beca953d3746508461a303c3fd2dda78e332a9e2fd997db5e9b193fa4b4",
+        "candidate_set_file_sha256": "244349d21de00180634564ad356f33a758fb251fae0b3e0ef09c5fb99b715197",
+        "model_payload_sha256": "67dcbf39121e602bb6ad69be4fec4f3476cef649c7185470a1740feee9594df0",
+        "result_payload_sha256": "ad95a24d3b141e261b9383ad5e77dee7eb93725a1bc381f41ca8e88e2afffa79"
+      },
+      "merge": {
+        "schema_version": 1,
+        "solver": "deterministic complete-state exhaustive enumerator",
+        "solver_version": "storm_g5_exact_v1",
+        "representation": "merge",
+        "complete_state_predicate": "ReferenceEvaluator.validate_base(LogicalState(all retained assignments))",
+        "objective_scope": "official objective restricted to retained blocks; original bays and weights",
+        "status": "OPTIMAL",
+        "complete_enumeration": true,
+        "time_limit_s": 7200.0,
+        "solve_time_s": 56.1211817,
+        "cartesian_combination_count": 259584,
+        "enumerated_combination_count": 259584,
+        "feasible_combination_count": 203575,
+        "infeasible_combination_count": 56009,
+        "lower_bound": 9540.0,
+        "upper_bound": 9540.0,
+        "best": {
+          "candidate_ids": [
+            "b0055-c000001",
+            "b0067-c000001"
+          ],
+          "assignments": [
+            {
+              "block_id": 55,
+              "bay_id": 1,
+              "x": 52,
+              "y": 8,
+              "orientation_index": 0,
+              "entry": 25,
+              "exit": 39
+            },
+            {
+              "block_id": 67,
+              "bay_id": 1,
+              "x": 41,
+              "y": 19,
+              "orientation_index": 0,
+              "entry": 33,
+              "exit": 43
+            }
+          ],
+          "objective": {
+            "total": 9540.0,
+            "tardiness": 0.0,
+            "imbalance": 24.0,
+            "preference_loss": 62.0
+          },
+          "state_sha256": "8269da6517d9b4c6478c72b13ec5b458e91789c48d52fc3a2a2b20c6149cba50"
+        },
+        "optimality_rule": "OPTIMAL only after every Cartesian combination has been evaluated as a complete state; then lower_bound=upper_bound=best objective",
+        "infeasible_rule": "INFEASIBLE only after exhaustive coverage with no feasible complete state",
+        "timeout_rule": "A timed-out case is not replaced; lower bound is NA and any incumbent is reported only as an upper bound",
+        "case_id": "G5C04",
+        "instance_id": "final_practice/prob_31",
+        "case_manifest_file_sha256": "f2235beca953d3746508461a303c3fd2dda78e332a9e2fd997db5e9b193fa4b4",
+        "candidate_set_file_sha256": "244349d21de00180634564ad356f33a758fb251fae0b3e0ef09c5fb99b715197",
+        "model_payload_sha256": "24ed91284b01d146e07e957cf96ff4c41f8a3ff816a8dd561ada6d03fca5ff55",
+        "result_payload_sha256": "064cf77cd548aa4250410b07f56e664fb551ba23ef5a331ff3cc4e6274ddc96b"
+      },
+      "certified_difference_merge_minus_full": 0.0,
+      "guaranteed_difference_lower_bound": 0.0,
+      "certificate_bundle": {
+        "case_id": "G5C04",
+        "instance_id": "final_practice/prob_31",
+        "witness_id": "g4__final_practice__prob_31__s31001__b001__p0053__f3f9f1e59737",
+        "case_manifest_file_sha256": "f2235beca953d3746508461a303c3fd2dda78e332a9e2fd997db5e9b193fa4b4",
+        "candidate_set_file_sha256": "244349d21de00180634564ad356f33a758fb251fae0b3e0ef09c5fb99b715197",
+        "full_model_sha256": "67dcbf39121e602bb6ad69be4fec4f3476cef649c7185470a1740feee9594df0",
+        "merge_model_sha256": "24ed91284b01d146e07e957cf96ff4c41f8a3ff816a8dd561ada6d03fca5ff55",
+        "full_certificate_sha256": "596be4964761229d44a9fcab6f4d05526d4a80052c9f9349853f2994444d5506",
+        "merge_certificate_sha256": "4db58d4dd124b2a894ddb85457440bb9efb0c2b638d626802e8b1f584287e576"
+      },
+      "certificate_bundle_sha256": "3c5d56082a4df3299935e55c18546f5d511509a9516d1282179c51489f8dccfc"
+    }
+  ],
+  "freeze_manifest_sha256": "7461f8ee43b2fd82c455be9f098188911d30718e965d53e8381210dbf8e5aa36",
+  "preobjective_audit_sha256": "13223b39b999993e7647bb9b71995cea50b8de0d3c4fb156750e134a8bb7ed0a",
+  "table4_sha256": "687b0b279675033905f44db5e2466ee1e7190a4720dbed1267d62c8253b6bccc",
+  "generated_utc": "2026-11-10T17:25:00.482356+00:00",
+  "summary_payload_sha256": "275db027bf4906ba5b254fa2d27534b9b332bc264a714b620e286e664c6c2a47"
+}

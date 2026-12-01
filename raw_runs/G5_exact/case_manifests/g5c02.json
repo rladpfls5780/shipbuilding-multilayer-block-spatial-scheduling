@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "builder_version": "g5_case_builder_v1",
+  "case_id": "G5C02",
+  "instance_id": "final_practice/prob_18",
+  "witness_id": "g4__final_practice__prob_18__s31001__b006__p0094__0ff7e57937e4",
+  "witness_search_seed": 31001,
+  "witness_base_state_id": "b006",
+  "witness_proposal_stream_index": 94,
+  "witness_candidate_block_id": 32,
+  "direct_blocker_ids": [
+    124
+  ],
+  "closure_seed_ids": [
+    32,
+    124
+  ],
+  "retained_block_ids": [
+    32,
+    124
+  ],
+  "retained_block_count": 2,
+  "closure_rule": "proposal plus every block explicitly named by the Merge raw reject cause/evidence, followed by undirected transitive predecessor/successor closure over Full accepted same-day DAG edges",
+  "closure_evidence": {
+    "merge_direct": [
+      {
+        "source": "merge.raw_polygon.cause",
+        "block_ids": [
+          32,
+          124
+        ]
+      }
+    ],
+    "full_event_edges": []
+  },
+  "candidate_set_payload_sha256": "f945a116a3415962874b0fa4857ad718f4e77c4869c5d6149fce75a45a364cec",
+  "candidate_placement_count": 1897,
+  "cartesian_combination_count": 403332,
+  "candidate_count_by_block": {
+    "32": 1653,
+    "124": 244
+  },
+  "restricted_subproblem_scope": "The exact result applies only to this retained block set and its frozen finite candidate set, not to the original full instance.",
+  "instance_path": "instances/final_practice/prob_18.json",
+  "instance_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+  "witness_certificate_path": "runs/gates/G4/certificates/g4__final_practice__prob_18__s31001__b006__p0094__0ff7e57937e4.json",
+  "witness_certificate_sha256": "a0a629e7ce92b30a3d379600b02fca2a7c0c7a5c00eec07cd4f12a620594b4d7",
+  "candidate_set_path": "candidate_sets/g5c02.json",
+  "candidate_set_file_sha256": "71449a91c06bc730e784ce60a6fd9611dc65c2524e78f3a663f6294c7a427570",
+  "candidate_generator_sha256": "4af44684941c91f52e468428feb098a9c7c5b93896c57b2085b11854a38f6f8a",
+  "witness_selection_rule": "minimum (search_seed, numeric base_state, proposal_stream_index, witness_id)",
+  "instance_order_rule": "UTF-8 bytewise lexicographic instance ID",
+  "model_files": {
+    "full": {
+      "path": "models/g5c02_full.json",
+      "file_sha256": "5991a37160cef5cecf8bbfa0da77e8680fd3a8a481f7b5f065bc2057886a65cc",
+      "model_payload_sha256": "30607ce460b85ec6008fc7d2246bf32292a98fec67ed4b021b3df4b05dd25a86"
+    },
+    "merge": {
+      "path": "models/g5c02_merge.json",
+      "file_sha256": "ebc57148f9bf3ed7eec90ad8753317627a9b1e7f10f4c8c21844a96df9293616",
+      "model_payload_sha256": "31f731bad2c09b3b01b91220f5afd2d351cf85f79b61262e764737675ddafb65"
+    }
+  },
+  "full_model_sha256": "30607ce460b85ec6008fc7d2246bf32292a98fec67ed4b021b3df4b05dd25a86",
+  "merge_model_sha256": "31f731bad2c09b3b01b91220f5afd2d351cf85f79b61262e764737675ddafb65",
+  "solver": "deterministic complete-state exhaustive enumerator",
+  "solver_version": "storm_g5_exact_v1",
+  "solver_code_sha256": "7c8b5b5f23a28b91fc09acdd06e1aa5a4267138c9b96687c84f2f23588d53d4f",
+  "time_limit_s": 7200,
+  "certificate_rule": "OPTIMAL or INFEASIBLE requires evaluating every Cartesian combination under the complete-state predicate",
+  "objective_source_sha256": "fc1c5a710e0be08601431456fd00537523ebab069760a7327c735d53b013facb",
+  "reference_source_sha256": "972a9388a8ef1af6dedab04f79bb35252cd1998063fc56112efb618786e50e72",
+  "case_payload_sha256": "aa842e560b9aaf4a202642d67cb1dc0a9cc4bc8a508b225476398a52e35c5667"
+}

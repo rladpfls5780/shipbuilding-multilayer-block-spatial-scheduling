@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "amendment_id": "G7R1-20261112",
+  "status": "APPROVED_PRE_INITIALIZATION",
+  "old_gate_path": "runs/gates/G7",
+  "new_gate_path": "runs/gates/G7R1",
+  "old_pre_run_manifest_path": "runs/gates/G7/g7_pre_run_manifest.json",
+  "old_pre_run_manifest_sha256": "6e003d2b91569506d3ea488fa3ea4f03f6c70508c951d27321d8cec387d32b39",
+  "source_snapshot_path": "runs/gates/G7/revision0_source_snapshot",
+  "changed_frozen_sources": {
+    "implementation/storm_search/candidates.py": {
+      "old_sha256": "ff271ef3f66b120d2fffee4106b5f64888d1732e71751ec11c2d0744649e1c8f",
+      "new_sha256": "db58d3b6050974e79f0c164cbc6709a8b37ea38b9bbc9e1439bf27c2aedc7236",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/candidates.py"
+    }
+  },
+  "settings": {
+    "original_path": "runs/gates/G4B/g4b_settings.json",
+    "original_sha256": "300b85b882595b7152983aad75157ad5b8fa975d2eb39aca8863c31bcfee91a3",
+    "revised_path": "runs/gates/G7R1/g7r1_settings.json",
+    "revised_sha256": "9f3a6278754c5276d1f8043987973b39530dbe3b9d0005a39f5d12bfa92836dc",
+    "changed_fields": [
+      "candidate_pool.horizon"
+    ]
+  },
+  "horizon_rule": "max_release_time + sum_processing_times",
+  "amendment_document_path": "PROTOCOL_AMENDMENT_20261112.md",
+  "amendment_document_sha256": "3bba1623f88d4db83e7b8f945ba13e28d9079e0da70c54923407236b0da2ffaf",
+  "source_delta": {
+    "g8_worker.py": {
+      "old_sha256": "0a9e94a9bacdbbdc2576e29c5300d24b793dc701cfcac937d8d860930508fdf2",
+      "new_sha256": "19976c85ac035487808b573497c313be79e3517824f5dcb9bb6142e4600a3621",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/g8_worker.py"
+    },
+    "implementation/storm_search/calendar.py": {
+      "old_sha256": null,
+      "new_sha256": "c4e0b3ef750bfe596a63fdfc7cbeb7456fc539d81699dcd559e934a14b279550",
+      "change_kind": "added"
+    },
+    "implementation/storm_search/candidates.py": {
+      "old_sha256": "ff271ef3f66b120d2fffee4106b5f64888d1732e71751ec11c2d0744649e1c8f",
+      "new_sha256": "db58d3b6050974e79f0c164cbc6709a8b37ea38b9bbc9e1439bf27c2aedc7236",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/candidates.py"
+    },
+    "implementation/storm_search/g7_adapter.py": {
+      "old_sha256": "b12024b44f5ff92eb14a1d7c430fd00f550a74af9255ed03f10716113effad72",
+      "new_sha256": "de1ce9e8f2103be8334a72a159727bf355e83a2238a67860e701ac0ea5835356",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/g7_adapter.py"
+    },
+    "implementation/storm_search/g7_bundle.py": {
+      "old_sha256": "66981de0c951b0601d66ba319bd940ca99f0378a36c801e2a47dbca666ab5c85",
+      "new_sha256": "3d98fe9ee928e9afdea4fc110afd758f3b0293cce67bc120a3329e8aec376726",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/g7_bundle.py"
+    },
+    "implementation/storm_search/g7_initial.py": {
+      "old_sha256": "e8a69e2bdda177b91c16c1b6b3440bb28dc0734cc1347ef5dea7e55d02019b55",
+      "new_sha256": "8a7db7c3e10dfe12eff2ea8af233115684bacbde155417b4ba2b43906d4b24df",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/g7_initial.py"
+    },
+    "implementation/storm_search/g7_runtime.py": {
+      "old_sha256": "5701e4d681a7706dbbff143a0b1c87e04d58db9e6360c6bad6124213d0e0a8ca",
+      "new_sha256": "42f14cfab669f8dc2b3145a0c846aeda15144b7e63ab161c862d819cfb8f658b",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/implementation/storm_search/g7_runtime.py"
+    },
+    "implementation/storm_search/input_contract.py": {
+      "old_sha256": null,
+      "new_sha256": "6d7babfa57edd26c7a75f43f7ddd7cb19243223c0e6cacb68ad15ae2413c87b0",
+      "change_kind": "added"
+    },
+    "prepare_g7_bundle.py": {
+      "old_sha256": "a5e902a1a93588ecf2f43f659953342eb5e603352570332fb9e0015059295a6c",
+      "new_sha256": "fa53ed4f69efb4ed9ce143e7fcc25f305d0bc7b552238be5efec3d1f6dd88852",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/prepare_g7_bundle.py"
+    },
+    "run_g8_optimization.py": {
+      "old_sha256": "ab90a1ec82419bd267bf77299fc3cb5a4ce7233b6c17095cf5fd81e23f69cc82",
+      "new_sha256": "a7138bc82f001c2cb631797c792519c2737a055e6a9a4575ad016f48db02498c",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/run_g8_optimization.py"
+    },
+    "tests/test_calendar_horizon.py": {
+      "old_sha256": null,
+      "new_sha256": "d451b91190fc91e1ce83ad9e6e9a14ec13b453870e92c2f84d357b5ea4741f18",
+      "change_kind": "added"
+    },
+    "tests/test_definition_alignment.py": {
+      "old_sha256": null,
+      "new_sha256": "9c345dc361196ec4e9ce4d168482dd9f7a36dac01a138e5236cc99f074f9aa84",
+      "change_kind": "added"
+    },
+    "tests/test_g7_adapter.py": {
+      "old_sha256": "d8e4b4fe1de641dea49b1c34f1300576df592f42c796f47b304b74c66d501f74",
+      "new_sha256": "7e45e28df44c4e69a28c5a8511579fe26168e43381ebe9b38dd73a671d1f0441",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g7_adapter.py"
+    },
+    "tests/test_g7_bundle.py": {
+      "old_sha256": "6a4b2870875dd08b53c8c539bdff466d1eec68d893150306111e50c9117aef30",
+      "new_sha256": "b804966fb185df7faa5ed67d9a31c9d7f30b8251543a7ca916a1dcd290930acf",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g7_bundle.py"
+    },
+    "tests/test_g7_initial.py": {
+      "old_sha256": "2c7e0cc2949ca91e6b8ae2a69ae054ca45313c2598c6948fbb01b57eeff5c1f8",
+      "new_sha256": "0eecc170193625ea9eaba4fa215bcbb05586fbd3f1968da2327fe922373322e2",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g7_initial.py"
+    },
+    "tests/test_g7_preparation.py": {
+      "old_sha256": "0c1b23f01aba7862dbc0687c5c0e9d377f99b09ae17c92e4c3eaceab0ed2090f",
+      "new_sha256": "badd1b1335aa63d7619a2098990da50d77d151aaeb91305f97a611e7fc1df125",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g7_preparation.py"
+    },
+    "tests/test_g7_runtime.py": {
+      "old_sha256": "3e1b26a8a331fe2c3a32f94e9bcd81952f5240c736f9faee6d7f50117496f163",
+      "new_sha256": "d8ea563c0097a56889f439e425eb6829a20913fce94eb60da58d0ce385a9b266",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g7_runtime.py"
+    },
+    "tests/test_g8_controller.py": {
+      "old_sha256": "bbeca660d16cef0b6c3ae78a993d337882869492205da219b8c06c1df5271d1f",
+      "new_sha256": "8921420c7cb8e6922267c92da41358954763487bf3312a258d9eddf9bac80f34",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g8_controller.py"
+    },
+    "tests/test_g8_worker.py": {
+      "old_sha256": "f183d45d88ba6e169f873cdf7ff6b13789659f9c78ef79b895145661317d120c",
+      "new_sha256": "da8209498b1ffc3eab4da116661ed9933e7f1b336331916ea5d0d5e2975e622b",
+      "change_kind": "modified",
+      "snapshot_path": "runs/gates/G7/revision0_source_snapshot/tests/test_g8_worker.py"
+    },
+    "tests/test_input_contract.py": {
+      "old_sha256": null,
+      "new_sha256": "0f5187bc2eadb592d73659a518b121576ae2c230fc4761e51c08461332316da2",
+      "change_kind": "added"
+    }
+  },
+  "source_delta_scope": "All added or modified active Python sources/tests relative to original G7 pre-run inventory; current complete inventory is also bound by the new G7R1 pre-run manifest.",
+  "proof_sha256": "ee4549d173c7c27376d94cee51ac49636d4f48b759067adeac2ce5750302acf7",
+  "mechanical_recheck": {
+    "path": "runs/gates/G7R1/g4b_mechanical_recheck.json",
+    "sha256": "9417547782f7f7be647fe8606b8c7c45b580d03142c2c00cc2ecd49c8d66915a",
+    "candidate_source_sha256": "db58d3b6050974e79f0c164cbc6709a8b37ea38b9bbc9e1439bf27c2aedc7236",
+    "pass_count": 21,
+    "analysis_objectives_used": false
+  }
+}

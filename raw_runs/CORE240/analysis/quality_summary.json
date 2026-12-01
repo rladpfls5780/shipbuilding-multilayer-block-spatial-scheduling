@@ -1,0 +1,78 @@
+{
+  "descriptive_ab_t": {
+    "median": -0.0866939321920056,
+    "n_instances": 16,
+    "negative": 11,
+    "positive": 1,
+    "q1": -0.13345889167229716,
+    "q3": 0.0,
+    "tie": 4
+  },
+  "descriptive_ac_4t": {
+    "median": 3.2607707389436085,
+    "n_instances": 16,
+    "negative": 0,
+    "positive": 16,
+    "q1": 1.5443279841720379,
+    "q3": 4.313295439102302,
+    "tie": 0
+  },
+  "descriptive_delta_time": {
+    "median": 0.0,
+    "n_instances": 16,
+    "negative": 6,
+    "positive": 7,
+    "q1": -0.22726307482700342,
+    "q3": 0.299080614099368,
+    "tie": 3
+  },
+  "primary_ab_4t": {
+    "clopper_pearson_95_high": 0.8233889100178845,
+    "clopper_pearson_95_low": 0.28860940003830743,
+    "exact_sign_test_p": 0.79052734375,
+    "full_win_fraction_among_non_ties": 0.5714285714285714,
+    "median": 0.005915430286479577,
+    "n_instances": 16,
+    "negative": 6,
+    "non_ties": 14,
+    "positive": 8,
+    "q1": -0.32347504268849836,
+    "q3": 0.25540873370483297,
+    "tie": 2
+  },
+  "primary_components": {
+    "imbalance": {
+      "median": 0.0,
+      "median_a_raw": 2732.5,
+      "median_b_raw": 2732.5,
+      "n_instances": 16,
+      "negative": 3,
+      "positive": 2,
+      "q1": 0.0,
+      "q3": 0.0,
+      "tie": 11
+    },
+    "preference_loss": {
+      "median": 0.0,
+      "median_a_raw": 7126.0,
+      "median_b_raw": 7124.5,
+      "n_instances": 16,
+      "negative": 1,
+      "positive": 4,
+      "q1": 0.0,
+      "q3": 0.0029891791713995337,
+      "tie": 11
+    },
+    "tardiness": {
+      "median": 0.0,
+      "median_a_raw": 2586.5,
+      "median_b_raw": 2577.0,
+      "n_instances": 16,
+      "negative": 6,
+      "positive": 4,
+      "q1": -0.3511573671675992,
+      "q3": 0.003484077764615706,
+      "tie": 6
+    }
+  }
+}

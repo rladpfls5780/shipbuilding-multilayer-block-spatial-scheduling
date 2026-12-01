@@ -1,0 +1,12 @@
+measure,comparison,n,median,q1,q3,unit,source
+decision_mismatches,accelerated vs full-state reconstruction,4763,0,0,0,events,core400_equivalence.json
+checking_speedup,Full,16,23.29681804289727,19.216318255483728,27.35764520094081,ratio,speed_by_instance.csv
+checking_speedup,Merge,16,12.867246611709536,10.77677836002568,14.855510849096147,ratio,speed_by_instance.csv
+Full/Merge checking cost,full-state reconstruction,16,1.8293843639305494,1.7987425247958273,1.8951928430584442,ratio,speed_by_instance.csv
+Full/Merge checking cost,accelerated,16,1.0680927814388408,1.0209199589348237,1.122584990181696,ratio,speed_by_instance.csv
+Full-Merge checking time,full-state reconstruction,16,200.49903169999996,174.80141344999998,277.7876359,seconds,speed_by_instance.csv
+Full-Merge checking time,accelerated,16,1.1688533000000003,0.3539394250000014,2.3500576750000013,seconds,speed_by_instance.csv
+completed ALNS iterations,A: Full + accelerated,16,569.0,491.0,613.25,iterations,verified_4t_runs.csv
+completed ALNS iterations,C: Full + reconstruction,16,8.5,6.0,11.0,iterations,verified_4t_runs.csv
+completed feasibility checks,A: Full + accelerated,16,513724.0,425741.5,566935.0,checks,verified_4t_runs.csv
+completed feasibility checks,C: Full + reconstruction,16,6934.5,6464.25,8245.25,checks,verified_4t_runs.csv

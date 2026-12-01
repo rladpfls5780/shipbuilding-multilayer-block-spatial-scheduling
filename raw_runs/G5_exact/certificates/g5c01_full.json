@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "case_id": "G5C01",
+  "representation": "full",
+  "restricted_subproblem_only": true,
+  "case_manifest_file_sha256": "df7c8a19faf87ce3a34a469d8622a0bcaf25d5f03d864a0197ff06cfd3ce2e21",
+  "candidate_set_file_sha256": "0405909616538eafc35bc7abb844d3284c4f025c0f620b28b6d688344ddbb438",
+  "model_payload_sha256": "60cb7a386ea4032fc8e18eb7165e2a45547e2affeb436ece31c927df140934de",
+  "coverage": {
+    "cartesian_combination_count": 47520,
+    "enumerated_combination_count": 47520,
+    "complete": true
+  },
+  "status": "OPTIMAL",
+  "lower_bound": 52914.0,
+  "upper_bound": 52914.0,
+  "best": {
+    "candidate_ids": [
+      "b0084-c000001",
+      "b0109-c000001"
+    ],
+    "assignments": [
+      {
+        "block_id": 84,
+        "bay_id": 2,
+        "x": 100,
+        "y": 8,
+        "orientation_index": 0,
+        "entry": 16,
+        "exit": 31
+      },
+      {
+        "block_id": 109,
+        "bay_id": 2,
+        "x": 108,
+        "y": 9,
+        "orientation_index": 0,
+        "entry": 40,
+        "exit": 52
+      }
+    ],
+    "objective": {
+      "total": 52914.0,
+      "tardiness": 0.0,
+      "imbalance": 57.0,
+      "preference_loss": 88.0
+    },
+    "state_sha256": "a2711f0004cccd43e4d4a6e20c653580b6885eab7a2c52ad5c94af239b3f8e64"
+  },
+  "result_payload_sha256": "189733afd6d81aac9282a7920b94268849cb4d2f8f316b503fb51809622a179e",
+  "certificate_payload_sha256": "43f1961d7d973ce758048903637c03668dbfe0950c46e55ccc8a2d9053133112"
+}

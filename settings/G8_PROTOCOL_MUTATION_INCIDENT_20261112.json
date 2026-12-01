@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "incident_id": "G8_PROTOCOL_MUTATION_20261112",
+  "status": "ABORTED_PROTOCOL_MUTATION",
+  "analysis_use": "FORBIDDEN",
+  "first_controller_started_utc": "2026-11-12T03:42:24.9566129Z",
+  "fatal_attempt_started_utc": "2026-11-12T07:34:04.937646Z",
+  "mutating_file_created_utc": "2026-11-12T07:37:11Z",
+  "fatal_attempt_finished_utc": "2026-11-12T07:42:08.402898Z",
+  "first_controller_finished_utc": "2026-11-12T07:42:24.729752Z",
+  "cause": {
+    "type": "operator_protocol_mutation",
+    "file_at_failure": "tests/test_g9_analysis.py",
+    "restored_location": "g9_preanalysis_tests/test_g9_analysis.py",
+    "restored_file_sha256": "a35962150bdca0f10331930b621263b78d1bc9b9b52b2d8b60a8fc8787aebada",
+    "postflight_error": "G7 source inventory is incomplete or changed"
+  },
+  "first_batch": {
+    "attempt_count": 37,
+    "completed_count": 36,
+    "fatal_count": 1,
+    "fatal_attempt_id": "final_practice-prob_15-s1109-merge_m2__attempt01",
+    "fatal_phase": "postflight",
+    "summary_sha256": "d2dfdec5c0535a802eb4358b7fb8e98b1a31f60de1111781316a7dc55cec2880",
+    "fatal_terminal_sha256": "1f73ef4437a88d0c7ea1d7337885c9bcc65b52e759b6e00b9da3f11c99c47a40"
+  },
+  "archive": {
+    "path": "runs/archive/G8_STOPPED_FATAL_20261112T074224Z",
+    "manifest_sha256": "3f5323c0c68cc024a4060113c0b41ea3a47ca673891ca70dc5a5fef5ef56d51a",
+    "evidence_file_count": 302,
+    "evidence_size_bytes": 5819254,
+    "verification_failure_count": 0
+  },
+  "frozen_design": {
+    "g7r1_freeze_manifest_sha256": "726095ed0e9d1d0ce9e31c6d274c7a7d12d9868e37ed976fae34fbc8ed427900",
+    "frozen_run_matrix_sha256": "f699cb40da14794742f0e4613791026835a63c1907f759649c09e5e07e700e1c",
+    "planned_run_count": 320,
+    "planned_block_count": 80,
+    "changed_for_replacement": false
+  },
+  "outcome_blindness": {
+    "partial_objectives_used_for_design": false,
+    "partial_counters_used_for_design": false,
+    "real_g9_analysis_executed": false,
+    "g9_rules_frozen_before_partial_result_interpretation": true
+  },
+  "replacement_rule": {
+    "full_fresh_restart": true,
+    "resume_allowed": false,
+    "pool_with_first_batch": false,
+    "g9_allowed_before_replacement_pass": false
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "instance_csv_sha256": "c4fd3beec5391d435e5d6c6b5c96d3ccf42e6eabd9464d6e88a2a7920c06b49d",
+  "paired_repeats": 160,
+  "payload_sha256": "584570d7acb7ea6fabb6f30a421e297d62c4a3b66bc2cf17f1e8f79377cb4c7e",
+  "quality_source_bundle_sha256": "750efc32d933b9883f1d9e649f291b9bb5e15fdc04c5c23a3f1e941ad544140e",
+  "raw_csv_sha256": "bc63f8dab22c4a3d17e78e90510b9df92ab9b8b98a34ec9d555d8126c071125b",
+  "schema": "core400-speed-summary-v1",
+  "speed_script_sha256": "8b0eb625f11c48ca506893553c9863e419c681595579d0e368efd7866dba1e15",
+  "status": "PASS",
+  "trace_count": 32,
+  "trace_manifest_sha256": "657a7979dc1a4e5d80bb80d6887d80dc75b477fd39594f27dc635ad7a2e354f9",
+  "valid_pairs": 160
+}

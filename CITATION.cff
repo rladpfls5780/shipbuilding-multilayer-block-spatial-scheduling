@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or its archived results, please cite the accompanying manuscript and this repository."
+title: "A layer-resolved time-expanded occupancy framework for spatial scheduling of multi-layer shipbuilding blocks"
+type: software
+version: 2.0.0
+authors:
+  - family-names: Kim
+    given-names: Yerin
+  - family-names: Park
+    given-names: Gibeom
+  - family-names: Jung
+    given-names: Jaeyoung
+  - family-names: Bae
+    given-names: Hyerim
+repository-code: "https://github.com/rladpfls5780/shipbuilding-multilayer-block-spatial-scheduling"
+license: MIT
+keywords:
+  - shipbuilding
+  - spatial scheduling
+  - time-expanded occupancy
+  - adaptive large neighborhood search
+  - reproducible research

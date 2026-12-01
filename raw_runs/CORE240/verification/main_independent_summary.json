@@ -1,0 +1,14 @@
+{
+  "campaign_id": "ROLLBACK_REPAIR_20261122",
+  "csv_path": "runs/TIME_QUALITY_20261116/verification/main_independent.csv",
+  "csv_sha256": "7635bfb18074358267b7cf2aec6a9db51818abc34b25922a1819fde5a765c560",
+  "detail_count": 240,
+  "freeze_manifest_sha256": "dea518902063e02ce46abaace94d67d83a539ddbf61d71e4e65c897a2557e1ea",
+  "main_state_sha256": "d9767380dc5d2d8e3b06c231d2c5997e2a234f1ce41b152e2440b9e8a4290a20",
+  "payload_sha256": "1a94b960ba38eea03f68389981f60f65a6f0d088f1b769fe0b06a7ae1b470ff5",
+  "planned": 240,
+  "schema": "core400-main-independent-summary-v1",
+  "status": "PASS",
+  "verified": 240,
+  "verifier_script_sha256": "77e374d53bdf71042a4e80fcb7e94163ba38287288cfe46b6809e3e0e3e6271e"
+}

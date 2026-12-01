@@ -1,0 +1,77 @@
+{
+  "addon_verifier_script_sha256": "cdd271e1da9f2baf8592a754cb3a44e00b2974d430cae25c860f5c35b1a8f4e0",
+  "artifacts": {
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/controller_request.json": "6ff532deda78c28446190f181317631c0946401d3af9dda2df4c97e8f5bc6a67",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/request.json": "6ff532deda78c28446190f181317631c0946401d3af9dda2df4c97e8f5bc6a67",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/run.json": "f823fe4f6c497de43aec527199f4418087dfc3f8afc74e4d561f60d1a68b4bce",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/solution.json": "3ef77b63adcf511d23f10e66354a593c78263b9ce39a03d25613ac8e98470225",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/terminal.json": "24acd9861c163edc8f87296d84e7357cd2fe25a684a1df633df15028b286a7a4",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/trace.json": "18a5f55255ad70fbad451870d3bb9dfcd3b3eb82fd0b02609feaa224589560db",
+    "runs/D48_ADDON_20261122/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T/attempt-001/validation.json": "fc7b6950ec0499482233704b433fe01854253a0827b6dec35b13319a36af66d5"
+  },
+  "budget_label": "4T",
+  "candidate_pools": 157,
+  "cell": "D",
+  "checking_method": "reference",
+  "checkpoints": {
+    "0.5T": {
+      "elapsed_s": 0.0,
+      "imbalance": 196.0,
+      "preference_loss": 3152.0,
+      "tardiness": 165.0,
+      "total": 3146525.0
+    },
+    "2T": {
+      "elapsed_s": 0.0,
+      "imbalance": 196.0,
+      "preference_loss": 3152.0,
+      "tardiness": 165.0,
+      "total": 3146525.0
+    },
+    "4T": {
+      "elapsed_s": 261.0015977,
+      "imbalance": 196.0,
+      "preference_loss": 3152.0,
+      "tardiness": 164.0,
+      "total": 3133192.0
+    },
+    "T": {
+      "elapsed_s": 0.0,
+      "imbalance": 196.0,
+      "preference_loss": 3152.0,
+      "tardiness": 165.0,
+      "total": 3146525.0
+    }
+  },
+  "completed_iterations": 36,
+  "d48_manifest_sha256": "fc0330d0bf09efc09468f1ee3cc44ee82a97cb5cb59c0d2c2de7fe33391f57af",
+  "feasibility_checks": 10164,
+  "freeze_manifest_sha256": "dea518902063e02ce46abaace94d67d83a539ddbf61d71e4e65c897a2557e1ea",
+  "hard_deadline_overrun_ns": 0,
+  "history_points": 2,
+  "initial_seed": 1109,
+  "instance_id": "train/prob_24",
+  "objective": {
+    "imbalance": 196.0,
+    "preference_loss": 3152.0,
+    "tardiness": 164.0,
+    "total": 3133192.0
+  },
+  "official_checker_operation_date_order_policy": "numeric-date-order-in-memory-v1",
+  "official_checker_order_adapter_sha256": "f6b97073c28609cae874ae26d04acd98bb6302647552a17888e58a09c3992b43",
+  "payload_sha256": "3e9203f3db179c9b447084d085077f00f892e215a3ed355b97c35d350c37b193",
+  "process_threads_at_finish": 1,
+  "process_threads_at_start": 7,
+  "representation": "merge",
+  "run_id": "d48_pilot--train--prob_24--i1109--s51002--D--4T",
+  "run_sha256": "f823fe4f6c497de43aec527199f4418087dfc3f8afc74e4d561f60d1a68b4bce",
+  "search_rollback_count": 4,
+  "search_rollback_elapsed_ns": 115973000,
+  "search_seed": 51002,
+  "solution_sha256": "3ef77b63adcf511d23f10e66354a593c78263b9ce39a03d25613ac8e98470225",
+  "status": "PASS",
+  "stored_solution_rewritten": false,
+  "time_limit_s": 480,
+  "verifier_script_sha256": "77e374d53bdf71042a4e80fcb7e94163ba38287288cfe46b6809e3e0e3e6271e",
+  "wall_time_s": 470.0502015
+}

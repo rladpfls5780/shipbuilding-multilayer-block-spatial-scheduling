@@ -1,0 +1,19 @@
+{
+  "engine_objective": {
+    "imbalance": 613.0,
+    "preference_loss": 6371.0,
+    "tardiness": 4089.0,
+    "total": 55478578.0
+  },
+  "fresh_reference": true,
+  "official": {
+    "feasible": true,
+    "obj1": 4089.0,
+    "obj2": 613,
+    "obj3": 6371.0,
+    "objective": 55478578.0,
+    "stage": 5,
+    "violations": []
+  },
+  "status": "PASS"
+}

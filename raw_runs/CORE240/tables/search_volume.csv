@@ -1,0 +1,6 @@
+cell,budget,valid_runs,median_completed_iterations,median_feasibility_checks,median_candidate_pools,median_layer_candidates_generated,median_layer_candidates_selected,m2_mechanism_snapshot_runs,median_rollbacks,max_full_rebuilds
+A,T,48,143.0,129857.0,2025.5,32292.0,7.0,48,44.0,0
+B,T,48,176.5,151541.0,2355.0,37743.5,8.0,48,53.0,0
+A,4T,48,569.0,494622.5,7721.0,122830.0,16.5,48,153.5,0
+B,4T,48,662.5,574183.0,8917.5,142792.0,18.0,48,180.5,0
+C,4T,48,9.0,7015.0,109.0,1928.0,1.0,0,N/A,N/A

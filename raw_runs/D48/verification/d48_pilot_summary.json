@@ -1,0 +1,16 @@
+{
+  "d48_manifest_sha256": "fc0330d0bf09efc09468f1ee3cc44ee82a97cb5cb59c0d2c2de7fe33391f57af",
+  "details": {
+    "runs/D48_ADDON_20261122/verification/d48_pilot/d48_pilot--train--prob_24--i1109--s51001--D--4T.json": "289cf9fb5641f8d2f921352766bbd42d19855caa33f0378b4f696f4714f773ac",
+    "runs/D48_ADDON_20261122/verification/d48_pilot/d48_pilot--train--prob_24--i1109--s51002--D--4T.json": "8616036c8423e453e72da98fc71d3e01f6ce0377e2ae5c076bfc4a2cda45cf03",
+    "runs/D48_ADDON_20261122/verification/d48_pilot/d48_pilot--train--prob_24--i1109--s51003--D--4T.json": "bb4724291e31cc4d7e77873a2eb118b0b48b94665eaf2bead351f493207f6731"
+  },
+  "freeze_manifest_sha256": "dea518902063e02ce46abaace94d67d83a539ddbf61d71e4e65c897a2557e1ea",
+  "official_checker_operation_date_order_policy": "numeric-date-order-in-memory-v1",
+  "official_checker_order_adapter_sha256": "f6b97073c28609cae874ae26d04acd98bb6302647552a17888e58a09c3992b43",
+  "payload_sha256": "84ab462be929f9d97614de67df711e5214ad74e2f03e5a92a5f55cba7b850b02",
+  "planned": 3,
+  "status": "PASS",
+  "stored_solution_rewritten": false,
+  "verified": 3
+}

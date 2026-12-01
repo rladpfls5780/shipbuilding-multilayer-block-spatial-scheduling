@@ -1,0 +1,1434 @@
+{
+  "operations": {
+    "0": [
+      {
+        "bay_id": 0,
+        "block_id": 30,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 4,
+        "y": 1
+      }
+    ],
+    "1": [
+      {
+        "bay_id": 0,
+        "block_id": 14,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 21,
+        "y": 4
+      },
+      {
+        "bay_id": 0,
+        "block_id": 22,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 8,
+        "y": 1
+      }
+    ],
+    "10": [
+      {
+        "bay_id": 1,
+        "block_id": 2,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 69,
+        "y": 1
+      },
+      {
+        "bay_id": 1,
+        "block_id": 23,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 57,
+        "y": 6
+      },
+      {
+        "bay_id": 1,
+        "block_id": 46,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 69,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 77,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 16,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 99,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 23,
+        "y": 9
+      }
+    ],
+    "11": [
+      {
+        "bay_id": 0,
+        "block_id": 30,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 42,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 60,
+        "y": 1
+      },
+      {
+        "bay_id": 1,
+        "block_id": 21,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 66,
+        "y": 18
+      }
+    ],
+    "12": [
+      {
+        "bay_id": 1,
+        "block_id": 44,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 16,
+        "y": 19
+      },
+      {
+        "bay_id": 2,
+        "block_id": 96,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 2,
+        "y": 10
+      }
+    ],
+    "13": [
+      {
+        "bay_id": 0,
+        "block_id": 34,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 21,
+        "y": 17
+      },
+      {
+        "bay_id": 1,
+        "block_id": 7,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 35,
+        "y": 12
+      },
+      {
+        "bay_id": 1,
+        "block_id": 94,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 56,
+        "y": 17
+      },
+      {
+        "bay_id": 2,
+        "block_id": 48,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 22,
+        "y": 2
+      }
+    ],
+    "14": [
+      {
+        "bay_id": 0,
+        "block_id": 15,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 32,
+        "y": 17
+      },
+      {
+        "bay_id": 2,
+        "block_id": 58,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 38,
+        "y": 6
+      },
+      {
+        "bay_id": 2,
+        "block_id": 92,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 39,
+        "y": 3
+      }
+    ],
+    "15": [
+      {
+        "bay_id": 0,
+        "block_id": 47,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 42,
+        "y": 17
+      },
+      {
+        "bay_id": 0,
+        "block_id": 91,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 5,
+        "y": 1
+      },
+      {
+        "bay_id": 2,
+        "block_id": 6,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 69,
+        "y": 2
+      }
+    ],
+    "16": [
+      {
+        "bay_id": 0,
+        "block_id": 40,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 61,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 71,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 85,
+        "y": 0
+      },
+      {
+        "bay_id": 2,
+        "block_id": 83,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 85,
+        "y": 0
+      }
+    ],
+    "17": [
+      {
+        "bay_id": 0,
+        "block_id": 81,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 16,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 46,
+        "y": 1
+      }
+    ],
+    "18": [
+      {
+        "bay_id": 0,
+        "block_id": 9,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 55,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 4,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 46,
+        "y": 6
+      }
+    ],
+    "19": [
+      {
+        "bay_id": 0,
+        "block_id": 33,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 67,
+        "y": 13
+      },
+      {
+        "bay_id": 0,
+        "block_id": 65,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 43,
+        "y": 5
+      },
+      {
+        "bay_id": 2,
+        "block_id": 32,
+        "orient_idx": 3,
+        "type": "ENTRY",
+        "x": 95,
+        "y": 16
+      },
+      {
+        "bay_id": 2,
+        "block_id": 56,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 16,
+        "y": 12
+      },
+      {
+        "bay_id": 2,
+        "block_id": 97,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 103,
+        "y": 3
+      }
+    ],
+    "2": [
+      {
+        "bay_id": 0,
+        "block_id": 40,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 48,
+        "y": 10
+      },
+      {
+        "bay_id": 0,
+        "block_id": 53,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 55,
+        "y": 6
+      }
+    ],
+    "20": [
+      {
+        "bay_id": 0,
+        "block_id": 22,
+        "type": "EXIT"
+      }
+    ],
+    "21": [
+      {
+        "bay_id": 0,
+        "block_id": 14,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 50,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 1,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 18,
+        "y": 3
+      }
+    ],
+    "23": [
+      {
+        "bay_id": 0,
+        "block_id": 69,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 78,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 13,
+        "y": 20
+      },
+      {
+        "bay_id": 0,
+        "block_id": 85,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 16,
+        "y": 6
+      }
+    ],
+    "24": [
+      {
+        "bay_id": 0,
+        "block_id": 42,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 2,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 94,
+        "type": "EXIT"
+      }
+    ],
+    "25": [
+      {
+        "bay_id": 0,
+        "block_id": 53,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 44,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 59,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 58,
+        "y": 5
+      }
+    ],
+    "26": [
+      {
+        "bay_id": 0,
+        "block_id": 47,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 60,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 54,
+        "y": 14
+      },
+      {
+        "bay_id": 0,
+        "block_id": 62,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 65,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 8,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 84,
+        "y": 5
+      },
+      {
+        "bay_id": 2,
+        "block_id": 20,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 35,
+        "y": 20
+      }
+    ],
+    "27": [
+      {
+        "bay_id": 0,
+        "block_id": 91,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 46,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 99,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 18,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 56,
+        "y": 19
+      },
+      {
+        "bay_id": 1,
+        "block_id": 86,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 73,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 87,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 24,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 93,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 28,
+        "y": 0
+      }
+    ],
+    "28": [
+      {
+        "bay_id": 0,
+        "block_id": 15,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 34,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 21,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 48,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 58,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 38,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 17,
+        "y": 13
+      },
+      {
+        "bay_id": 0,
+        "block_id": 49,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 32,
+        "y": 17
+      },
+      {
+        "bay_id": 2,
+        "block_id": 13,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 46,
+        "y": 8
+      },
+      {
+        "bay_id": 2,
+        "block_id": 98,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 29,
+        "y": 2
+      }
+    ],
+    "29": [
+      {
+        "bay_id": 0,
+        "block_id": 4,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 96,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 0,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 43,
+        "y": 3
+      },
+      {
+        "bay_id": 2,
+        "block_id": 25,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 11,
+        "y": 0
+      }
+    ],
+    "3": [
+      {
+        "bay_id": 0,
+        "block_id": 81,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 60,
+        "y": 11
+      }
+    ],
+    "30": [
+      {
+        "bay_id": 0,
+        "block_id": 16,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 7,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 57,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 47,
+        "y": 15
+      }
+    ],
+    "31": [
+      {
+        "bay_id": 0,
+        "block_id": 65,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 83,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 41,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 42,
+        "y": 0
+      },
+      {
+        "bay_id": 2,
+        "block_id": 84,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 83,
+        "y": 16
+      }
+    ],
+    "32": [
+      {
+        "bay_id": 1,
+        "block_id": 23,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 77,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 10,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 15,
+        "y": 1
+      },
+      {
+        "bay_id": 1,
+        "block_id": 17,
+        "orient_idx": 3,
+        "type": "ENTRY",
+        "x": 17,
+        "y": 17
+      },
+      {
+        "bay_id": 1,
+        "block_id": 74,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 45,
+        "y": 1
+      }
+    ],
+    "33": [
+      {
+        "bay_id": 2,
+        "block_id": 32,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 92,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 5,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 44,
+        "y": 0
+      },
+      {
+        "bay_id": 2,
+        "block_id": 28,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 87,
+        "y": 11
+      }
+    ],
+    "34": [
+      {
+        "bay_id": 2,
+        "block_id": 56,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 67,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 27,
+        "y": 9
+      }
+    ],
+    "35": [
+      {
+        "bay_id": 0,
+        "block_id": 59,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 85,
+        "type": "EXIT"
+      }
+    ],
+    "36": [
+      {
+        "bay_id": 2,
+        "block_id": 71,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 52,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 99,
+        "y": 10
+      }
+    ],
+    "38": [
+      {
+        "bay_id": 0,
+        "block_id": 60,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 78,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 18,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 6,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 35,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 13,
+        "y": 10
+      },
+      {
+        "bay_id": 0,
+        "block_id": 45,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 48,
+        "y": 17
+      },
+      {
+        "bay_id": 1,
+        "block_id": 12,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 82,
+        "y": 16
+      },
+      {
+        "bay_id": 1,
+        "block_id": 66,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 45,
+        "y": 17
+      },
+      {
+        "bay_id": 2,
+        "block_id": 70,
+        "orient_idx": 3,
+        "type": "ENTRY",
+        "x": 72,
+        "y": 15
+      }
+    ],
+    "39": [
+      {
+        "bay_id": 0,
+        "block_id": 1,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 33,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 31,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 29,
+        "y": 1
+      },
+      {
+        "bay_id": 0,
+        "block_id": 36,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 54,
+        "y": 8
+      }
+    ],
+    "40": [
+      {
+        "bay_id": 0,
+        "block_id": 49,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 62,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 97,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 63,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 107,
+        "y": 12
+      },
+      {
+        "bay_id": 2,
+        "block_id": 80,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 99,
+        "y": 0
+      }
+    ],
+    "41": [
+      {
+        "bay_id": 0,
+        "block_id": 0,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 93,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 75,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 49,
+        "y": 0
+      },
+      {
+        "bay_id": 1,
+        "block_id": 79,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 36,
+        "y": 5
+      }
+    ],
+    "42": [
+      {
+        "bay_id": 0,
+        "block_id": 73,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 60,
+        "y": 1
+      }
+    ],
+    "44": [
+      {
+        "bay_id": 0,
+        "block_id": 27,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 69,
+        "y": 17
+      }
+    ],
+    "45": [
+      {
+        "bay_id": 0,
+        "block_id": 38,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 86,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 98,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 68,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 23,
+        "y": 22
+      },
+      {
+        "bay_id": 1,
+        "block_id": 89,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 51,
+        "y": 1
+      },
+      {
+        "bay_id": 2,
+        "block_id": 39,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 28,
+        "y": 2
+      }
+    ],
+    "46": [
+      {
+        "bay_id": 1,
+        "block_id": 57,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 13,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 20,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 3,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 44,
+        "y": 10
+      },
+      {
+        "bay_id": 2,
+        "block_id": 88,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 56,
+        "y": 11
+      },
+      {
+        "bay_id": 2,
+        "block_id": 95,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 28,
+        "y": 20
+      }
+    ],
+    "47": [
+      {
+        "bay_id": 1,
+        "block_id": 8,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 90,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 74,
+        "y": 1
+      }
+    ],
+    "48": [
+      {
+        "bay_id": 1,
+        "block_id": 17,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 87,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 64,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 23,
+        "y": 0
+      }
+    ],
+    "49": [
+      {
+        "bay_id": 1,
+        "block_id": 12,
+        "type": "EXIT"
+      }
+    ],
+    "5": [
+      {
+        "bay_id": 0,
+        "block_id": 9,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 28,
+        "y": 13
+      },
+      {
+        "bay_id": 0,
+        "block_id": 55,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 68,
+        "y": 14
+      }
+    ],
+    "50": [
+      {
+        "bay_id": 1,
+        "block_id": 10,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 25,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 11,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 8,
+        "y": 20
+      },
+      {
+        "bay_id": 2,
+        "block_id": 24,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 10,
+        "y": 8
+      }
+    ],
+    "51": [
+      {
+        "bay_id": 1,
+        "block_id": 79,
+        "type": "EXIT"
+      }
+    ],
+    "52": [
+      {
+        "bay_id": 0,
+        "block_id": 41,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 45,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 74,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 52,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 43,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 15,
+        "y": 15
+      },
+      {
+        "bay_id": 0,
+        "block_id": 54,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 42,
+        "y": 7
+      },
+      {
+        "bay_id": 1,
+        "block_id": 29,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 38,
+        "y": 1
+      },
+      {
+        "bay_id": 2,
+        "block_id": 37,
+        "orient_idx": 1,
+        "type": "ENTRY",
+        "x": 94,
+        "y": 2
+      }
+    ],
+    "53": [
+      {
+        "bay_id": 0,
+        "block_id": 73,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 28,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 76,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 99,
+        "y": 9
+      }
+    ],
+    "54": [
+      {
+        "bay_id": 2,
+        "block_id": 5,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 82,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 39,
+        "y": 11
+      }
+    ],
+    "55": [
+      {
+        "bay_id": 0,
+        "block_id": 27,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 35,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 66,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 84,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 51,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 17,
+        "y": 10
+      },
+      {
+        "bay_id": 1,
+        "block_id": 19,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 54,
+        "y": 14
+      }
+    ],
+    "57": [
+      {
+        "bay_id": 0,
+        "block_id": 75,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 67,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 70,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 26,
+        "orient_idx": 2,
+        "type": "ENTRY",
+        "x": 80,
+        "y": 6
+      },
+      {
+        "bay_id": 2,
+        "block_id": 72,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 60,
+        "y": 11
+      }
+    ],
+    "58": [
+      {
+        "bay_id": 2,
+        "block_id": 63,
+        "type": "EXIT"
+      }
+    ],
+    "59": [
+      {
+        "bay_id": 0,
+        "block_id": 36,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 39,
+        "type": "EXIT"
+      }
+    ],
+    "6": [
+      {
+        "bay_id": 0,
+        "block_id": 69,
+        "orient_idx": 3,
+        "type": "ENTRY",
+        "x": 20,
+        "y": 15
+      }
+    ],
+    "61": [
+      {
+        "bay_id": 0,
+        "block_id": 31,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 0,
+        "block_id": 68,
+        "type": "EXIT"
+      }
+    ],
+    "62": [
+      {
+        "bay_id": 2,
+        "block_id": 80,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 95,
+        "type": "EXIT"
+      }
+    ],
+    "65": [
+      {
+        "bay_id": 1,
+        "block_id": 3,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 29,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 88,
+        "type": "EXIT"
+      }
+    ],
+    "66": [
+      {
+        "bay_id": 1,
+        "block_id": 11,
+        "type": "EXIT"
+      }
+    ],
+    "68": [
+      {
+        "bay_id": 1,
+        "block_id": 89,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 90,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 24,
+        "type": "EXIT"
+      }
+    ],
+    "69": [
+      {
+        "bay_id": 0,
+        "block_id": 54,
+        "type": "EXIT"
+      }
+    ],
+    "7": [
+      {
+        "bay_id": 0,
+        "block_id": 50,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 44,
+        "y": 13
+      },
+      {
+        "bay_id": 0,
+        "block_id": 61,
+        "orient_idx": 0,
+        "type": "ENTRY",
+        "x": 61,
+        "y": 7
+      }
+    ],
+    "70": [
+      {
+        "bay_id": 1,
+        "block_id": 64,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 37,
+        "type": "EXIT"
+      }
+    ],
+    "71": [
+      {
+        "bay_id": 0,
+        "block_id": 51,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 1,
+        "block_id": 19,
+        "type": "EXIT"
+      }
+    ],
+    "73": [
+      {
+        "bay_id": 0,
+        "block_id": 43,
+        "type": "EXIT"
+      },
+      {
+        "bay_id": 2,
+        "block_id": 82,
+        "type": "EXIT"
+      }
+    ],
+    "74": [
+      {
+        "bay_id": 2,
+        "block_id": 76,
+        "type": "EXIT"
+      }
+    ],
+    "78": [
+      {
+        "bay_id": 2,
+        "block_id": 72,
+        "type": "EXIT"
+      }
+    ],
+    "80": [
+      {
+        "bay_id": 2,
+        "block_id": 26,
+        "type": "EXIT"
+      }
+    ]
+  }
+}

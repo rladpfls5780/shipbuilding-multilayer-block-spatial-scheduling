@@ -1,0 +1,33 @@
+{
+  "schema": "core400-search-settings-v1",
+  "settings": {
+    "candidate_cap": 64,
+    "contact_cap": 24,
+    "destroy_operators": [
+      "D1_random",
+      "D2_time_bay_related"
+    ],
+    "initial_weight": 1.0,
+    "local_cap": 24,
+    "objective_tolerance": 1e-09,
+    "protocol_label": "core400-layer-repair-v1",
+    "raw_draw_cap": 640,
+    "reaction_factor": 0.2,
+    "repair_operators": [
+      "R1_greedy",
+      "R2_regret2"
+    ],
+    "reward_accepted_non_improvement": 1.0,
+    "reward_current_improvement": 3.0,
+    "reward_global_best": 6.0,
+    "reward_reject": 0.0,
+    "sa_cooling": 0.9995,
+    "sa_initial_temperature": 0.02,
+    "sa_min_temperature": 0.0001,
+    "segment_length": 50,
+    "weight_floor": 0.05
+  },
+  "source_path": "runs/gates/G7R1/g7r1_settings.json",
+  "source_sha256": "9f3a6278754c5276d1f8043987973b39530dbe3b9d0005a39f5d12bfa92836dc",
+  "status": "FROZEN"
+}

@@ -1,0 +1,347 @@
+{
+  "instance_id": "final_practice/prob_15",
+  "reference_context": {
+    "full": {
+      "problem_sha256": "82e3c8d77ce72a1beac47ff8432564d6949424b8cc5686ddf55ec89fb34e9c70",
+      "raster_config_sha256": "2326bcb7a657030614184319fc2104bb33a66695c6073419d64a083a3597234b",
+      "mask_catalog_sha256": "5240e6755d94d250dad1e4df51c70e64648d36d34595608462cea7ea4497009f",
+      "context_sha256": "b721f8c371d7f97fa76fe4754d266b10fe3d2d356d9bd68c27009fb002a75d43"
+    },
+    "merge": {
+      "problem_sha256": "82e3c8d77ce72a1beac47ff8432564d6949424b8cc5686ddf55ec89fb34e9c70",
+      "raster_config_sha256": "cd68305ed2e3835b3e3ef7984562da45b73a45ba5c115a4abde44a00002dcccb",
+      "mask_catalog_sha256": "875fd8eb24d095e135efe3cdfdf4297c2b56f7aaeb53a2d9f75899147e393525",
+      "context_sha256": "77a94612047a59d7f9fb663317b7a922f17edf144d7797ecf6f161260b5c2e13"
+    }
+  },
+  "raw_context": {
+    "full": "6751249dfa11b2d9b7c9802b8b87bbbefb0714b086b3e7f8a31b7a0261d03378",
+    "merge": "9b2feb583d11986885d83b3f96a0bf49f0c18e98527a57c1400cddb6bf2016ee"
+  },
+  "common_base_state_sha256": "b67943a01f1162456b8989df61f02b0c5418ca8d68564242a5bad6e216de6ea3",
+  "common_base": [
+    {
+      "block_id": 84,
+      "bay_id": 2,
+      "x": 101,
+      "y": 8,
+      "orientation_index": 7,
+      "entry": 65,
+      "exit": 94
+    }
+  ],
+  "proposal_sha256": "26eebc101928c2ec5b737d5485ebac32de34cc08ac1f98c92f55fb53373a6cdf",
+  "proposal": {
+    "block_id": 109,
+    "orientation_index": 2,
+    "bay_id": 2,
+    "x_coordinate": 109,
+    "y_coordinate": 9,
+    "entry_date": 71,
+    "exit_date": 86
+  },
+  "full": {
+    "reference": {
+      "accepted": true,
+      "reject_code": null,
+      "orders": [
+        {
+          "date": 65,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "block_ids": [
+            84
+          ]
+        },
+        {
+          "date": 71,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "block_ids": [
+            109
+          ]
+        },
+        {
+          "date": 86,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "block_ids": [
+            109
+          ]
+        },
+        {
+          "date": 94,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "block_ids": [
+            84
+          ]
+        }
+      ],
+      "post_state_sha256": "58c08d47b982cf20da8873271b2d2fd744aca0bcea592fdc34bcae8d6e369149"
+    },
+    "raw_polygon": {
+      "accepted": true,
+      "reject_code": null,
+      "orders": [
+        {
+          "date": 65,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "block_ids": [
+            84
+          ]
+        },
+        {
+          "date": 71,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "block_ids": [
+            109
+          ]
+        },
+        {
+          "date": 86,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "block_ids": [
+            109
+          ]
+        },
+        {
+          "date": 94,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "block_ids": [
+            84
+          ]
+        }
+      ],
+      "post_state_sha256": "58c08d47b982cf20da8873271b2d2fd744aca0bcea592fdc34bcae8d6e369149",
+      "cause": null,
+      "event_groups": [
+        {
+          "feasible": true,
+          "order": [
+            84
+          ],
+          "edges": [],
+          "edge_evidence": [],
+          "survivor_blockers": [],
+          "unresolved_nodes": [],
+          "directed_cycle": [],
+          "cycle_edge_evidence": [],
+          "date": 65,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "movers": [
+            84
+          ],
+          "survivors": []
+        },
+        {
+          "feasible": true,
+          "order": [
+            109
+          ],
+          "edges": [],
+          "edge_evidence": [],
+          "survivor_blockers": [],
+          "unresolved_nodes": [],
+          "directed_cycle": [],
+          "cycle_edge_evidence": [],
+          "date": 71,
+          "bay_id": 2,
+          "kind": "ENTRY",
+          "movers": [
+            109
+          ],
+          "survivors": [
+            84
+          ]
+        },
+        {
+          "feasible": true,
+          "order": [
+            109
+          ],
+          "edges": [],
+          "edge_evidence": [],
+          "survivor_blockers": [],
+          "unresolved_nodes": [],
+          "directed_cycle": [],
+          "cycle_edge_evidence": [],
+          "date": 86,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "movers": [
+            109
+          ],
+          "survivors": [
+            84
+          ]
+        },
+        {
+          "feasible": true,
+          "order": [
+            84
+          ],
+          "edges": [],
+          "edge_evidence": [],
+          "survivor_blockers": [],
+          "unresolved_nodes": [],
+          "directed_cycle": [],
+          "cycle_edge_evidence": [],
+          "date": 94,
+          "bay_id": 2,
+          "kind": "EXIT",
+          "movers": [
+            84
+          ],
+          "survivors": []
+        }
+      ],
+      "common_base": {
+        "feasible": true,
+        "reject_code": null,
+        "cause": null,
+        "event_groups": [
+          {
+            "feasible": true,
+            "order": [
+              84
+            ],
+            "edges": [],
+            "edge_evidence": [],
+            "survivor_blockers": [],
+            "unresolved_nodes": [],
+            "directed_cycle": [],
+            "cycle_edge_evidence": [],
+            "date": 65,
+            "bay_id": 2,
+            "kind": "ENTRY",
+            "movers": [
+              84
+            ],
+            "survivors": []
+          },
+          {
+            "feasible": true,
+            "order": [
+              84
+            ],
+            "edges": [],
+            "edge_evidence": [],
+            "survivor_blockers": [],
+            "unresolved_nodes": [],
+            "directed_cycle": [],
+            "cycle_edge_evidence": [],
+            "date": 94,
+            "bay_id": 2,
+            "kind": "EXIT",
+            "movers": [
+              84
+            ],
+            "survivors": []
+          }
+        ],
+        "raw_polygon_mask_sha256": "f8453f994a31e9f462d09ae9b11db3399ee34ac27f2b6977af26c29a311942d3"
+      },
+      "raw_polygon_mask_sha256": "50c7cbab4f1890fcddc3b7301de8fb5ccb89267b6534928c0586ce8464c71e4c",
+      "certifier_version": "raw_polygon_dag_v2",
+      "context_sha256": "6751249dfa11b2d9b7c9802b8b87bbbefb0714b086b3e7f8a31b7a0261d03378"
+    }
+  },
+  "merge": {
+    "reference": {
+      "accepted": false,
+      "reject_code": "C1_OVERLAP",
+      "orders": [],
+      "post_state_sha256": null
+    },
+    "raw_polygon": {
+      "accepted": false,
+      "reject_code": "C1_OVERLAP",
+      "orders": [],
+      "post_state_sha256": null,
+      "cause": {
+        "kind": "C1_COLLISION_CELL",
+        "left_block_id": 84,
+        "right_block_id": 109,
+        "band_index": 1,
+        "cell": [
+          204,
+          5
+        ]
+      },
+      "event_groups": [],
+      "common_base": {
+        "feasible": true,
+        "reject_code": null,
+        "cause": null,
+        "event_groups": [
+          {
+            "feasible": true,
+            "order": [
+              84
+            ],
+            "edges": [],
+            "edge_evidence": [],
+            "survivor_blockers": [],
+            "unresolved_nodes": [],
+            "directed_cycle": [],
+            "cycle_edge_evidence": [],
+            "date": 65,
+            "bay_id": 2,
+            "kind": "ENTRY",
+            "movers": [
+              84
+            ],
+            "survivors": []
+          },
+          {
+            "feasible": true,
+            "order": [
+              84
+            ],
+            "edges": [],
+            "edge_evidence": [],
+            "survivor_blockers": [],
+            "unresolved_nodes": [],
+            "directed_cycle": [],
+            "cycle_edge_evidence": [],
+            "date": 94,
+            "bay_id": 2,
+            "kind": "EXIT",
+            "movers": [
+              84
+            ],
+            "survivors": []
+          }
+        ],
+        "raw_polygon_mask_sha256": "5a2a7b1e18ce1d88a6632a005131e2c90e513628cd803aa964a05e0a7c516090"
+      },
+      "raw_polygon_mask_sha256": "506c40966a957a0330e91b1fd59496f08f9c7f24c7de765b7268c05223e1ac67",
+      "certifier_version": "raw_polygon_dag_v2",
+      "context_sha256": "9b2feb583d11986885d83b3f96a0bf49f0c18e98527a57c1400cddb6bf2016ee"
+    }
+  },
+  "witness_id": "g4__final_practice__prob_15__s31001__b001__p0092__26eebc101928",
+  "search_seed": 31001,
+  "base_state_id": "b001",
+  "proposal_stream_sha256": "bd7c90a12ef8cdca5103edf1d30b93451a630f7ebc598bb371bcd8eb29d2bd1f",
+  "proposal_stream_index": 92,
+  "proposal_stream_kind": "geometry_guided",
+  "input_sha256": "2ec53dd27717834aaaecd052bdf331576cb8d02575cb1db18f733c83a3672a41",
+  "generator_code_sha256": "66d583e804def68892a03d033aee79a18c27f0d19caee6552ce75cfb65c0b31a",
+  "reference_code_sha256": "23bcc96ea6da6009ede2fe07491fb48080538dba44ee0d2c838489798baa62b8",
+  "m2_code_sha256": "9745a8fd1e339936b9805fabb9193374b3b00a81c0de1eb663cae3bb78ca52e5",
+  "certifier_code_sha256": "47d27adc89ab76d482b2d97702ea4a9db56c0e13958ca69c2930409cab8fb9bb",
+  "budget_pilot_summary_sha256": "39da6670d84d3a74f70dc8d398044e8b3e6f304fb5c25728a3d58331d13c3455",
+  "schema_sha256": "60a706f41bed13945936cc2fbb4f573bf9f259130d9c694e13dc9ec691ee4cf3",
+  "generator_config_sha256": "24732f5636aa915e9abf6a2cd0cb5f32ce091d2479ee31530792a338d625707c",
+  "experiment_plan_sha256": "fd19f5bb3bb1aa5d6373a8d84c76f6ec38af89699f645322d38ddfb0c7665c3e",
+  "protocol_lock_sha256": "27faf47a5d267e2968eb052cfca451c98c2b72f550e3a50d1b4304fbad07fa61",
+  "instance_manifest_sha256": "7158aa47c9ab49de3e778f76089142d70d7b2166def71cdf756a7c773c95ee4b",
+  "certificate_bundle_sha256": "fe6c54088007032b59b029c4446cc61169a7cbe6533da6602dc614130a447b7f"
+}

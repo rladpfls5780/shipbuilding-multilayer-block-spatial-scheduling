@@ -1,0 +1,3 @@
+contrast,status,changed_component,n_instances,median_symmetric_gain_percent,q1_percent,q3_percent,wins,ties,losses,exact_sign_test_p,clopper_pearson_95_low,clopper_pearson_95_high
+A-B,Primary,all-layer+accelerated vs upper-layer-merge+accelerated,16,0.005915430286479577,-0.32347504268849836,0.25540873370483297,8,2,6,0.79052734375,0.28860940003830743,0.8233889100178845
+A-C,Descriptive,all-layer+accelerated vs all-layer+full-state-reconstruction,16,3.2607707389436085,1.5443279841720379,4.313295439102302,16,0,0,,,

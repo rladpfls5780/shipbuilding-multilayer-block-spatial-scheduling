@@ -1,0 +1,41 @@
+{
+  "entry": {
+    "assignments_path": "runs/gates/G7R1/initial_solutions/final_practice--prob_18-s1109-initial/assignments.json",
+    "assignments_sha256": "738ac08462a80b82c632fbbe79626ca81463851e3f834a48b0b0a0455d821ac0",
+    "initial_solution_id": "final_practice--prob_18-s1109-initial",
+    "input_path": "final_instances/final_practice/prob_18.json",
+    "input_sha256": "34dec86b9cd00ac6e28d50754e97c03b4ee3b1a193a9e67589fdda2a75ce9985",
+    "instance_id": "final_practice/prob_18",
+    "logical_state_sha256": "73a71955b4dbda4b72e4673d907c8e006dfc9f53cf4abf6ab04fe7dfbae612f1",
+    "seed": 1109,
+    "solution_path": "runs/gates/G7R1/initial_solutions/final_practice--prob_18-s1109-initial/solution.json",
+    "solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17"
+  },
+  "files": {
+    "runs/gates/G7R1/initial_solutions/final_practice--prob_18-s1109-initial/assignments.json": "738ac08462a80b82c632fbbe79626ca81463851e3f834a48b0b0a0455d821ac0",
+    "runs/gates/G7R1/initial_solutions/final_practice--prob_18-s1109-initial/solution.json": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17",
+    "runs/gates/G7R1/initial_solutions/final_practice--prob_18-s1109-initial/validation.json": "c9a610b9feb03b8be9192dcc60c071d542f94feb99eaf2dce96ba1b3e1387f28"
+  },
+  "manifest_row": {
+    "created_utc": "2026-11-12T02:35:41.137820+00:00",
+    "generator_code_sha256": "8a7db7c3e10dfe12eff2ea8af233115684bacbde155417b4ba2b43906d4b24df",
+    "generator_config_sha256": "1e56fe563668df007a51ce2692e12595fead82a20d33fe0456c8f9c0f0af3487",
+    "generator_id": "g7-envelope-v2",
+    "initial_solution_id": "final_practice--prob_18-s1109-initial",
+    "initial_solution_sha256": "aeee8bdb7a142dea53ee6a886450baf09647313d6ace01959f9f2c5842ccfd17",
+    "instance_id": "final_practice/prob_18",
+    "notes": "H=3042;last_exit=174;logical_state=73a71955b4dbda4b72e4673d907c8e006dfc9f53cf4abf6ab04fe7dfbae612f1",
+    "obj1_tardiness": 7220.0,
+    "obj2_load_gap": 1691,
+    "obj3_preference_loss": 7281.0,
+    "objective": 28852855.0,
+    "official_checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94",
+    "protocol_version": "1.0-preoutcome",
+    "schema_version": "3",
+    "seed": "1109",
+    "status": "completed",
+    "validation_status": "pass"
+  },
+  "pre_run_manifest_sha256": "1013139776bdf865f12b0ad84ed10e41304edc9da7ea663a6b1fe9cfa3c454cb",
+  "status": "completed"
+}
