@@ -1,27 +1,28 @@
 # Shipbuilding multi-layer block spatial scheduling
 
-This repository is the version 2.0.0 reproducibility package for **“A layer-resolved time-expanded occupancy framework for spatial scheduling of multi-layer shipbuilding blocks”** by Yerin Kim, Gibeom Park, Jaeyoung Jung, and Hyerim Bae, submitted to *Computers & Industrial Engineering*. It contains the all-layer and upper-layer-merging representations, the accelerated and full-state-reconstruction checkers, the common adaptive large neighborhood search (ALNS), an independent raster validator, frozen settings and seeds, initial schedules, fixed operation sequences, raw outputs, and the scripts and source data used for the reported tables and figures.
+This repository is the version 2.1.0 reproducibility package for **“A layer-resolved time-expanded occupancy framework for spatial scheduling of multi-layer shipbuilding blocks”** by Yerin Kim, Gibeom Park, Jaeyoung Jung, and Hyerim Bae, submitted to *Computers & Industrial Engineering*. It contains the all-layer, upper-layer-merging, and single-planar-projection representations, the accelerated and full-state-reconstruction checkers, the common adaptive large neighborhood search (ALNS), an independent raster validator, frozen settings and seeds, initial schedules, fixed operation sequences, raw outputs, and the scripts and source data used for the reported tables and figures.
 
 ## Manuscript-to-repository map
 
-All numbers below are read from the archived result files. Run `python scripts/verify_paper_artifacts.py` to recalculate the mapped summaries and compare them with `tables/`.
+All numbers below are read from archived result files. Run `python scripts/verify_paper_artifacts.py` to rebuild the mapped data and compare it with `tables/`.
 
 | Manuscript item | Public source data | Generator or verification script | Reported result |
 |---|---|---|---|
 | Table 3 | `tables/table3_selected_instances.csv` | `scripts/build_paper_tables.py` | 16 selected instances with confirmed layer-shape differences |
-| Table 5 | `tables/table5_equivalence_and_cost_summary.csv` | `scripts/build_paper_tables.py`; `scripts/verify_core400_main.py` | 0 decision mismatches; fixed-work speed ratios: Full 23.3 [19.2, 27.4] and Merge 12.9 [10.8, 14.9]; median completed iterations: C 8.5, A 569 |
-| Table 6 | `tables/table6_quality_contrasts.csv` | `scripts/analyze_core400.py`; `scripts/build_paper_tables.py` | A–B median 0.0059154% [−0.323475, 0.255409], wins/ties/losses 8/2/6, exact sign-test p = 0.790527; A–C median 3.260771%, 16/0/0 |
-| Table A.1 | `tables/tableA1_exact_two_block_comparisons.csv` | `scripts/verify_g5_results.py`; `scripts/build_paper_tables.py` | four two-block cases solved to optimality under both representations; objective differences were 0 in all four |
-| Table C.1 | `tables/tableC1_search_settings.json` | `scripts/build_paper_tables.py` | exact copy of the frozen search settings in `settings/g4b_settings.json` |
-| Table C.2 | `tables/tableC2_recheck_under_merging.csv` | `scripts/analyze_g9.py`; `scripts/build_paper_tables.py` | 43 of 48 all-layer final schedules were rejected under upper-layer merging; the same 43 were rejected when their saved operation order was replayed |
-| Table C.3 | `tables/tableC3_checking_cost_by_instance.csv` | `scripts/build_paper_tables.py` | per-instance fixed-sequence checking times and speed ratios underlying the Table 5 medians |
-| Table C.4 | `tables/tableC4_full_vs_merge_endtoend.csv` | `scripts/build_paper_tables.py` | Full/Merge checking-cost ratio 1.83 under full-state reconstruction and 1.07 under accelerated checking; median added time 200.5 s and 1.2 s, respectively |
-| Table C.5 | `tables/tableC5_objectives_by_instance.csv` | `scripts/build_paper_tables.py` | 192 independently verified 4T records: 48 runs for each of A, B, C, and D |
-| Table C.6 | `tables/tableC6_bay_width_sensitivity.csv` | `scripts/analyze_stage4_recovery.py`; `scripts/build_paper_tables.py` | A–B medians at 100%, 90%, and 80% width: −0.086694%, −0.051109%, and −0.064468% |
-| Table C.7 | `tables/tableC7_exploratory_D_contrasts.csv` | `scripts/analyze_d80_addon.py`; `scripts/build_paper_tables.py` | exploratory A–D median 3.258421%, wins/ties/losses 16/0/0 |
-| Figure 6 | `tables/fig6_certified_case_FP15.json` | `scripts/build_paper_tables.py` | certified FP 15 case: Full accepted; Merge rejected, with 35 overlapping merged-layer cells |
-| Figure 7 | `tables/fig7_AB_AC_instance_effects.csv` | `scripts/analyze_core400.py`; `scripts/build_paper_tables.py` | 16 instance-level A–B and A–C effects summarized in Table 6 |
-
+| Table 5 | `tables/table5_equivalence_and_cost_summary.csv` | `scripts/build_paper_tables.py`; `scripts/verify_core400_main.py` | 0 decision mismatches; fixed-work speed ratios Full 23.3 and Merge 12.9; median iterations A 569 and C 8.5 |
+| Table 6 | `tables/table6_quality_contrasts.csv` | `scripts/build_paper_tables.py` | A-B 0.006%, A-E 0.776% (13/0/3; exact sign-test p = 0.02127), A-C 3.261%, plus the predeclared exploratory D contrasts |
+| Table 7 | `tables/table7_initial_schedule_improvement.csv` | `scripts/build_paper_tables.py` | initial-schedule improvement by configuration, budget, and objective component |
+| Table 8 | `tables/table8_ogc_baseline_comparison.csv` | `scripts/build_paper_tables.py` | 39/48 feasible baseline repeats; three instances failed in all repeats; median Ours-baseline gain 13.68% over 13 comparable instances |
+| Table A.1 | `tables/tableA1_exact_two_block_comparisons.csv` | `scripts/verify_g5_results.py`; `scripts/build_paper_tables.py` | four finite two-block cases solved to optimality under both representations; objective differences were 0 |
+| Table C.1 | `tables/tableC1_search_settings.json` | `scripts/build_paper_tables.py` | effective CORE240 settings, amended horizon, and layer-aware candidate-stream bounds |
+| Table C.2 | `tables/tableC2_recheck_under_merging.csv` | `scripts/analyze_g9.py`; `scripts/build_paper_tables.py` | 43 of 48 all-layer final schedules rejected under upper-layer merging, also under saved-order replay |
+| Table C.3 | `tables/tableC3_checking_cost_by_instance.csv` | `scripts/build_paper_tables.py` | per-instance fixed-sequence checking times and speed ratios |
+| Table C.4 | `tables/tableC4_full_vs_merge_endtoend.csv` | `scripts/build_paper_tables.py` | Full/Merge cost ratio 1.83 under reconstruction and 1.07 under accelerated checking; median added time 200.5 s and 1.2 s |
+| Table C.5 | `tables/tableC5_objectives_by_instance.csv` | `scripts/build_paper_tables.py` | per-instance A, B, C, and E objectives and A-B, A-E, and A-C gains |
+| Table C.6 | `tables/tableC6_bay_width_sensitivity.csv` | `scripts/analyze_stage4_recovery.py`; `scripts/build_paper_tables.py` | exploratory A-B results at 100%, 90%, and 80% nominal width |
+| Table C.7 | `tables/tableC7_exploratory_D_contrasts.csv` | `scripts/analyze_d80_addon.py`; `scripts/build_paper_tables.py` | exploratory A-D, B-D, and C-D contrasts |
+| Figure 5 | `tables/fig5_certified_case_FP15.json` | `scripts/build_paper_tables.py` | FP 15 certificate: Full accepted and Merge rejected with 35 overlapping merged-layer cells |
+| Figure 6 | `tables/fig6_AB_AE_AC_instance_effects.csv` | `scripts/build_paper_tables.py` | 16 instance-level A-B, A-E, and A-C effects |
 ## Quick check
 
 Create a clean Python 3.12.3 environment, install the pinned packages, and run the artifact check. It reads the archived outputs, rebuilds the manuscript summaries, and prints `MATCH` only when every mapped value agrees.
@@ -32,6 +33,12 @@ python scripts/verify_paper_artifacts.py
 ```
 
 The check uses stored outputs and normally completes in about one minute; it does not require the third-party benchmark files.
+It also checks that all 96 archived Flat runs are present, that both 48-run budgets passed fresh verification, and that the frozen verification-protocol hash is unchanged.
+To print the A-E and B-E summaries directly from the 96 seed-level records, run:
+
+```powershell
+python scripts/analyze_flat_projection.py
+```
 
 ## Reproduction procedures
 
@@ -71,8 +78,8 @@ Code is licensed under the MIT License in `LICENSE`. Repository-generated data a
 
 ## Third-party benchmark material
 
-The OGC 2026 benchmark instances and official checker are distributed by the organizer at <https://www.optichallenge.com/>. They are not included in this repository and remain subject to the organizer’s terms. This package records identifiers and hashes only to let users verify separately obtained copies.
+The OGC 2026 benchmark instances are publicly downloadable from the organizer's official problem-description page at <https://optichallenge.com/problem-description>. The benchmark files and official checker are not included in this repository and remain subject to the organizer's terms. This package records identifiers and hashes only to let users verify separately obtained copies.
 
 ## Version note
 
-Tags `v1.0.0`–`v1.0.2` package earlier manuscript versions and do not correspond to the current paper. Version 2.0.0 is the reproducibility package mapped above.
+Tags `v1.0.0`–`v1.0.2` package earlier manuscript versions and do not correspond to the current paper. Tag `v2.0.0` is the initial CIE package. Version 2.1.0 adds the frozen Flat comparison, the exploratory organizer-baseline comparison, and the current manuscript mapping.

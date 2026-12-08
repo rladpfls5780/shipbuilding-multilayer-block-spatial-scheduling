@@ -1,0 +1,15 @@
+{
+  "meaning": "fresh official checker applied to a numeric-date-order in-memory view",
+  "order_adapter_policy": "numeric-date-order-in-memory-v1",
+  "order_adapter_sha256": "f6b97073c28609cae874ae26d04acd98bb6302647552a17888e58a09c3992b43",
+  "original_freeze_sha256": "ea967c52afbd7755975fb01fe9c8f85d228580c21ea890baf67949a2e0abb628",
+  "raw_checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94",
+  "raw_verification_sha256": "c9e3ac5dac4199a00da611f62e4cf341e6478a5c47456df94092f5b08b371fdf",
+  "recovery_manifest_sha256": "4c703365c69cedb6adb38220ab7bda48b7a1b171f788e4fa9e367050c6584077",
+  "run_id": "ogc-greedy--final_practice--prob_8--4T--r01",
+  "schema": "ogc-greedy-fresh-checker-order-recovery-v1",
+  "solution_sha256": "2ac35ae28245642c0e8453341fe81d01e694960ee8ac09a4abc3e0da5062cbcc",
+  "status": "PASS",
+  "stored_solution_rewritten": false,
+  "verified_utc": "2026-11-28T08:58:21.222154+00:00"
+}

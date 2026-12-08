@@ -1,0 +1,1986 @@
+{
+  "budget": "T",
+  "fail": 0,
+  "finished_utc": "2026-12-08T04:40:03.294775+00:00",
+  "flat_feasible": 48,
+  "full_feasible": 48,
+  "merge_feasible": 48,
+  "missing": 0,
+  "objective_matches_official": 48,
+  "objective_matches_stored_validation": 48,
+  "official_feasible": 48,
+  "pass": 48,
+  "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+  "results": [
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_15--i1109--s52001--E--T/attempt-002",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:17:12.258051+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2783.0,
+        "preference_loss": 10197.0,
+        "tardiness": 5188.0,
+        "total": 40712162.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5188.0,
+        "obj2": 2783,
+        "obj3": 10197.0,
+        "objective": 40712162.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 48,
+      "run_id": "flat-main--final_practice--prob_15--i1109--s52001--E--T",
+      "solution_sha256": "de08776ead81c17266fd8b5a32c668e0d919ba67e08c68d153ccd43f8230a9e5",
+      "started_utc": "2026-12-08T04:16:35.293581+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_15--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:17:44.539228+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 782.0,
+        "preference_loss": 10755.0,
+        "tardiness": 5168.0,
+        "total": 40909620.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5168.0,
+        "obj2": 782,
+        "obj3": 10755.0,
+        "objective": 40909620.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 49,
+      "run_id": "flat-main--final_practice--prob_15--i1110--s52002--E--T",
+      "solution_sha256": "6794111efed6e91d3a4261aab002bce2c3963cc10bc0b2a37e6ac06127ba4d28",
+      "started_utc": "2026-12-08T04:17:13.661091+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_15--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:18:16.798091+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 782.0,
+        "preference_loss": 10755.0,
+        "tardiness": 5147.0,
+        "total": 40769613.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5147.0,
+        "obj2": 782,
+        "obj3": 10755.0,
+        "objective": 40769613.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 50,
+      "run_id": "flat-main--final_practice--prob_15--i1111--s52003--E--T",
+      "solution_sha256": "57cec0f18c8ea0df8e62bb041c8f47274735eb46ed7b3e43cee1a003f4cfe5ba",
+      "started_utc": "2026-12-08T04:17:45.959795+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_18--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:18:42.042262+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7186.0,
+        "total": 28737595.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7186.0,
+        "obj2": 1691,
+        "obj3": 7281.0,
+        "objective": 28737595.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 51,
+      "run_id": "flat-main--final_practice--prob_18--i1109--s52001--E--T",
+      "solution_sha256": "3bd3bfb47b2daab283391c1686f9030455cf8d416e8b5c8bc65e88b3e54f28f9",
+      "started_utc": "2026-12-08T04:18:18.245795+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_18--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:19:07.320772+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7213.0,
+        "total": 28829125.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7213.0,
+        "obj2": 1691,
+        "obj3": 7281.0,
+        "objective": 28829125.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 52,
+      "run_id": "flat-main--final_practice--prob_18--i1110--s52002--E--T",
+      "solution_sha256": "c72fc950c96a66e546e5f6eb2eb395c558c151c6e09d13d1847290f59cf41831",
+      "started_utc": "2026-12-08T04:18:43.351938+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_18--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:19:31.859682+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1691.0,
+        "preference_loss": 7281.0,
+        "tardiness": 7212.0,
+        "total": 28825735.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7212.0,
+        "obj2": 1691,
+        "obj3": 7281.0,
+        "objective": 28825735.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 53,
+      "run_id": "flat-main--final_practice--prob_18--i1111--s52003--E--T",
+      "solution_sha256": "2431b3e2aa885f1f7cef7b98aa4504cd9d68c7c934b262fd2858b509efffd52c",
+      "started_utc": "2026-12-08T04:19:08.616815+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_23--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:20:19.344423+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3993.0,
+        "preference_loss": 11101.0,
+        "tardiness": 5518.0,
+        "total": 42350985.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5518.0,
+        "obj2": 3993,
+        "obj3": 11101.0,
+        "objective": 42350985.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 54,
+      "run_id": "flat-main--final_practice--prob_23--i1109--s52001--E--T",
+      "solution_sha256": "67654357573a0a35516ae5d16ddf3bf7e37b982bf0778d0079f17f9abdfd93b5",
+      "started_utc": "2026-12-08T04:19:33.166430+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_23--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:21:03.422290+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3799.0,
+        "preference_loss": 10582.0,
+        "tardiness": 5679.0,
+        "total": 43164290.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5679.0,
+        "obj2": 3799,
+        "obj3": 10582.0,
+        "objective": 43164290.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 55,
+      "run_id": "flat-main--final_practice--prob_23--i1110--s52002--E--T",
+      "solution_sha256": "e2d62026d407aed56497143fa6aa4573a829a245b91ec55d776303a523e9cb95",
+      "started_utc": "2026-12-08T04:20:20.899265+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_23--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:21:50.939784+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3422.0,
+        "preference_loss": 10626.0,
+        "tardiness": 5652.0,
+        "total": 43005150.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5652.0,
+        "obj2": 3422,
+        "obj3": 10626.0,
+        "objective": 43005150.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 56,
+      "run_id": "flat-main--final_practice--prob_23--i1111--s52003--E--T",
+      "solution_sha256": "d015bc7746a465e3ee9f49374c226879c964e0fea8c75fb12d1b5408d808e7df",
+      "started_utc": "2026-12-08T04:21:04.962654+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_31--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:23:09.463084+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2707.0,
+        "total": 19137319.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2707.0,
+        "obj2": 3975,
+        "obj3": 7000.0,
+        "objective": 19137319.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 57,
+      "run_id": "flat-main--final_practice--prob_31--i1109--s52001--E--T",
+      "solution_sha256": "e4ff82562bdf60bb123eda4167b2e34d417f1f0dea5a3f12a0e11e588db7abaf",
+      "started_utc": "2026-12-08T04:21:52.852209+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_31--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:24:25.311228+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2711.0,
+        "total": 19163987.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2711.0,
+        "obj2": 3975,
+        "obj3": 7000.0,
+        "objective": 19163987.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 58,
+      "run_id": "flat-main--final_practice--prob_31--i1110--s52002--E--T",
+      "solution_sha256": "910752959bad261753a228983321aa317ccc1a18f5635750ef2a507f4bbe721b",
+      "started_utc": "2026-12-08T04:23:11.606759+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_31--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:25:13.312552+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 3975.0,
+        "preference_loss": 7000.0,
+        "tardiness": 2701.0,
+        "total": 19097317.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2701.0,
+        "obj2": 3975,
+        "obj3": 7000.0,
+        "objective": 19097317.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 59,
+      "run_id": "flat-main--final_practice--prob_31--i1111--s52003--E--T",
+      "solution_sha256": "ec7f577c0b53e94e7a3a14ebdbd5c725515d38ed85d53cd85796732f29b5bdda",
+      "started_utc": "2026-12-08T04:24:26.956799+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_35--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:25:33.535092+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2019.0,
+        "preference_loss": 8737.0,
+        "tardiness": 3068.0,
+        "total": 1259562.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 3068.0,
+        "obj2": 2019,
+        "obj3": 8737.0,
+        "objective": 1259562.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 60,
+      "run_id": "flat-main--final_practice--prob_35--i1109--s52001--E--T",
+      "solution_sha256": "a072a3ce8ed81ce7753a7895b7de90ed32f8035300c1903cd6438358706f8d59",
+      "started_utc": "2026-12-08T04:25:14.950079+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_35--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:25:53.275260+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1705.0,
+        "preference_loss": 9180.0,
+        "tardiness": 3078.0,
+        "total": 1274539.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 3078.0,
+        "obj2": 1705,
+        "obj3": 9180.0,
+        "objective": 1274539.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 61,
+      "run_id": "flat-main--final_practice--prob_35--i1110--s52002--E--T",
+      "solution_sha256": "9c524fa76ff8786a7b6ada5ea51c423868d3f7484413831eb4f8bf7e2fbe3d62",
+      "started_utc": "2026-12-08T04:25:34.772347+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_35--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:26:13.003112+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2374.0,
+        "preference_loss": 9062.0,
+        "tardiness": 2996.0,
+        "total": 1244716.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2996.0,
+        "obj2": 2374,
+        "obj3": 9062.0,
+        "objective": 1244716.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 62,
+      "run_id": "flat-main--final_practice--prob_35--i1111--s52003--E--T",
+      "solution_sha256": "5f2e95baebd8dfaf7cec0b2dfbe7e0010b374b148065f10fc8ffb900d3cea8c4",
+      "started_utc": "2026-12-08T04:25:54.486744+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_38--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:26:54.350099+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5742.0,
+        "preference_loss": 9449.0,
+        "tardiness": 2608.0,
+        "total": 37901981.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2608.0,
+        "obj2": 5742,
+        "obj3": 9449.0,
+        "objective": 37901981.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 63,
+      "run_id": "flat-main--final_practice--prob_38--i1109--s52001--E--T",
+      "solution_sha256": "c14467b264a0cbc1fc92e0f9084536091f0133821ad6bce5440e7f7a8ce1161f",
+      "started_utc": "2026-12-08T04:26:14.221349+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_38--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:27:35.818258+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5295.0,
+        "preference_loss": 9298.0,
+        "tardiness": 2579.0,
+        "total": 37467112.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2579.0,
+        "obj2": 5295,
+        "obj3": 9298.0,
+        "objective": 37467112.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 64,
+      "run_id": "flat-main--final_practice--prob_38--i1110--s52002--E--T",
+      "solution_sha256": "97234ead41a05bb0b2071d553ac4b3dc6fd26bd06ed7b61fc5bfdb73731d8696",
+      "started_utc": "2026-12-08T04:26:55.757407+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_38--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:28:11.537181+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5118.0,
+        "preference_loss": 9178.0,
+        "tardiness": 2575.0,
+        "total": 37380305.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2575.0,
+        "obj2": 5118,
+        "obj3": 9178.0,
+        "objective": 37380305.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 65,
+      "run_id": "flat-main--final_practice--prob_38--i1111--s52003--E--T",
+      "solution_sha256": "6f3ea23a6e08ae593083671dd75372dd88569e580b7e50448656ee3fa711d658",
+      "started_utc": "2026-12-08T04:27:37.249599+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_39--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:28:28.145645+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 8705.0,
+        "obj2": 2996,
+        "obj3": 6050.0,
+        "objective": 118489757.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 66,
+      "run_id": "flat-main--final_practice--prob_39--i1109--s52001--E--T",
+      "solution_sha256": "e6bc01ff3959bcda2ab6d8e7631493f82ccb1b0ab984fb9162f0ddaff6e7ffca",
+      "started_utc": "2026-12-08T04:28:12.965601+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_39--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:28:44.628178+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 8705.0,
+        "obj2": 2996,
+        "obj3": 6050.0,
+        "objective": 118489757.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 67,
+      "run_id": "flat-main--final_practice--prob_39--i1110--s52002--E--T",
+      "solution_sha256": "2b96a8e1b62ca491dc7ead8642a27923628149b9990c52abe5e54af5669cde42",
+      "started_utc": "2026-12-08T04:28:29.329184+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_39--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:29:01.315898+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2996.0,
+        "preference_loss": 6050.0,
+        "tardiness": 8705.0,
+        "total": 118489757.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 8705.0,
+        "obj2": 2996,
+        "obj3": 6050.0,
+        "objective": 118489757.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 68,
+      "run_id": "flat-main--final_practice--prob_39--i1111--s52003--E--T",
+      "solution_sha256": "19a60b20a67ea2aa5cb471c14d2edf42c8e040b1abb3c4954a0f5869ee2a70f7",
+      "started_utc": "2026-12-08T04:28:45.850057+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_5--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:29:19.486064+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2540.0,
+        "preference_loss": 4738.0,
+        "tardiness": 5960.0,
+        "total": 21782740.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 5960.0,
+        "obj2": 2540,
+        "obj3": 4738.0,
+        "objective": 21782740.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 69,
+      "run_id": "flat-main--final_practice--prob_5--i1109--s52001--E--T",
+      "solution_sha256": "b02be746070c5255d4871ea26141a3735a25ab475e150d67f3b8be5ca77e58b6",
+      "started_utc": "2026-12-08T04:29:02.487229+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_5--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:29:37.811705+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 617.0,
+        "preference_loss": 4286.0,
+        "tardiness": 6089.0,
+        "total": 22014590.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 6089.0,
+        "obj2": 617,
+        "obj3": 4286.0,
+        "objective": 22014590.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 70,
+      "run_id": "flat-main--final_practice--prob_5--i1110--s52002--E--T",
+      "solution_sha256": "ca09fe646dc8b6f1db921504d7862fc2d7db3e8bea8ed23c4b5ce1070f0b26b9",
+      "started_utc": "2026-12-08T04:29:20.691751+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_5--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:29:56.232723+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1509.0,
+        "preference_loss": 4662.0,
+        "tardiness": 6018.0,
+        "total": 21936375.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 6018.0,
+        "obj2": 1509,
+        "obj3": 4662.0,
+        "objective": 21936375.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 71,
+      "run_id": "flat-main--final_practice--prob_5--i1111--s52003--E--T",
+      "solution_sha256": "e3bcc611d2d190e089be3691cf99f17fdce59cd304681e7ea68ce4e963d7c84a",
+      "started_utc": "2026-12-08T04:29:38.992442+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_8--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:30:25.982508+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1812.0,
+        "preference_loss": 6962.0,
+        "tardiness": 1323.0,
+        "total": 630345.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 1323.0,
+        "obj2": 1812,
+        "obj3": 6962.0,
+        "objective": 630345.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 72,
+      "run_id": "flat-main--final_practice--prob_8--i1109--s52001--E--T",
+      "solution_sha256": "e4988676005e5b297beb7ab7440ed9b564e86993eda6b4fd5023a3e133893be2",
+      "started_utc": "2026-12-08T04:29:57.459773+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_8--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:30:55.656059+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1670.0,
+        "preference_loss": 7015.0,
+        "tardiness": 1325.0,
+        "total": 632300.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 1325.0,
+        "obj2": 1670,
+        "obj3": 7015.0,
+        "objective": 632300.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 73,
+      "run_id": "flat-main--final_practice--prob_8--i1110--s52002--E--T",
+      "solution_sha256": "ebd635de01752a66b0af2ac3a8c3461c97f49ae3a1c77af0ed21aed498b807a7",
+      "started_utc": "2026-12-08T04:30:27.345923+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--final_practice--prob_8--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:31:27.582773+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1812.0,
+        "preference_loss": 6962.0,
+        "tardiness": 1311.0,
+        "total": 626349.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 1311.0,
+        "obj2": 1812,
+        "obj3": 6962.0,
+        "objective": 626349.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 74,
+      "run_id": "flat-main--final_practice--prob_8--i1111--s52003--E--T",
+      "solution_sha256": "e09960974e141630778402da33895f9ad15f0b10331ace8e3a5e9263762c2a57",
+      "started_utc": "2026-12-08T04:30:57.018341+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_10--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:31:45.968277+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 12681,
+        "obj3": 7758.0,
+        "objective": 1120581.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 75,
+      "run_id": "flat-main--train--prob_10--i1109--s52001--E--T",
+      "solution_sha256": "4cfed012f224a5065827452ef918f2e2d163eac088483896a9859f9e8d02c7ce",
+      "started_utc": "2026-12-08T04:31:28.965055+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_10--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:32:04.109219+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 12681,
+        "obj3": 7758.0,
+        "objective": 1120581.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 76,
+      "run_id": "flat-main--train--prob_10--i1110--s52002--E--T",
+      "solution_sha256": "08f23ffd117ced23f42dcc964f64528e26d228e405e8fd3f4d8ec318922560e7",
+      "started_utc": "2026-12-08T04:31:47.157152+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_10--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:32:22.249077+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 12681.0,
+        "preference_loss": 7758.0,
+        "tardiness": 0.0,
+        "total": 1120581.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 12681,
+        "obj3": 7758.0,
+        "objective": 1120581.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 77,
+      "run_id": "flat-main--train--prob_10--i1111--s52003--E--T",
+      "solution_sha256": "5568015015a0e54c7dec1650e1c86198b078cd9a82e38d1baa567ecf67655f9f",
+      "started_utc": "2026-12-08T04:32:05.308453+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_14--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:32:54.364504+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5562.0,
+        "preference_loss": 8403.0,
+        "tardiness": 7.0,
+        "total": 1269855.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7.0,
+        "obj2": 5562,
+        "obj3": 8403.0,
+        "objective": 1269855.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 78,
+      "run_id": "flat-main--train--prob_14--i1109--s52001--E--T",
+      "solution_sha256": "9ac5ef6a0ed5e3197826577691d73922207d63c0c4975e115fe5f1624f496fba",
+      "started_utc": "2026-12-08T04:32:23.447192+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_14--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:33:26.471495+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5562.0,
+        "preference_loss": 8329.0,
+        "tardiness": 6.0,
+        "total": 1242235.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 6.0,
+        "obj2": 5562,
+        "obj3": 8329.0,
+        "objective": 1242235.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 79,
+      "run_id": "flat-main--train--prob_14--i1110--s52002--E--T",
+      "solution_sha256": "69fc5eaf32594857aca3270a0d542813fe93523b38316241ffea8fb18596dc5f",
+      "started_utc": "2026-12-08T04:32:55.765968+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_14--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:33:58.685744+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5491.0,
+        "preference_loss": 8170.0,
+        "tardiness": 6.0,
+        "total": 1220733.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 6.0,
+        "obj2": 5491,
+        "obj3": 8170.0,
+        "objective": 1220733.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 80,
+      "run_id": "flat-main--train--prob_14--i1111--s52003--E--T",
+      "solution_sha256": "00928b64aee3a1b902d0db627cc7831adff2395add48c44133d162f65f7fdc07",
+      "started_utc": "2026-12-08T04:33:27.866480+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_24--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:34:12.673834+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 162.0,
+        "total": 3106526.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 162.0,
+        "obj2": 196,
+        "obj3": 3152.0,
+        "objective": 3106526.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 81,
+      "run_id": "flat-main--train--prob_24--i1109--s52001--E--T",
+      "solution_sha256": "69cd4192aae9ad530f4ab70b069828c8c68e4552f999a2331c3efc2a3b8ab4c7",
+      "started_utc": "2026-12-08T04:34:00.087789+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_24--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:34:27.339800+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 159.0,
+        "total": 3066527.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 159.0,
+        "obj2": 196,
+        "obj3": 3152.0,
+        "objective": 3066527.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 82,
+      "run_id": "flat-main--train--prob_24--i1110--s52002--E--T",
+      "solution_sha256": "276cdf9bffce5fc73947ad7290339e4c07be98f550593761b8baa38d68b2e166",
+      "started_utc": "2026-12-08T04:34:13.817871+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_24--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:34:42.303885+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 196.0,
+        "preference_loss": 3152.0,
+        "tardiness": 159.0,
+        "total": 3066527.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 159.0,
+        "obj2": 196,
+        "obj3": 3152.0,
+        "objective": 3066527.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 83,
+      "run_id": "flat-main--train--prob_24--i1111--s52003--E--T",
+      "solution_sha256": "2dc5bcfe4509e58ab6194970ff66a0521ac98d1397874df96bd7bffa7ebdef6e",
+      "started_utc": "2026-12-08T04:34:28.486201+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_26--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:35:01.398537+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2487.0,
+        "total": 34115904.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2487.0,
+        "obj2": 2469,
+        "obj3": 6263.0,
+        "objective": 34115904.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 84,
+      "run_id": "flat-main--train--prob_26--i1109--s52001--E--T",
+      "solution_sha256": "d61e6d686ee4bb46226e8ebc1ea739d7a09072f1740ab4688b140a747a273be3",
+      "started_utc": "2026-12-08T04:34:43.448773+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_26--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:35:20.680686+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2486.0,
+        "total": 34102571.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2486.0,
+        "obj2": 2469,
+        "obj3": 6263.0,
+        "objective": 34102571.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 85,
+      "run_id": "flat-main--train--prob_26--i1110--s52002--E--T",
+      "solution_sha256": "83943f4263f7d05cf3f153878588e78784d3149211532f0e5055f86abf7eb695",
+      "started_utc": "2026-12-08T04:35:02.622917+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_26--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:35:39.770845+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 2469.0,
+        "preference_loss": 6263.0,
+        "tardiness": 2486.0,
+        "total": 34102571.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2486.0,
+        "obj2": 2469,
+        "obj3": 6263.0,
+        "objective": 34102571.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 86,
+      "run_id": "flat-main--train--prob_26--i1111--s52003--E--T",
+      "solution_sha256": "ee9d4329df45138e6de06ba5b330b8863615db29f753f45d5b59bd60c7fa80ef",
+      "started_utc": "2026-12-08T04:35:21.910258+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_32--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:36:00.881892+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1976.0,
+        "preference_loss": 7196.0,
+        "tardiness": 2232.0,
+        "total": 11766736.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2232.0,
+        "obj2": 1976,
+        "obj3": 7196.0,
+        "objective": 11766736.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 87,
+      "run_id": "flat-main--train--prob_32--i1109--s52001--E--T",
+      "solution_sha256": "aecbf6e3797b384a0036c9e7d5c04a7ae1b91f85b94c3a02d5fc984fecab5610",
+      "started_utc": "2026-12-08T04:35:40.970280+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_32--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:36:22.740300+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1363.0,
+        "preference_loss": 6917.0,
+        "tardiness": 2304.0,
+        "total": 11836247.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2304.0,
+        "obj2": 1363,
+        "obj3": 6917.0,
+        "objective": 11836247.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 88,
+      "run_id": "flat-main--train--prob_32--i1110--s52002--E--T",
+      "solution_sha256": "1f3e0c255307e26f430f561a572fda37a9cb6f8d2417028eddebd675d6207dfa",
+      "started_utc": "2026-12-08T04:36:02.097164+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_32--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:36:42.163417+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 1047.0,
+        "preference_loss": 6980.0,
+        "tardiness": 2291.0,
+        "total": 11829138.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 2291.0,
+        "obj2": 1047,
+        "obj3": 6980.0,
+        "objective": 11829138.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 89,
+      "run_id": "flat-main--train--prob_32--i1111--s52003--E--T",
+      "solution_sha256": "2ba17f7365ce74175f2c0f445d1a744890b7e70923d93e30e463fdd23c47f662",
+      "started_utc": "2026-12-08T04:36:23.958521+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_40--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:37:12.630155+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 4566.0,
+        "preference_loss": 11621.0,
+        "tardiness": 7737.0,
+        "total": 5316218.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7737.0,
+        "obj2": 4566,
+        "obj3": 11621.0,
+        "objective": 5316218.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 90,
+      "run_id": "flat-main--train--prob_40--i1109--s52001--E--T",
+      "solution_sha256": "9fc4410ec2fb2145b3f2eaeace7f71ea7b5e5af7c5bbff26de508fd5c5213682",
+      "started_utc": "2026-12-08T04:36:43.383407+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_40--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:37:44.597821+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 4566.0,
+        "preference_loss": 11621.0,
+        "tardiness": 7733.0,
+        "total": 5313550.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7733.0,
+        "obj2": 4566,
+        "obj3": 11621.0,
+        "objective": 5313550.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 91,
+      "run_id": "flat-main--train--prob_40--i1110--s52002--E--T",
+      "solution_sha256": "c7634046bfd5d5635b65bd989a4df6da4c52c498ef537985318ce552393c16be",
+      "started_utc": "2026-12-08T04:37:13.986404+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_40--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:38:16.445155+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 5082.0,
+        "preference_loss": 12569.0,
+        "tardiness": 7867.0,
+        "total": 5415768.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 7867.0,
+        "obj2": 5082,
+        "obj3": 12569.0,
+        "objective": 5415768.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 92,
+      "run_id": "flat-main--train--prob_40--i1111--s52003--E--T",
+      "solution_sha256": "0fcec9e96cfad4d0afb3740a08291687fa3c29148cdf0f00076ae915d3957a46",
+      "started_utc": "2026-12-08T04:37:45.965213+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_9--i1109--s52001--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:38:52.002593+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 9445,
+        "obj3": 7359.0,
+        "objective": 1151075.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 93,
+      "run_id": "flat-main--train--prob_9--i1109--s52001--E--T",
+      "solution_sha256": "a7cad91b02138c533272efdce907cd6a239fe43c2b2c93aacecfe3cf173cc489",
+      "started_utc": "2026-12-08T04:38:17.821028+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_9--i1110--s52002--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:39:27.618834+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 9445,
+        "obj3": 7359.0,
+        "objective": 1151075.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 94,
+      "run_id": "flat-main--train--prob_9--i1110--s52002--E--T",
+      "solution_sha256": "15a4e1225b496742c671c0e81bdeb6056a3debc16043fa30cdb06dde759a5c28",
+      "started_utc": "2026-12-08T04:38:53.428735+00:00",
+      "status": "PASS"
+    },
+    {
+      "attempt_path": "stage1/runs/main/T/flat-main--train--prob_9--i1111--s52003--E--T/attempt-001",
+      "budget": "T",
+      "finished_utc": "2026-12-08T04:40:02.743899+00:00",
+      "flat": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "full": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "merge": {
+        "feasible": true,
+        "reason": "PASS"
+      },
+      "objective": {
+        "imbalance": 9445.0,
+        "preference_loss": 7359.0,
+        "tardiness": 0.0,
+        "total": 1151075.0
+      },
+      "objective_components_match_official": true,
+      "objective_matches_official": true,
+      "objective_matches_stored_validation": true,
+      "official": {
+        "feasible": true,
+        "obj1": 0.0,
+        "obj2": 9445,
+        "obj3": 7359.0,
+        "objective": 1151075.0,
+        "stage": 5,
+        "violations": []
+      },
+      "protocol_payload_sha256": "848e8b21faa1e2218f41a1c03c3695c04f7a0bf45f9b54b04c8130a3c822c4de",
+      "row_index": 95,
+      "run_id": "flat-main--train--prob_9--i1111--s52003--E--T",
+      "solution_sha256": "a968f53e00c4e3705c48a7833abef72b454af3b2e045bae2d2b047a418468268",
+      "started_utc": "2026-12-08T04:39:29.059867+00:00",
+      "status": "PASS"
+    }
+  ],
+  "rows": 48,
+  "status": "PASS"
+}

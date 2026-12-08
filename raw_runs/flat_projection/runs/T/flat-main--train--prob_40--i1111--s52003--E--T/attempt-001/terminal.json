@@ -1,0 +1,10 @@
+{
+  "cell": "E",
+  "checking_method": "accelerated",
+  "finished_utc": "2026-12-07T15:03:50.700915+00:00",
+  "representation": "flat",
+  "run_id": "flat-main--train--prob_40--i1111--s52003--E--T",
+  "run_sha256": "5ac67b7369084273f4fae6969e6ee73f0cfca6ca501dcbfd0498d28917182cd9",
+  "started_utc": "2026-12-07T14:55:25.861316+00:00",
+  "status": "PASS"
+}

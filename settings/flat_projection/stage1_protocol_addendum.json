@@ -1,0 +1,55 @@
+{
+  "schema": "flat-projection-stage1-addendum-v1",
+  "status": "FROZEN_BEFORE_STAGE1_SEARCH",
+  "parent_protocol_payload_sha256": "1bbda4242f0f165165956951d86144b54c01a36ee40f76f0721a396ab8e882bc",
+  "parent_protocol_file_sha256": "958b084f66049fbba81bbeb3d3df0e1fd33fd7e600b484d753f91ae05092720b",
+  "clarifications": {
+    "candidate_pool": {
+      "flat_cross_band_candidates": 0,
+      "reason": "Flat exposes one active representation band, so the h != k condition in the common cross-band anchor generator is never satisfied.",
+      "no_reserved_slots": true,
+      "behavior": "The generic pool is first materialized in original, local, contact, global order. CORE240 then inserts up to 16 cross-band candidates between local and the remaining generic candidates. With zero Flat cross-band candidates, the generic pool is retained unchanged, subject to the existing unique-candidate cap of 64, raw-draw cap of 640, stream caps, deduplication, and deadline rule.",
+      "candidate_cap": 64,
+      "raw_draw_cap": 640,
+      "local_cap": 24,
+      "contact_cap": 24,
+      "core400_candidate_code_sha256": "08865acaad73b149f92bc6cdd61b561f2dd32b880e02c632898bc93a5bc092fe",
+      "generic_candidate_code_sha256": "db58d3b6050974e79f0c164cbc6709a8b37ea38b9bbc9e1439bf27c2aedc7236"
+    },
+    "configuration_identity": {
+      "cell": "E",
+      "representation": "flat",
+      "checking_method": "accelerated",
+      "run_id_pattern": "flat-main--<instance>--i<initial_seed>--s<search_seed>--E--4T",
+      "required_request_and_result_fields": [
+        "cell=E",
+        "representation=flat",
+        "checking_method=accelerated",
+        "flat_rule=cellwise_or_all_input_layers_single_band",
+        "cells_per_meter=2"
+      ],
+      "internal_compatibility_key": "The unchanged checker API may receive the key 'full' together with FlatMaskFactory, but this is an internal compatibility detail only. Every external run request, directory, terminal record, trace, solution record, validation record, and analysis row must identify the experimental configuration as E/Flat.",
+      "flat_mask_factory_sha256": "974dd6274ddbda88d0aec410d477e3b56bf017acba71456fdfda7cd87f3b13d4"
+    },
+    "execution_time_and_approval": {
+      "workers": 1,
+      "serial_execution": true,
+      "primary_4T_runs": 48,
+      "primary_4T_nominal_seconds": 70560,
+      "primary_4T_nominal_hours": 19.6,
+      "note": "Allow additional setup, independent validation, and file-finalization time beyond the nominal 19.6 hours.",
+      "baseline_T_runs": 48,
+      "baseline_T_nominal_seconds": 17640,
+      "baseline_T_nominal_hours": 4.9,
+      "baseline_rule": "Do not start any T run with the 4T campaign. After all 48 4T runs and their independent validation are complete, obtain a separate explicit approval before freezing and executing the T matrix. The decision must not depend on the observed quality results."
+    }
+  },
+  "pre_run_gates": [
+    "Freeze and hash the Stage 1 runner, execution matrix, environment record, and output schema before the first E search run.",
+    "Assert that every request and result uses cell E and representation flat externally.",
+    "Assert on a no-search candidate-materialization check that Flat emits zero layer_cross_band candidates and that no candidate slots are reserved for that stream.",
+    "Verify all 48 initial assignment hashes against input_manifest.csv.",
+    "Run only the 48 serial 4T rows after explicit approval."
+  ]
+}
+

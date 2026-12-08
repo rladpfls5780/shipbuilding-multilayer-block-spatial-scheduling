@@ -1,0 +1,29 @@
+{
+  "checker_sha256": "d45aaeafdce8bf80d59d097f655c43313a4951bed43b6628e3b1cf62d4876a94",
+  "instance_sha256": "c34918e2a232d2701022b0f99f896e10617549eca9be21ae4ac7c49d2010a5ec",
+  "meaning": "experiment-integrity verification; baseline outcome is recorded separately",
+  "obj1": 8870.0,
+  "obj2": 499,
+  "obj3": 1404.0,
+  "objective": 30129801.0,
+  "operation_audit": {
+    "bad_entry_counts": {},
+    "bad_exit_counts": {},
+    "entry_exit_complete": true,
+    "operations_is_dict": true,
+    "unexpected_block_ids": []
+  },
+  "outcome": "FEASIBLE",
+  "quality_eligible": true,
+  "ready_sha256": "db533ce08548eff32c4a5c34d72dd121e2cdce9960dd4b1184b18f70039e3d72",
+  "request_sha256": "eeb037160e6ec337910b976e2bbd3ce88f9dd707ef3697b3b65f9fc26ae57d33",
+  "return_marker_sha256": "0c0034d63ae4d108af2cd11260fd76e19d30dd837f482c2b662fd5196352c916",
+  "run_id": "ogc-greedy--final_practice--prob_5--4T--r01",
+  "run_sha256": "2c21cd543119c6961ed9f2a97ff67ca6c70cabc409eddbde6cce3af1fb382ead",
+  "schema": "ogc-greedy-fresh-checker-verification-v2",
+  "solution_sha256": "d5c78658cedfd39dda8ec5dce3fd376be6c8b52af492bf7be38cf51cc4021df1",
+  "status": "PASS",
+  "terminal_sha256": "fa95d9cd6eed219745cf10d593b4a2da66e555f76ea786de673d99c876e2e2a0",
+  "verified_utc": "2026-11-28T04:55:37.422094+00:00",
+  "worker_log_sha256": "ba4ed06a8a964b24451935cceb255a809f0e42d0e2acd92bf270fc66257dcea4"
+}

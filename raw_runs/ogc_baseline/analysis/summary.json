@@ -1,0 +1,40 @@
+{
+  "alns_aggregation": "median of three Full+M2 4T CORE240 seeds",
+  "alns_reliability_advantage_instances": 3,
+  "alns_win": 9,
+  "by_instance_sha256": "18167976a3b0c10c72db28456ad7c661a3c8e8e0b54834f321e4baf58c1388f3",
+  "component_note": "component values are marginal medians and need not decompose the median total",
+  "created_utc": "2026-11-28T16:30:26.595400+00:00",
+  "design_sha256": "a0624770bc38f713cdd0ebf5ec79a6e93788128aa1003ccf7efb9964307f55a8",
+  "failure_note": "baseline failures are reliability outcomes and are excluded from magnitude summaries",
+  "greedy_aggregation": "median of three technical repeats of the organizer-provided run",
+  "greedy_win": 4,
+  "inference": "descriptive only; no p-value or population-level hypothesis test",
+  "instances": 16,
+  "instances_with_identical_objective_across_three_feasible_repeats": 8,
+  "instances_with_identical_solution_hash_across_three_feasible_repeats": 8,
+  "interpretation_limit": "external constructive anchor; not a reproduction of a published literature algorithm or an optimality certificate",
+  "quality_comparable_instances": 13,
+  "replicate_relationship": "ALNS seeds and greedy timing repeats are not paired replicates",
+  "role": "exploratory descriptive external constructive-baseline anchor",
+  "schema": "ogc-greedy-analysis-v2",
+  "statistical_unit": "instance",
+  "status": "PASS",
+  "symmetric_objective_effect_pct": {
+    "maximum": 159.6824760919403,
+    "median": 13.68126874016151,
+    "minimum": -48.795895413155016,
+    "q1": -7.715361949625838,
+    "q3": 95.60811431661797
+  },
+  "technical_outcome_counts": {
+    "EXCEPTION": 0,
+    "FEASIBLE": 39,
+    "INFEASIBLE": 9,
+    "TIMEOUT": 0
+  },
+  "technical_repeats_sha256": "8d5eadbe019a330fac3ec56acb7e0953937c6e21b39ff09b9de260385a1647f4",
+  "technical_runs": 48,
+  "tie": 0,
+  "tie_tolerance_objective_units": 1e-06
+}

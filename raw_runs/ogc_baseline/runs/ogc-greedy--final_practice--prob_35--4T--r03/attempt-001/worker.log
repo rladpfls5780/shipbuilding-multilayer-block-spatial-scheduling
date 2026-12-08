@@ -1,0 +1,114 @@
+[Greedy] Instance : prob_35
+[Greedy] Bays     : 4  |  Blocks : 250  |  Timelimit : 1920.0s
+[Greedy] Weights  : w1=333  w2=1  w3=27
+[Greedy] --------------------------------------------------------
+[Greedy]   bay[0]  35x25
+[Greedy]   bay[1]  32x18
+[Greedy]   bay[2]  53x16
+[Greedy]   bay[3]  38x15
+[Greedy] --------------------------------------------------------
+[Greedy] Phase 1 : EDD greedy placement ...
+[Greedy]     25/250  block109  -> bay2 (37,0) oi=3  t=[2,16)  loads=[b0=335 b1=298 b2=497 b3=524]  fallback=0  2.7s
+[Greedy]     50/250  block149  -> bay3 (11,0) oi=0  t=[13,24)  loads=[b0=1124 b1=373 b2=877 b3=757]  fallback=0  18.7s
+[Greedy]     75/250  block17   -> bay3 (29,14) oi=3  t=[18,34)  loads=[b0=1589 b1=799 b2=1841 b3=1230]  fallback=0  61.6s
+[Greedy]    100/250  block100  -> bay2 (49,13) oi=4  t=[15,33)  loads=[b0=2472 b1=1375 b2=2519 b3=1298]  fallback=0  155.8s
+[Greedy]    125/250  block130  -> bay3 (30,2) oi=7  t=[32,41)  loads=[b0=3152 b1=1584 b2=3342 b3=2297]  fallback=0  291.4s
+[Greedy]    150/250  block39   -> bay1 (27,1) oi=1  t=[33,46)  loads=[b0=3593 b1=2338 b2=4172 b3=2909]  fallback=0  366.7s
+[Greedy]    175/250  block52   -> bay2 (8,12) oi=6  t=[41,61)  loads=[b0=4497 b1=2453 b2=4931 b3=3247]  fallback=0  467.1s
+[Greedy]    200/250  block223  -> bay0 (1,24) oi=9  t=[48,66)  loads=[b0=5486 b1=3130 b2=5433 b3=3893]  fallback=0  552.7s
+[Greedy]    225/250  block173  -> bay3 (16,14) oi=9  t=[55,72)  loads=[b0=6898 b1=4449 b2=6045 b3=4551]  fallback=0  660.9s
+[Greedy]    250/250  block125  -> bay2 (28,11) oi=6  t=[65,85)  loads=[b0=7462 b1=4668 b2=7205 b3=5258]  fallback=0  810.0s
+[Greedy] Phase 1 done  |  placed=250  bay0=7462  bay1=4668  bay2=7205  bay3=5258  elapsed=810.01s
+[Greedy] --------------------------------------------------------
+[Greedy] Phase 2 : repair  mode=greedy
+[Greedy] Repair pass 1: 158 violation(s)  stage=2  elapsed=810.1s
+[Greedy]   repair   1/35  block180  [time]  bay1 (18,12)  N/A -> [4,13)  elapsed=846.8s
+[Greedy]   repair   2/35  block6    [time]  bay2 (42,0)  N/A -> [4,14)  elapsed=884.0s
+[Greedy]   repair   3/35  block43   [time]  bay2 (13,7)  N/A -> [5,16)  elapsed=922.9s
+[Greedy]   repair   4/35  block56   [time]  bay2 (0,13)  N/A -> [5,17)  elapsed=958.3s
+[Greedy]   repair   5/35  block247  [time]  bay2 (5,3)  N/A -> [2,14)  elapsed=995.7s
+[Greedy]   repair   6/35  block121  [time]  bay0 (18,0)  N/A -> [15,24)  elapsed=1037.9s
+[Greedy]   repair   7/35  block46   [time]  bay1 (31,11)  N/A -> [9,22)  elapsed=1075.7s
+[Greedy]   repair   8/35  block105  [time]  bay0 (35,17)  N/A -> [3,19)  elapsed=1104.7s
+[Greedy]   repair   9/35  block67   [time]  bay0 (25,20)  N/A -> [7,19)  elapsed=1145.8s
+[Greedy]   repair  10/35  block113  [time]  bay1 (18,14)  N/A -> [16,24)  elapsed=1182.1s
+[Greedy]   repair  11/35  block124  [time]  bay2 (34,4)  N/A -> [18,27)  elapsed=1213.2s
+[Greedy]   repair  12/35  block34   [time]  bay0 (9,12)  N/A -> [48,66)  elapsed=1238.3s
+[Greedy]   repair  13/35  block211  [time]  bay0 (5,10)  N/A -> [25,33)  elapsed=1264.8s
+[Greedy]   repair  14/35  block126  [time]  bay3 (14,0)  N/A -> [68,83)  elapsed=1282.4s
+[Greedy]   repair  15/35  block31   [time]  bay3 (25,6)  N/A -> [18,32)  elapsed=1310.0s
+[Greedy]   repair  16/35  block97   [time]  bay3 (32,6)  N/A -> [37,52)  elapsed=1333.4s
+[Greedy]   repair  17/35  block73   [time]  bay0 (31,14)  N/A -> [28,37)  elapsed=1363.5s
+[Greedy]   repair  18/35  block95   [time]  bay0 (0,0)  N/A -> [53,72)  elapsed=1384.2s
+[Greedy]   repair  19/35  block58   [time]  bay1 (30,10)  N/A -> [24,35)  elapsed=1420.2s
+[Greedy]   repair  20/35  block19   [time]  bay0 (16,22)  N/A -> [30,44)  elapsed=1444.4s
+[Greedy]   repair  21/35  block233  [time]  bay1 (32,12)  N/A -> [67,83)  elapsed=1462.5s
+[Greedy]   repair  22/35  block23   [time]  bay1 (9,6)  N/A -> [51,65)  elapsed=1479.3s
+[Greedy]   repair  23/35  block155  [time]  bay2 (13,5)  N/A -> [36,54)  elapsed=1496.2s
+[Greedy]   repair  24/35  block35   [time]  bay0 (13,11)  N/A -> [64,79)  elapsed=1509.3s
+[Greedy]   repair  25/35  block179  [time]  bay0 (6,13)  N/A -> [66,81)  elapsed=1519.5s
+[Greedy]   repair  26/35  block122  [time]  bay1 (6,13)  N/A -> [68,84)  elapsed=1531.5s
+[Greedy]   repair  27/35  block166  [time]  bay2 (6,2)  N/A -> [54,74)  elapsed=1546.2s
+[Greedy]   repair  28/35  block14   [time]  bay2 (41,15)  N/A -> [60,78)  elapsed=1562.1s
+[Greedy]   repair  29/35  block160  [time]  bay0 (17,2)  N/A -> [69,89)  elapsed=1570.4s
+[Greedy]   repair  30/35  block249  [time]  bay2 (41,1)  N/A -> [65,85)  elapsed=1584.2s
+[Greedy]   repair  31/35  block217  [time]  bay1 (3,4)  N/A -> [55,67)  elapsed=1594.2s
+[Greedy]   repair  32/35  block48   [time]  bay2 (28,6)  N/A -> [51,64)  elapsed=1607.0s
+[Greedy]   repair  33/35  block45   [time]  bay2 (26,11)  N/A -> [48,64)  elapsed=1617.3s
+[Greedy]   repair  34/35  block191  [time]  bay0 (8,15)  N/A -> [66,81)  elapsed=1626.6s
+[Greedy]   repair  35/35  block148  [time]  bay2 (20,5)  N/A -> [69,85)  elapsed=1632.6s
+[Greedy] Repair pass 2: 23 violation(s)  stage=2  elapsed=1632.6s
+[Greedy]   repair   1/7  block210  [time]  bay2 (47,11)  N/A -> [3,14)  elapsed=1679.4s
+[Greedy]   repair   2/7  block192  [time]  bay1 (13,15)  N/A -> [24,36)  elapsed=1705.6s
+[Greedy]   repair   3/7  block18   [time]  bay3 (38,6)  N/A -> [21,34)  elapsed=1743.8s
+[Greedy]   repair   4/7  block8    [forced]  bay2 (4,9)  N/A -> [85,103)  elapsed=1743.8s
+[Greedy]   repair   5/7  block112  [forced]  bay2 (0,4)  N/A -> [103,117)  elapsed=1743.8s
+[Greedy]   repair   6/7  block101  [forced]  bay0 (0,1)  N/A -> [89,101)  elapsed=1743.8s
+[Greedy]   repair   7/7  block48   [forced]  bay2 (1,0)  N/A -> [117,130)  elapsed=1743.8s
+[Greedy] Repair pass 3: 2 violation(s)  stage=2  elapsed=1743.8s
+[Greedy]   repair   1/1  block146  [forced]  bay2 (0,1)  N/A -> [130,148)  elapsed=1743.8s
+[Greedy] Repair pass 4: 64 violation(s)  stage=3  elapsed=1743.9s
+[Greedy]   repair   1/27  block200  [forced]  bay0 (0,0)  N/A -> [101,117)  elapsed=1743.9s
+[Greedy]   repair   2/27  block230  [forced]  bay1 (0,1)  N/A -> [87,99)  elapsed=1743.9s
+[Greedy]   repair   3/27  block206  [forced]  bay2 (1,8)  N/A -> [148,164)  elapsed=1743.9s
+[Greedy]   repair   4/27  block222  [forced]  bay2 (0,2)  N/A -> [164,175)  elapsed=1743.9s
+[Greedy]   repair   5/27  block163  [forced]  bay2 (10,0)  N/A -> [175,193)  elapsed=1743.9s
+[Greedy]   repair   6/27  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1743.9s
+[Greedy]   repair   7/27  block165  [forced]  bay2 (0,2)  N/A -> [193,204)  elapsed=1743.9s
+[Greedy]   repair   8/27  block104  [forced]  bay2 (0,3)  N/A -> [204,217)  elapsed=1743.9s
+[Greedy]   repair   9/27  block68   [forced]  bay1 (8,3)  N/A -> [99,114)  elapsed=1743.9s
+[Greedy]   repair  10/27  block62   [forced]  bay0 (7,5)  N/A -> [117,131)  elapsed=1743.9s
+[Greedy]   repair  11/27  block141  [forced]  bay2 (9,1)  N/A -> [217,237)  elapsed=1743.9s
+[Greedy]   repair  12/27  block143  [forced]  bay2 (0,0)  N/A -> [237,255)  elapsed=1743.9s
+[Greedy]   repair  13/27  block99   [forced]  bay0 (0,1)  N/A -> [131,150)  elapsed=1743.9s
+[Greedy]   repair  14/27  block119  [forced]  bay3 (5,0)  N/A -> [99,109)  elapsed=1743.9s
+[Greedy]   repair  15/27  block60   [forced]  bay2 (7,1)  N/A -> [255,269)  elapsed=1743.9s
+[Greedy]   repair  16/27  block3    [forced]  bay1 (7,1)  N/A -> [114,132)  elapsed=1743.9s
+[Greedy]   repair  17/27  block168  [forced]  bay0 (14,1)  N/A -> [150,170)  elapsed=1743.9s
+[Greedy]   repair  18/27  block42   [forced]  bay0 (2,0)  N/A -> [170,184)  elapsed=1743.9s
+[Greedy]   repair  19/27  block179  [forced]  bay3 (0,1)  N/A -> [109,124)  elapsed=1743.9s
+[Greedy]   repair  20/27  block69   [forced]  bay3 (8,1)  N/A -> [124,140)  elapsed=1743.9s
+[Greedy]   repair  21/27  block72   [forced]  bay2 (3,1)  N/A -> [269,286)  elapsed=1743.9s
+[Greedy]   repair  22/27  block131  [forced]  bay3 (6,1)  N/A -> [140,159)  elapsed=1743.9s
+[Greedy]   repair  23/27  block117  [forced]  bay2 (0,0)  N/A -> [286,298)  elapsed=1743.9s
+[Greedy]   repair  24/27  block223  [forced]  bay0 (1,1)  N/A -> [184,202)  elapsed=1743.9s
+[Greedy]   repair  25/27  block102  [forced]  bay0 (0,0)  N/A -> [202,214)  elapsed=1743.9s
+[Greedy]   repair  26/27  block159  [forced]  bay0 (0,0)  N/A -> [214,231)  elapsed=1743.9s
+[Greedy]   repair  27/27  block195  [forced]  bay1 (0,1)  N/A -> [132,149)  elapsed=1743.9s
+[Greedy] Repair pass 5: 1 violation(s)  stage=2  elapsed=1743.9s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1743.9s
+[Greedy] Repair pass 6: 1 violation(s)  stage=2  elapsed=1744.0s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1744.0s
+[Greedy] Repair pass 7: 1 violation(s)  stage=2  elapsed=1744.0s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1744.0s
+[Greedy] Repair pass 8: 1 violation(s)  stage=2  elapsed=1744.0s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1744.0s
+[Greedy] Repair pass 9: 1 violation(s)  stage=2  elapsed=1744.1s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1744.1s
+[Greedy] Repair pass 10: 1 violation(s)  stage=2  elapsed=1744.1s
+[Greedy]   repair   1/1  block17   [forced]  bay3 (7,1)  N/A -> [83,99)  elapsed=1744.1s
+[Greedy] Repair done  |  INFEASIBLE stage=2    forced=32  elapsed=1744.1s
+[Greedy] --------------------------------------------------------
+[Greedy] Done  |  assigned=250/250  elapsed=1744.14s
+[Greedy] INFEASIBLE stage=2
+[Greedy]   Stage2: t=83: block 17 exceeds bay boundary (area=3.302)

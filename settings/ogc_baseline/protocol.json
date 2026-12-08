@@ -1,0 +1,47 @@
+{
+  "adaptation_rule": "no instances, budgets, algorithm settings, or reporting rules change after any greedy result is observed",
+  "algorithm": "unmodified organizer-provided myalgorithm.py calling baseline_greedy.py",
+  "budget": "4T using the same block-count schedule as CORE240",
+  "comparison": "per-instance median of three greedy technical repeats versus median Full+M2 4T objective over three CORE240 seeds",
+  "created_utc": "2026-11-27T08:41:07.298997+00:00",
+  "deadline_rule": "algorithm return or algorithm-exception marker must be written by the exact 4T monotonic deadline; post-return checking and artifact writing have a separate 60 s grace",
+  "environment": {
+    "executable": "C:\\Users\\USER\\miniconda3\\python.exe",
+    "logical_cpu_count": 28,
+    "platform": "Windows-11-10.0.22631-SP0",
+    "python": "3.12.3 | packaged by conda-forge | (main, Apr 15 2024, 18:20:11) [MSC v.1938 64 bit (AMD64)]",
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "failure_rule": "TIMEOUT, INFEASIBLE, or algorithm EXCEPTION is a recorded baseline outcome. It is not converted to an infinite objective and does not enter quality-effect magnitudes.",
+  "inference_rule": "exploratory descriptive only; no p-value or confirmatory hypothesis test",
+  "instances": 16,
+  "launch_gate": "D48_PASS",
+  "literature_algorithm_reproduction": false,
+  "nominal_budget_s": 70560,
+  "parallel_workers": 1,
+  "primary_outputs": [
+    "baseline outcome counts: feasible, infeasible, timeout, and exception",
+    "ALNS reliability-advantage count for instances without three feasible baseline repeats",
+    "quality win/tie/loss on the subset with three independently verified feasible baseline repeats",
+    "median and IQR of the symmetric objective effect on that quality-comparable subset",
+    "component-wise descriptive comparison on that same subset",
+    "technical-repeat reliability and solution-hash stability"
+  ],
+  "public_score_comparison": false,
+  "quality_effect": "200*(greedy-ALNS)/(abs(greedy)+abs(ALNS)); positive favors ALNS",
+  "reason_for_technical_repeats": "the supplied baseline has no random generator, but its 90% and 98% wall-clock guards can change the repair path under timing noise",
+  "replicates_per_instance": 3,
+  "role": "exploratory descriptive external performance anchor",
+  "run_order": "ascending block count, then instance_id",
+  "schema": "ogc-greedy-followon-protocol-v1",
+  "statistical_unit": "instance",
+  "tie_tolerance": 1e-06,
+  "understood_as": "prepare a separate immutable external-baseline experiment now, do not touch or compete with D48, and permit launch only after D48_PASS"
+}

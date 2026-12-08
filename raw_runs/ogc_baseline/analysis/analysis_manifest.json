@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-28T16:30:26.607146+00:00",
+  "design_sha256": "a0624770bc38f713cdd0ebf5ec79a6e93788128aa1003ccf7efb9964307f55a8",
+  "files": {
+    "by_instance.csv": "18167976a3b0c10c72db28456ad7c661a3c8e8e0b54834f321e4baf58c1388f3",
+    "summary.json": "cc16521e40383e3383c6dcc053f97c8dca81336ed3db89274772873dac9518bc",
+    "summary.md": "9e2130e05d6f14e8abeda89706b7687eca7d9d839dee852b0d7ba1e06c17bd21",
+    "technical_repeats.csv": "8d5eadbe019a330fac3ec56acb7e0953937c6e21b39ff09b9de260385a1647f4"
+  },
+  "schema": "ogc-greedy-analysis-manifest-v1",
+  "status": "PASS"
+}

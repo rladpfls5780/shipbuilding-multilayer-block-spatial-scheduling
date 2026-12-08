@@ -1,0 +1,196 @@
+{
+  "assignments_sha256": "a6df2bca95d759117ae47c6d96c740f010b40aafb610b750d9ff7cbc8f1d2d07",
+  "available_ram_at_finish_bytes": 31098507264,
+  "available_ram_at_start_bytes": 42286559232,
+  "best_so_far_history": [
+    {
+      "elapsed_s": 0.0,
+      "imbalance": 782.0,
+      "preference_loss": 10755.0,
+      "tardiness": 5173.0,
+      "total": 40942955.0
+    },
+    {
+      "elapsed_s": 36.6045782,
+      "imbalance": 782.0,
+      "preference_loss": 10755.0,
+      "tardiness": 5170.0,
+      "total": 40922954.0
+    },
+    {
+      "elapsed_s": 38.9066518,
+      "imbalance": 782.0,
+      "preference_loss": 10755.0,
+      "tardiness": 5169.0,
+      "total": 40916287.0
+    },
+    {
+      "elapsed_s": 60.661891,
+      "imbalance": 782.0,
+      "preference_loss": 10755.0,
+      "tardiness": 5168.0,
+      "total": 40909620.0
+    }
+  ],
+  "cell": "E",
+  "checking_method": "accelerated",
+  "construction_time_s": 11.447612,
+  "counters": {
+    "candidate_pools": 7705,
+    "completed_iterations": 518,
+    "feasibility_checks": 494673
+  },
+  "cpu_time_s": 1812.203125,
+  "design_sha256": "3882fe7f636c245caea4f47d0e8d08d67baec6f9861ef6759917be3c48e883ff",
+  "environment_sha256": "f1554d8f6a637d65e937cee29a85112720531192673b3e4f330bb3cde4d4a56b",
+  "finished_utc": "2026-12-06T14:58:04.248082+00:00",
+  "hard_deadline_overrun_ns": 0,
+  "internal_compatibility_representation_key": "full",
+  "mechanism_snapshot": {
+    "active_checkpoint_count": 0,
+    "bay_versions": [
+      3352,
+      771,
+      2199
+    ],
+    "cache_stats": [
+      [
+        "entry_hits",
+        32082772
+      ],
+      [
+        "entry_misses",
+        378342
+      ],
+      [
+        "exit_hits",
+        38674281
+      ],
+      [
+        "exit_misses",
+        410105
+      ],
+      [
+        "interval_hits",
+        262321
+      ],
+      [
+        "interval_misses",
+        232766
+      ]
+    ],
+    "context_sha256": "678a42a3d4f9151f1871224c6b4dcba904c0b981368805af91615c6c2147ba8c",
+    "incremental_field_sha256": "02e6cc9bc87b37121de6ed5adf2e3cb119860174fbb34169d12cc44068c75c81",
+    "incremental_placement_sha256": "c22cf31ea0129e5b2056dfe57144eb6f3947d722ef5b9f63c2b3921441b6a0c2",
+    "incremental_word_field_sha256": "5def218059409361a01edd8b67b7f1a3a654f80b8262257dea420b67a968c351",
+    "state_sha256": "89ead0ac2b80ede050c711b054abe6b1324619684ad7e234bc9885270d4f5a1c",
+    "transaction_counters": {
+      "add_cell_work": 69330777,
+      "component_rebuild_calls_total": 2,
+      "full_rebuild_count": 0,
+      "remove_cell_work": 69223519,
+      "rollback_changed_assignments": 724,
+      "rollback_count": 140
+    }
+  },
+  "numeric_thread_pools_at_finish": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libiomp5md.dll",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "numeric_thread_pools_at_start": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    }
+  ],
+  "objective": {
+    "imbalance": 782.0,
+    "preference_loss": 10755.0,
+    "tardiness": 5168.0,
+    "total": 40909620.0
+  },
+  "peak_working_set_bytes": 10871037952,
+  "phase": "completed",
+  "process_threads_at_finish": 1,
+  "process_threads_at_start": 7,
+  "representation": "flat",
+  "request_sha256": "fb9bd4f98b02c0e7e2e7709279660fdb3a54fa9a68357adcf60cb02bd0774d09",
+  "run_id": "flat-main--final_practice--prob_15--i1110--s52002--E--4T",
+  "search_diagnostics": {
+    "candidate_streams": {
+      "contact": 183538,
+      "global": 203785,
+      "local": 97070,
+      "original": 7712
+    },
+    "cell": "E",
+    "checking_method": "accelerated",
+    "flat_rule": "cellwise_or_all_input_layers_single_band",
+    "internal_compatibility_representation_key": "full",
+    "pools_with_layer": 0,
+    "representation": "flat",
+    "selected_streams": {
+      "contact": 182,
+      "global": 200,
+      "local": 1132,
+      "original": 1508
+    }
+  },
+  "search_timing": {
+    "admission_deadline_ns": 306460040226500,
+    "hard_deadline_ns": 306499040226500,
+    "last_operation_finished_ns": 306460145771800,
+    "last_operation_started_ns": 306458118610500,
+    "rollback_count": 140,
+    "rollback_elapsed_ns": 114992775600,
+    "rollback_finished_ns": 306460307106100,
+    "start_ns": 304579040226500
+  },
+  "solution_sha256": "fb41c29b5247280f6071725a04d897dee41e78ef42b4d4614d3b1c4872a0d13e",
+  "source_bundle_sha256": "ba8b227d8fcc55a6e2fb08c9ffb2ff1b24e68ae07ebbb05cb5b2ee91d46191f0",
+  "status": "PASS",
+  "timed_out": true,
+  "trace_sha256": "ba6969e8005ad024f23b07a4fb8720419de20f3cfb66ebb5a69932cd74fc74e2",
+  "validation_sha256": "be6a7ffa98c1bb79025591bee27aad4e21cdc5cd695bcc76ad356e1bd1c6398e",
+  "wall_time_s": 1881.2670303
+}

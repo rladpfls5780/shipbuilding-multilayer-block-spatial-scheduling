@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-11-28T13:14:38.930555+00:00",
+  "deadline_perf_counter_ns": 3129297139005800,
+  "run_id": "ogc-greedy--train--prob_40--4T--r01",
+  "schema": "ogc-greedy-ready-v1",
+  "start_perf_counter_ns": 3127377139005800
+}

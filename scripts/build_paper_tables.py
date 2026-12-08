@@ -8,6 +8,7 @@ the unavailable OGC benchmark instances or the organizer's checker.
 from __future__ import annotations
 
 import argparse
+import ast
 import csv
 import json
 import shutil
@@ -56,6 +57,89 @@ def copy_table(source: Path, destination: str) -> None:
     if not source.exists():
         raise FileNotFoundError(source)
     shutil.copyfile(source, TABLES / destination)
+
+
+def layer_repair_defaults() -> dict[str, int]:
+    """Read the frozen CORE240 layer-stream bounds from their implementation.
+
+    Parsing the dataclass defaults keeps Table C.1 tied to the exact public
+    implementation without importing the search stack or benchmark material.
+    """
+
+    source = ROOT / "code/storm_search_core400/candidates.py"
+    tree = ast.parse(source.read_text(encoding="utf-8"), filename=str(source))
+    for node in tree.body:
+        if isinstance(node, ast.ClassDef) and node.name == "LayerRepairSettings":
+            values: dict[str, int] = {}
+            for statement in node.body:
+                if not isinstance(statement, ast.AnnAssign):
+                    continue
+                if not isinstance(statement.target, ast.Name) or statement.value is None:
+                    continue
+                value = ast.literal_eval(statement.value)
+                if isinstance(value, int):
+                    values[statement.target.id] = value
+            required = {
+                "candidate_cap",
+                "resident_orientation_cap",
+                "anchors_per_pair",
+                "dates_per_anchor",
+            }
+            if values.keys() >= required:
+                return {key: values[key] for key in sorted(required)}
+            missing = sorted(required - values.keys())
+            raise RuntimeError(f"LayerRepairSettings defaults missing: {missing}")
+    raise RuntimeError("LayerRepairSettings was not found in the public implementation")
+
+
+def build_c1() -> None:
+    """Build the effective CORE240 search settings reported in Table C.1."""
+
+    payload = read_json(ROOT / "settings/g7r1_effective_settings.json")
+    pool = payload["candidate_pool"]
+    layer = layer_repair_defaults()
+
+    base_attempt_cap = int(pool["raw_draw_cap"])
+    layer_attempt_cap = (
+        layer["resident_orientation_cap"]
+        * layer["anchors_per_pair"]
+        * layer["dates_per_anchor"]
+    )
+    pool["base_stream_order"] = list(pool.pop("stream_order"))
+    pool["evaluation_order"] = [
+        "original",
+        "local",
+        "layer_cross_band",
+        "remaining_contact",
+        "global",
+    ]
+    pool["base_attempt_cap"] = base_attempt_cap
+    pool["layer_aware_cross_band"] = {
+        "unique_candidate_cap": layer["candidate_cap"],
+        "resident_orientation_cap": layer["resident_orientation_cap"],
+        "anchors_per_resident_orientation_pair": layer["anchors_per_pair"],
+        "date_pairs_per_anchor": layer["dates_per_anchor"],
+        "maximum_bounded_attempts": layer_attempt_cap,
+    }
+    pool["overall_theoretical_attempt_cap"] = base_attempt_cap + layer_attempt_cap
+    pool["attempt_accounting"] = (
+        f"The local, contact, and global base streams share {base_attempt_cap} attempts. "
+        f"The layer-aware cross-band stream adds at most {layer_attempt_cap} bounded "
+        f"attempts ({layer['resident_orientation_cap']} resident-orientation pairs x "
+        f"{layer['anchors_per_pair']} anchors x {layer['dates_per_anchor']} date pairs). "
+        f"All streams share the final cap of {pool['unique_candidate_cap']} unique candidates."
+    )
+    payload["table_source"] = {
+        "effective_settings": "settings/g7r1_effective_settings.json",
+        "layer_aware_contract": "code/storm_search_core400/candidates.py:LayerRepairSettings",
+        "campaigns": ["CORE240", "D48"],
+    }
+    destination = TABLES / "tableC1_search_settings.json"
+    destination.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
 
 
 def build_table5() -> None:
@@ -126,32 +210,36 @@ def build_table5() -> None:
 
 def build_table6() -> None:
     summary = read_json(ROOT / "raw_runs/CORE240/analysis/quality_summary.json")
+    flat = read_json(ROOT / "raw_runs/flat_projection/analysis/summary.json")["summaries"]
+    exploratory = {row["contrast"]: row for row in build_c7_rows()}
     specs = [
-        ("A-B", "Primary", "primary_ab_4t", "all-layer+accelerated vs upper-layer-merge+accelerated"),
-        ("A-C", "Descriptive", "descriptive_ac_4t", "all-layer+accelerated vs all-layer+full-state-reconstruction"),
+        ("A-B", "Primary", summary["primary_ab_4t"], "layer representation and its induced candidate space; accelerated checker fixed"),
+        ("A-E", "Additional", flat["A_vs_E_4T"], "layer representation and its induced candidate space; planar projection; accelerated checker fixed"),
+        ("A-C", "Descriptive", summary["descriptive_ac_4t"], "accelerated vs full-state reconstruction; all-layer representation fixed"),
+        ("B-D", "Exploratory", exploratory["B-D"], "accelerated vs full-state reconstruction; upper-layer merging fixed"),
+        ("C-D", "Exploratory", exploratory["C-D"], "layer representation and its induced candidate space; reconstruction checker fixed"),
+        ("A-D", "Exploratory", exploratory["A-D"], "layer representation and checking method"),
     ]
     rows = []
-    for contrast, status, key, components in specs:
-        item = summary[key]
+    for contrast, status, item, components in specs:
         rows.append(
             {
                 "contrast": contrast,
                 "status": status,
                 "changed_component": components,
                 "n_instances": item["n_instances"],
-                "median_symmetric_gain_percent": item["median"],
-                "q1_percent": item["q1"],
-                "q3_percent": item["q3"],
-                "wins": item["positive"],
-                "ties": item["tie"],
-                "losses": item["negative"],
+                "median_symmetric_gain_percent": item.get("median", item.get("median_symmetric_gain_percent")),
+                "q1_percent": item.get("q1", item.get("q1_percent")),
+                "q3_percent": item.get("q3", item.get("q3_percent")),
+                "wins": item.get("positive", item.get("wins")),
+                "ties": item.get("tie", item.get("ties")),
+                "losses": item.get("negative", item.get("losses")),
                 "exact_sign_test_p": item.get("exact_sign_test_p", ""),
                 "clopper_pearson_95_low": item.get("clopper_pearson_95_low", ""),
                 "clopper_pearson_95_high": item.get("clopper_pearson_95_high", ""),
             }
         )
     write_csv(TABLES / "table6_quality_contrasts.csv", rows)
-
 
 def build_c4_rows() -> list[dict[str, object]]:
     source = read_csv(ROOT / "sequences/speed_by_instance.csv")
@@ -183,9 +271,17 @@ def build_c4_rows() -> list[dict[str, object]]:
 
 def build_c5() -> None:
     records = read_csv(ROOT / "raw_runs/CORE240/verified_4t_runs.csv")
+    flat_records = [
+        row
+        for row in read_csv(ROOT / "raw_runs/flat_projection/analysis/seed_effects.csv")
+        if row["budget"] == "4T"
+    ]
     grouped = defaultdict(list)
     for row in records:
         grouped[(row["instance_id"], row["cell"])].append(row)
+    flat_grouped = defaultdict(list)
+    for row in flat_records:
+        flat_grouped[row["instance_id"]].append(row)
     instances = sorted({key[0] for key in grouped})
     rows = []
     for instance in instances:
@@ -209,11 +305,15 @@ def build_c5() -> None:
                 for seed in sorted(seed_index[left])
             ]
             item[f"median_gain_{left.lower()}{right.lower()}_percent"] = float(median(gains))
+        e_rows = flat_grouped[instance]
+        if len(e_rows) != 3:
+            raise RuntimeError(f"expected three verified E rows for {instance}, got {len(e_rows)}")
+        item["median_e_total"] = float(median(float(row["E_objective"]) for row in e_rows))
+        item["median_gain_ae_percent"] = float(median(float(row["g_AE"]) for row in e_rows))
         rows.append(item)
     write_csv(TABLES / "tableC5_objectives_by_instance.csv", rows)
 
-
-def build_c7() -> None:
+def build_c7_rows() -> list[dict[str, object]]:
     records = read_csv(ROOT / "raw_runs/D48/tables/verified_4t_runs.csv")
     grouped = defaultdict(dict)
     for row in records:
@@ -237,24 +337,67 @@ def build_c7() -> None:
                 "losses": sum(value < -1e-6 for value in values),
             }
         )
-    write_csv(TABLES / "tableC7_exploratory_D_contrasts.csv", rows)
+    return rows
 
+
+def build_c7() -> None:
+    write_csv(TABLES / "tableC7_exploratory_D_contrasts.csv", build_c7_rows())
+
+
+def build_table8() -> None:
+    source = read_csv(ROOT / "raw_runs/ogc_baseline/analysis/by_instance.csv")
+    rows = []
+    for row in source:
+        feasible = int(row["feasible_repeats"])
+        rows.append(
+            {
+                "instance_id": row["instance_id"],
+                "block_count": int(row["block_count"]),
+                "baseline_feasible_repeats": feasible,
+                "baseline_objective": row["greedy_median_objective_3_repeats"] if feasible == 3 else "",
+                "ours_objective": row["alns_median_objective_3seeds"],
+                "ours_vs_baseline_symmetric_gain_percent": row["symmetric_objective_effect_pct"] if feasible == 3 else "",
+                "comparison_class": row["comparison_class"],
+            }
+        )
+    write_csv(TABLES / "table8_ogc_baseline_comparison.csv", rows)
+
+
+def build_figure6() -> None:
+    core = read_csv(ROOT / "raw_runs/CORE240/analysis/instance_effects.csv")
+    flat_rows = read_csv(ROOT / "raw_runs/flat_projection/analysis/instance_effects.csv")
+    flat = {row["instance_id"]: row for row in flat_rows if row["budget"] == "4T"}
+    seed_rows = read_csv(ROOT / "raw_runs/flat_projection/analysis/seed_effects.csv")
+    rows = []
+    for row in core:
+        e = flat[row["instance_id"]]
+        combined = dict(row)
+        combined["median_g_ae_4t"] = e["median_g_AE"]
+        combined["median_z_e_4t"] = float(median(
+            float(seed["E_objective"])
+            for seed in seed_rows
+            if seed["budget"] == "4T" and seed["instance_id"] == row["instance_id"]
+        ))
+        rows.append(combined)
+    write_csv(TABLES / "fig6_AB_AE_AC_instance_effects.csv", rows)
 
 def build_all() -> None:
     TABLES.mkdir(parents=True, exist_ok=True)
     copy_table(ROOT / "raw_runs/CORE240/tables/instance_characteristics.csv", "table3_selected_instances.csv")
     build_table5()
     build_table6()
+    copy_table(ROOT / "raw_runs/CORE240/analysis/initial_improvement_summary.csv", "table7_initial_schedule_improvement.csv")
+    build_table8()
     copy_table(ROOT / "raw_runs/G5_exact/table4_exact_comparison.csv", "tableA1_exact_two_block_comparisons.csv")
-    copy_table(ROOT / "settings/g4b_settings.json", "tableC1_search_settings.json")
+    build_c1()
     copy_table(ROOT / "raw_runs/layer_benefit_diagnostics/schedule_counts_final.csv", "tableC2_recheck_under_merging.csv")
     copy_table(ROOT / "sequences/speed_by_instance.csv", "tableC3_checking_cost_by_instance.csv")
     write_csv(TABLES / "tableC4_full_vs_merge_endtoend.csv", build_c4_rows())
     build_c5()
     copy_table(ROOT / "raw_runs/bay_width_sensitivity/analysis/area_summary.csv", "tableC6_bay_width_sensitivity.csv")
     build_c7()
-    copy_table(ROOT / "raw_runs/G4_certification/FP15_certificate.json", "fig6_certified_case_FP15.json")
-    copy_table(ROOT / "raw_runs/CORE240/analysis/instance_effects.csv", "fig7_AB_AC_instance_effects.csv")
+    copy_table(ROOT / "raw_runs/G4_certification/FP15_certificate.json", "fig5_certified_case_FP15.json")
+    build_figure6()
 
 
 def main(argv=None) -> int:

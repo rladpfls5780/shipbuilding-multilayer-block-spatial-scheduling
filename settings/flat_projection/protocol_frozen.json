@@ -1,0 +1,149 @@
+{
+  "schema": "flat-projection-comparison-v1",
+  "status": "FROZEN_BEFORE_STAGE0",
+  "frozen_date_local": "2026-12-06",
+  "purpose": "Compare the all-layer representation A with a literature-style single planar projection E without changing any non-representation search setting.",
+  "scope": {
+    "stage0": "Audit only; no search, optimization, or schedule repair.",
+    "stage1": "Prohibited until explicit approval after Stage 0. Search implementation must be frozen and hashed before its first execution.",
+    "immutable_existing_artifacts": [
+      "manuscript files",
+      "CIE_실험_20261109 frozen code",
+      "benchmark instances",
+      "CORE240 and D48 result files"
+    ]
+  },
+  "representation_E": {
+    "label": "Flat",
+    "grid_cells_per_meter": 2,
+    "cell_occupancy_rule": "positive polygon-cell intersection area; boundary contact alone is not occupied",
+    "orientation_rule": "For every block and every allowed orientation, rasterize every input layer using the frozen CORE240 rasterizer and take their cellwise OR.",
+    "band_rule": "The OR mask is the block's single representation band.",
+    "checking_rule": "Stay overlap and vertical entry/exit blocking are both evaluated on the single Flat band.",
+    "changed_block_rule": "A block is counted as changed when at least one allowed orientation has Flat mask unequal to its lowest-layer mask.",
+    "conservativeness_claim": "Every original layer mask is a subset of the Flat mask. Therefore a schedule feasible under E must also be feasible under the Full raster predicate; all returned Stage 1 schedules must nevertheless be independently rechecked under Full and have their objectives recomputed from the original input."
+  },
+  "instances": [
+    "final_practice/prob_15",
+    "final_practice/prob_18",
+    "final_practice/prob_23",
+    "final_practice/prob_31",
+    "final_practice/prob_35",
+    "final_practice/prob_38",
+    "final_practice/prob_39",
+    "final_practice/prob_5",
+    "final_practice/prob_8",
+    "train/prob_10",
+    "train/prob_14",
+    "train/prob_24",
+    "train/prob_26",
+    "train/prob_32",
+    "train/prob_40",
+    "train/prob_9"
+  ],
+  "stage0": {
+    "initial_seeds": [
+      1109,
+      1110,
+      1111
+    ],
+    "schedule_count": 48,
+    "checks": [
+      "Full feasibility of each stored initial schedule",
+      "Flat feasibility of the same fixed bay, position, orientation, entry, and exit decisions",
+      "per-instance changed block and orientation counts",
+      "cell-subset conservativeness invariant for every block-orientation-layer"
+    ],
+    "stop_rule": "Always stop after reporting Stage 0. If any initial schedule is Flat-infeasible, do not create or repair an initial schedule and do not run Stage 1."
+  },
+  "stage1_frozen_design": {
+    "approval_required": true,
+    "cell": "E = Flat plus accelerated checker",
+    "pairing": [
+      {
+        "initial_seed": 1109,
+        "search_seed": 52001
+      },
+      {
+        "initial_seed": 1110,
+        "search_seed": 52002
+      },
+      {
+        "initial_seed": 1111,
+        "search_seed": 52003
+      }
+    ],
+    "primary_budget": "4T, where T is 120/240/360/480/600 s for 100/150/200/250/300 blocks",
+    "primary_runs": 48,
+    "secondary_budget": "T",
+    "secondary_runs": 48,
+    "secondary_execution_rule": "Run only after the complete 4T campaign if separately approved and resources permit; the decision must not depend on observed objective values.",
+    "nonrepresentation_settings": "Identical to CORE240 g4b_settings.json and CORE240 deadline, rollback, restoration, candidate, RNG, and serial-execution rules.",
+    "threads": "one worker; OMP, MKL, OPENBLAS, and NUMEXPR thread counts fixed to 1",
+    "failure_policy": "Preserve every attempt and failure. Do not replace an instance, seed, initial schedule, or Flat transformation after results are observed."
+  },
+  "analysis_frozen_design": {
+    "primary": "A versus E at 4T",
+    "descriptive": [
+      "B versus E at 4T"
+    ],
+    "seed_effect": "For X versus Y, 200*(F_Y-F_X)/(|F_X|+|F_Y|); positive means X is better. Objectives within 1e-6 are ties.",
+    "instance_reduction": "Median of the three paired seed effects.",
+    "summary": "Across 16 instance medians: median, linearly interpolated Q1 and Q3, wins/ties/losses.",
+    "inference": "Two-sided exact sign test on non-tied instance medians, with two-sided 95% Clopper-Pearson interval for the A-win proportion among non-ties.",
+    "secondary_outcomes": [
+      "tardiness, imbalance, and preference-loss component differences",
+      "completed ALNS iterations and completed feasibility checks",
+      "independent Full and Merge rechecks of every E final schedule",
+      "objective recomputation from the original input"
+    ]
+  },
+  "additional_no_search_check": {
+    "contrast": "CORE240 A at T versus C at 4T",
+    "source": "stored validation.json files only",
+    "formula_and_reduction": "same symmetric gain and seed-to-instance median rule as above"
+  },
+  "source_code_sha256": {
+    "protocol_template.json": "b2e82922ccdf1537544eb4aaaa1284cb2c572d6245ba0f4ec8210c866dc84cf8",
+    "flat_mask_factory.py": "974dd6274ddbda88d0aec410d477e3b56bf017acba71456fdfda7cd87f3b13d4",
+    "freeze_protocol.py": "94d704310b1159397bf9cd732025c7ac1741bd18aa0b91ac70d9438ec8409ef2",
+    "run_stage0.py": "b663911f498f08abc18d143e9c25cdee92730fe927866682c01c975c649995fe",
+    "check_core240_a_t_vs_c_4t.py": "d5c85f7cafb1936372786892014b08ce7729e02caeeb9feb167075ec80437948"
+  },
+  "bound_core240_sources": {
+    "core240_protocol": {
+      "path": "CIE_실험_20261109\\runs\\TIME_QUALITY_20261116\\protocol.json",
+      "sha256": "0b4e3a6e79477fcc3ca2ff2f0bf57a15e5dcfce274c56942ce3740a6a197f719"
+    },
+    "core240_search_settings": {
+      "path": "CIE_실험_20261109\\runs\\TIME_QUALITY_20261116\\search_settings.json",
+      "sha256": "26dc6987f3f060b817b38b4f811ea87fa4346d9f926bb99d3b21490e270dcb40"
+    },
+    "core240_freeze_manifest": {
+      "path": "CIE_실험_20261109\\runs\\TIME_QUALITY_20261116\\freeze_manifest.json",
+      "sha256": "c7c2b07d489607e01281769f3d92bfb6e4b2637fe500a24bee53f4b1324f8fe8"
+    },
+    "core240_main_matrix": {
+      "path": "CIE_실험_20261109\\runs\\TIME_QUALITY_20261116\\main_execution_matrix.csv",
+      "sha256": "f085ea830d0e3c7304a028b333dca184c8cf716d4a85f20654610009e9bcc31b"
+    },
+    "core240_mask_code": {
+      "path": "CIE_실험_20261109\\implementation\\storm_core\\masks.py",
+      "sha256": "aaa41070a1e6def397e8aa73185032bb6c51d91e58f5a204c1a8071417b44d78"
+    },
+    "core240_reference_code": {
+      "path": "CIE_실험_20261109\\implementation\\storm_core\\reference.py",
+      "sha256": "972a9388a8ef1af6dedab04f79bb35252cd1998063fc56112efb618786e50e72"
+    },
+    "core240_accelerated_code": {
+      "path": "CIE_실험_20261109\\implementation\\storm_core\\accelerated.py",
+      "sha256": "2a41142f069236b13cc43866984d137e41644cb26b9828b73aaf6e930ff23b15"
+    },
+    "core240_analysis_code": {
+      "path": "shipbuilding-multilayer-block-spatial-scheduling\\scripts\\analyze_core400.py",
+      "sha256": "bdc77f614ce2605740f7d566854e21cb1fbf287b8d2e7388fbf697506f6696fa"
+    }
+  },
+  "input_manifest_sha256": "71d5f4576b0cc3464c6a6f602797b6a026f13d0a8eeb25daea5c05e4f09520ac",
+  "payload_sha256": "1bbda4242f0f165165956951d86144b54c01a36ee40f76f0721a396ab8e882bc"
+}

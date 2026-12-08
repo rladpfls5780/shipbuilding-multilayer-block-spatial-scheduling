@@ -1,0 +1,31 @@
+{
+  "cell": "E",
+  "checking_method": "accelerated",
+  "engine_objective": {
+    "imbalance": 1670.0,
+    "preference_loss": 7015.0,
+    "tardiness": 1325.0,
+    "total": 632300.0
+  },
+  "flat_reference": true,
+  "full_reference": {
+    "feasible": true,
+    "reason": "PASS"
+  },
+  "merge_reference": {
+    "feasible": true,
+    "reason": "PASS"
+  },
+  "objective_recomputed_from_original_input": true,
+  "official": {
+    "feasible": true,
+    "obj1": 1325.0,
+    "obj2": 1670,
+    "obj3": 7015.0,
+    "objective": 632300.0,
+    "stage": 5,
+    "violations": []
+  },
+  "representation": "flat",
+  "status": "PASS"
+}

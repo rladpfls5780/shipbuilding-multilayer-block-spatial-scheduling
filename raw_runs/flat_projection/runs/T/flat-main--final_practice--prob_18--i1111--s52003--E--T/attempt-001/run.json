@@ -1,0 +1,231 @@
+{
+  "assignments_sha256": "e447a9c61c7abc818e806bf6d05a43330066a9e143681f51ca3a0e8a911d0ff8",
+  "available_ram_at_finish_bytes": 33365577728,
+  "available_ram_at_start_bytes": 35238739968,
+  "best_so_far_history": [
+    {
+      "elapsed_s": 0.0,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7220.0,
+      "total": 28852855.0
+    },
+    {
+      "elapsed_s": 22.1952747,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7219.0,
+      "total": 28849465.0
+    },
+    {
+      "elapsed_s": 29.7756726,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7218.0,
+      "total": 28846075.0
+    },
+    {
+      "elapsed_s": 34.6893723,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7217.0,
+      "total": 28842685.0
+    },
+    {
+      "elapsed_s": 55.793383,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7216.0,
+      "total": 28839295.0
+    },
+    {
+      "elapsed_s": 57.7032378,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7215.0,
+      "total": 28835905.0
+    },
+    {
+      "elapsed_s": 93.6164466,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7214.0,
+      "total": 28832515.0
+    },
+    {
+      "elapsed_s": 131.3907366,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7213.0,
+      "total": 28829125.0
+    },
+    {
+      "elapsed_s": 132.8616974,
+      "imbalance": 1691.0,
+      "preference_loss": 7281.0,
+      "tardiness": 7212.0,
+      "total": 28825735.0
+    }
+  ],
+  "cell": "E",
+  "checking_method": "accelerated",
+  "construction_time_s": 9.325388,
+  "counters": {
+    "candidate_pools": 1811,
+    "completed_iterations": 134,
+    "feasibility_checks": 113425
+  },
+  "cpu_time_s": 332.0,
+  "design_sha256": "8d6cb90f90e73ecc36e4495f45ab1cbf274e4e550f7e779df59f30d6ee7484b6",
+  "environment_sha256": "f1554d8f6a637d65e937cee29a85112720531192673b3e4f330bb3cde4d4a56b",
+  "finished_utc": "2026-12-07T10:54:24.225487+00:00",
+  "hard_deadline_overrun_ns": 0,
+  "internal_compatibility_representation_key": "full",
+  "mechanism_snapshot": {
+    "active_checkpoint_count": 0,
+    "bay_versions": [
+      302,
+      351,
+      993
+    ],
+    "cache_stats": [
+      [
+        "entry_hits",
+        6913531
+      ],
+      [
+        "entry_misses",
+        87411
+      ],
+      [
+        "exit_hits",
+        8566156
+      ],
+      [
+        "exit_misses",
+        95166
+      ],
+      [
+        "interval_hits",
+        60931
+      ],
+      [
+        "interval_misses",
+        53602
+      ]
+    ],
+    "context_sha256": "9fc2c9963e7d36d3857c06a05b56b35c31e1d4441b4b939ab9dc14d9ae93d3fc",
+    "incremental_field_sha256": "36c8ffb14aa1d6a888c2d355170dddab58ac89996853355ce39eec49cb9aafc3",
+    "incremental_placement_sha256": "e82b1a34f0da95b865c7a31ccabe5347eb7c47c56620882cdf7f0d88e819a242",
+    "incremental_word_field_sha256": "db810a312eb664e74e06bc2fac2e2235a490c505eee6f11bdc3f51e0defff57f",
+    "state_sha256": "d4a94a5892811d179922eb9c1475bc689d712a51e99119850350a81acb2ce61f",
+    "transaction_counters": {
+      "add_cell_work": 22153090,
+      "component_rebuild_calls_total": 2,
+      "full_rebuild_count": 0,
+      "remove_cell_work": 21652057,
+      "rollback_changed_assignments": 297,
+      "rollback_count": 50
+    }
+  },
+  "numeric_thread_pools_at_finish": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libiomp5md.dll",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "numeric_thread_pools_at_start": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    }
+  ],
+  "objective": {
+    "imbalance": 1691.0,
+    "preference_loss": 7281.0,
+    "tardiness": 7212.0,
+    "total": 28825735.0
+  },
+  "peak_working_set_bytes": 2646421504,
+  "phase": "completed",
+  "process_threads_at_finish": 3,
+  "process_threads_at_start": 7,
+  "representation": "flat",
+  "request_sha256": "2937f29a97ae1481a294bf28ed42645ea04eb5b402903fbe33e98e0bbb966341",
+  "run_id": "flat-main--final_practice--prob_18--i1111--s52003--E--T",
+  "search_diagnostics": {
+    "candidate_streams": {
+      "contact": 43365,
+      "global": 46444,
+      "local": 22179,
+      "original": 1829
+    },
+    "cell": "E",
+    "checking_method": "accelerated",
+    "flat_rule": "cellwise_or_all_input_layers_single_band",
+    "internal_compatibility_representation_key": "full",
+    "pools_with_layer": 0,
+    "representation": "flat",
+    "selected_streams": {
+      "contact": 132,
+      "global": 81,
+      "local": 302,
+      "original": 247
+    }
+  },
+  "search_timing": {
+    "admission_deadline_ns": 378250592658700,
+    "hard_deadline_ns": 378260592658700,
+    "last_operation_finished_ns": 378250592882100,
+    "last_operation_started_ns": 378250592561700,
+    "rollback_count": 50,
+    "rollback_elapsed_ns": 39866562700,
+    "rollback_finished_ns": 378250628228400,
+    "start_ns": 377900592658700
+  },
+  "solution_sha256": "2431b3e2aa885f1f7cef7b98aa4504cd9d68c7c934b262fd2858b509efffd52c",
+  "source_bundle_sha256": "ba8b227d8fcc55a6e2fb08c9ffb2ff1b24e68ae07ebbb05cb5b2ee91d46191f0",
+  "status": "PASS",
+  "timed_out": true,
+  "trace_sha256": "9c344fd47cb99602773894d8dd13f7a80f1f52298e226c6b3bb3c083a4b2424d",
+  "validation_sha256": "c51bf7402379c1d77d737d5685dd7a31feb2d99de17cbb56fac1385179134239",
+  "wall_time_s": 350.0356182
+}

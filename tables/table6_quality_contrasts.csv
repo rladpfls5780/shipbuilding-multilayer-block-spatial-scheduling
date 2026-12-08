@@ -1,3 +1,7 @@
 contrast,status,changed_component,n_instances,median_symmetric_gain_percent,q1_percent,q3_percent,wins,ties,losses,exact_sign_test_p,clopper_pearson_95_low,clopper_pearson_95_high
-A-B,Primary,all-layer+accelerated vs upper-layer-merge+accelerated,16,0.005915430286479577,-0.32347504268849836,0.25540873370483297,8,2,6,0.79052734375,0.28860940003830743,0.8233889100178845
-A-C,Descriptive,all-layer+accelerated vs all-layer+full-state-reconstruction,16,3.2607707389436085,1.5443279841720379,4.313295439102302,16,0,0,,,
+A-B,Primary,layer representation and its induced candidate space; accelerated checker fixed,16,0.005915430286479577,-0.32347504268849836,0.25540873370483297,8,2,6,0.79052734375,0.28860940003830743,0.8233889100178845
+A-E,Additional,layer representation and its induced candidate space; planar projection; accelerated checker fixed,16,0.7764946613247345,0.17905380805109372,2.0501581584402806,13,0,3,0.021270751953125,0.5435434537683883,0.9595262660940541
+A-C,Descriptive,accelerated vs full-state reconstruction; all-layer representation fixed,16,3.2607707389436085,1.5443279841720379,4.313295439102302,16,0,0,,,
+B-D,Exploratory,accelerated vs full-state reconstruction; upper-layer merging fixed,16,3.1828392441652347,1.6895664708823805,4.380522586887018,16,0,0,,,
+C-D,Exploratory,layer representation and its induced candidate space; reconstruction checker fixed,16,-0.014018785428412691,-0.038096417342836114,0.0,1,5,10,,,
+A-D,Exploratory,layer representation and checking method,16,3.258421480146703,1.5188821007171507,4.255130949994766,16,0,0,,,

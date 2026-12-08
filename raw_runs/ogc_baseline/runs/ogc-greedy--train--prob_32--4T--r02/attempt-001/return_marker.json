@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-11-28T09:38:00.941170+00:00",
+  "elapsed_s": 595.1704775,
+  "event_perf_counter_ns": 3114379149401900,
+  "kind": "RETURNED",
+  "on_time": true,
+  "run_id": "ogc-greedy--train--prob_32--4T--r02",
+  "schema": "ogc-greedy-return-marker-v1"
+}

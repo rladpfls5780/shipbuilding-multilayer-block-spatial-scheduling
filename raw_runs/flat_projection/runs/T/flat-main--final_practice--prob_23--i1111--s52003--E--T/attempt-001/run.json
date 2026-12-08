@@ -1,0 +1,275 @@
+{
+  "assignments_sha256": "0ecf3284dc7c92b9307ce5fa3ba8b22c964b0f04bbf82b59f92b27c6eb4993cb",
+  "available_ram_at_finish_bytes": 33041068032,
+  "available_ram_at_start_bytes": 37044682752,
+  "best_so_far_history": [
+    {
+      "elapsed_s": 0.0,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5669.0,
+      "total": 43118489.0
+    },
+    {
+      "elapsed_s": 31.3280777,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5668.0,
+      "total": 43111822.0
+    },
+    {
+      "elapsed_s": 33.0273489,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5666.0,
+      "total": 43098488.0
+    },
+    {
+      "elapsed_s": 34.8467125,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5665.0,
+      "total": 43091821.0
+    },
+    {
+      "elapsed_s": 65.1806609,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5664.0,
+      "total": 43085154.0
+    },
+    {
+      "elapsed_s": 87.734014,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5662.0,
+      "total": 43071820.0
+    },
+    {
+      "elapsed_s": 93.7552479,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5661.0,
+      "total": 43065153.0
+    },
+    {
+      "elapsed_s": 115.1966621,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5659.0,
+      "total": 43051819.0
+    },
+    {
+      "elapsed_s": 118.4572628,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5658.0,
+      "total": 43045152.0
+    },
+    {
+      "elapsed_s": 144.6387753,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5657.0,
+      "total": 43038485.0
+    },
+    {
+      "elapsed_s": 149.7748245,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5656.0,
+      "total": 43031818.0
+    },
+    {
+      "elapsed_s": 175.8146129,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5655.0,
+      "total": 43025151.0
+    },
+    {
+      "elapsed_s": 262.3223779,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5654.0,
+      "total": 43018484.0
+    },
+    {
+      "elapsed_s": 268.3148484,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5653.0,
+      "total": 43011817.0
+    },
+    {
+      "elapsed_s": 271.1145891,
+      "imbalance": 3422.0,
+      "preference_loss": 10626.0,
+      "tardiness": 5652.0,
+      "total": 43005150.0
+    }
+  ],
+  "cell": "E",
+  "checking_method": "accelerated",
+  "construction_time_s": 16.1366975,
+  "counters": {
+    "candidate_pools": 2132,
+    "completed_iterations": 146,
+    "feasibility_checks": 137308
+  },
+  "cpu_time_s": 558.234375,
+  "design_sha256": "030830427f9bdc3b059199a8e06c20f8c0e18f2bcb98316ba89433c89b8da0dd",
+  "environment_sha256": "f1554d8f6a637d65e937cee29a85112720531192673b3e4f330bb3cde4d4a56b",
+  "finished_utc": "2026-12-07T11:26:42.349365+00:00",
+  "hard_deadline_overrun_ns": 0,
+  "internal_compatibility_representation_key": "full",
+  "mechanism_snapshot": {
+    "active_checkpoint_count": 0,
+    "bay_versions": [
+      448,
+      354,
+      200,
+      315,
+      519
+    ],
+    "cache_stats": [
+      [
+        "entry_hits",
+        11617102
+      ],
+      [
+        "entry_misses",
+        94203
+      ],
+      [
+        "exit_hits",
+        15132821
+      ],
+      [
+        "exit_misses",
+        105144
+      ],
+      [
+        "interval_hits",
+        74096
+      ],
+      [
+        "interval_misses",
+        64796
+      ]
+    ],
+    "context_sha256": "0d376414efb67ad5d134e3e3aed107b3a2b8c03bb90ea323f524a7689193d9da",
+    "incremental_field_sha256": "63939770ca4f77eb9586dcfb08689b5199c80e303700ec6dcdb7c127f4198dd6",
+    "incremental_placement_sha256": "89c3e862b7910019fa6a9431e389733cf09d66dcd0bc984d8289633196ed86da",
+    "incremental_word_field_sha256": "1f7054768129e217eb22cfb1539dfeeb1d0e23a5ab3739e3666b8ea092112f7d",
+    "state_sha256": "f3b3ecabbd3c76596c9a4a62d47d27e4a404ffd3c8daa55b1bf181780954797d",
+    "transaction_counters": {
+      "add_cell_work": 26206068,
+      "component_rebuild_calls_total": 2,
+      "full_rebuild_count": 0,
+      "remove_cell_work": 26033565,
+      "rollback_changed_assignments": 301,
+      "rollback_count": 46
+    }
+  },
+  "numeric_thread_pools_at_finish": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    },
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libiomp5md.dll",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "version": null
+    }
+  ],
+  "numeric_thread_pools_at_start": [
+    {
+      "filepath": "C:\\Users\\USER\\miniconda3\\Library\\bin\\libblas.dll",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "libblas",
+      "threading_layer": "intel",
+      "user_api": "blas",
+      "version": "2024.2.2-Product"
+    },
+    {
+      "architecture": "Haswell",
+      "filepath": "C:\\Users\\USER\\miniconda3\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "threading_layer": "pthreads",
+      "user_api": "blas",
+      "version": "0.3.30"
+    }
+  ],
+  "objective": {
+    "imbalance": 3422.0,
+    "preference_loss": 10626.0,
+    "tardiness": 5652.0,
+    "total": 43005150.0
+  },
+  "peak_working_set_bytes": 4053729280,
+  "phase": "completed",
+  "process_threads_at_finish": 4,
+  "process_threads_at_start": 7,
+  "representation": "flat",
+  "request_sha256": "49414694224723d9e650abb2b35a657663d4fee3f76d0615e6aa7aee68691326",
+  "run_id": "flat-main--final_practice--prob_23--i1111--s52003--E--T",
+  "search_diagnostics": {
+    "candidate_streams": {
+      "contact": 51768,
+      "global": 56888,
+      "local": 27235,
+      "original": 2157
+    },
+    "cell": "E",
+    "checking_method": "accelerated",
+    "flat_rule": "cellwise_or_all_input_layers_single_band",
+    "internal_compatibility_representation_key": "full",
+    "pools_with_layer": 0,
+    "representation": "flat",
+    "selected_streams": {
+      "contact": 123,
+      "global": 74,
+      "local": 373,
+      "original": 293
+    }
+  },
+  "search_timing": {
+    "admission_deadline_ns": 380160828104600,
+    "hard_deadline_ns": 380172828104600,
+    "last_operation_finished_ns": 380161097431400,
+    "last_operation_started_ns": 380160332527400,
+    "rollback_count": 46,
+    "rollback_elapsed_ns": 48804673800,
+    "rollback_finished_ns": 380161167240300,
+    "start_ns": 379572828104600
+  },
+  "solution_sha256": "d015bc7746a465e3ee9f49374c226879c964e0fea8c75fb12d1b5408d808e7df",
+  "source_bundle_sha256": "ba8b227d8fcc55a6e2fb08c9ffb2ff1b24e68ae07ebbb05cb5b2ee91d46191f0",
+  "status": "PASS",
+  "timed_out": true,
+  "trace_sha256": "705d5b1b1cff6714d85e74f6f39fe2319d6f728d9b6066f190382e8c273ef56c",
+  "validation_sha256": "20247c7912bd0ef6ecc848265e5e085a2b34db591ea8b9bd95cba847bd488aa1",
+  "wall_time_s": 588.3391994
+}

@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-28T13:14:38.213557+00:00",
+  "outcome": "FEASIBLE",
+  "return_marker_sha256": "9abdb66eb8d9ba503b754cd06512e5f11cb11dce0e558876381ffda4a19b55ef",
+  "run_id": "ogc-greedy--train--prob_14--4T--r03",
+  "run_sha256": "ceb7a498c9afbc37836a626df986e1750b0b7a19038550cbc57703237e8c3aa4",
+  "schema": "ogc-greedy-terminal-v3",
+  "solution_sha256": "c38d977e597505eee6f9d2259ced1a0847bf9ae7e9e3e80a805ed1d1645b39ef",
+  "status": "COMPLETE"
+}

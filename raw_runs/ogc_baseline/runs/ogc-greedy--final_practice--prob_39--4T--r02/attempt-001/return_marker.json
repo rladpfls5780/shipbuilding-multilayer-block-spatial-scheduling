@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-11-28T04:37:27.581454+00:00",
+  "elapsed_s": 212.0612127,
+  "event_perf_counter_ns": 3096347156947700,
+  "kind": "RETURNED",
+  "on_time": true,
+  "run_id": "ogc-greedy--final_practice--prob_39--4T--r02",
+  "schema": "ogc-greedy-return-marker-v1"
+}
